@@ -1,0 +1,6 @@
+Bio2RDF all 2013 vs 2019                       common 12/50 = 24%
+Bio2RDF robotic vs organic 2019                common 20/50 = 40%
+Wikidata robotic vs organic 2017 (int1)        common 15/50 = 30%
+Wikidata robotic vs organic 2018 (int7)        common 18/50 = 36%
+Wikidata organic 2017 vs 2018 (int1 vs int7)   common 23/50 = 46%
+Wikidata robotic 2017 vs 2018 (int1 vs int7)   common 16/50 = 32%

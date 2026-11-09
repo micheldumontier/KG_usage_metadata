@@ -1,0 +1,6 @@
+Bio2RDF All log2013_kg2024 vs All log2019_kg2024
+  n=309  Shapiro-Wilk p=1.01e-33  Wilcoxon W=6,165.0 p=1.12e-29  Spearman rho=0.133 p=0.0192  (p=0 means below float range, <1e-300)
+Wikidata robotic-int1 log2017_kg2017 vs robotic-int7 log2018_kg2018
+  n=35,196  Shapiro-Wilk p=2.24e-152  Wilcoxon W=126,889,606.5 p=0  Spearman rho=0.484 p=0  (p=0 means below float range, <1e-300)
+Wikidata organic-int1 log2017_kg2017 vs organic-int7 log2018_kg2018
+  n=1,926  Shapiro-Wilk p=4.13e-70  Wilcoxon W=607,591.0 p=4.3e-08  Spearman rho=0.571 p=7.46e-167  (p=0 means below float range, <1e-300)
