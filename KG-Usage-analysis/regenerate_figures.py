@@ -13,16 +13,16 @@ OUT = "manuscript/texsupport.iospress-sw-master"
 # (panel, file, duration_months, color, title)
 GREEN, RED, BLUE = "#27ae60", "#c0392b", "#2c63b8"
 PANELS = [
- ("A", "Bio2RDF log2013kg2024_combined_schema_elements.csv",            16.79, BLUE,  "Bio2RDF all 2013"),
- ("B", "Bio2RDF log2019kg2024_combined_schema_elements.csv",            29.93, BLUE,  "Bio2RDF all 2019"),
- ("C", "Bio2RDF robotic log2019_kg2024_combined_schema_elements.csv",   29.93, RED,   "Bio2RDF robotic 2019"),
- ("D", "Bio2RDF organic log2019KG2024_combined_schema_elements.csv",    29.93, GREEN, "Bio2RDF organic 2019"),
- ("E", "Wikidata log2017kg2017_combined_schema_elements.csv",            9.43, GREEN, "WD organic 2017 (KG2017)"),
- ("F", "Wikidata log2017kg2018_combined_schema_elements.csv",            9.43, GREEN, "WD organic 2017 (KG2018)"),
- ("G", "Wikidata robotic log2017_kg2017_combined_schema_elements.csv",   0.88, RED,   "WD robotic 2017"),
- ("H", "Wikidata organic-int1 log2018_kg2018_combined_schema_elements.csv",0.88,GREEN,"WD organic 2017 (int1)"),
- ("L", "Wikidata robotic log2018_kg2018_combined_schema_elements.csv",   0.88, RED,   "WD robotic 2018"),
- ("M", "Wikidata organic-int7 log2018_kg2018_combined_schema_elements.csv",0.88,GREEN,"WD organic 2018 (int7)"),
+ ("A", "Bio2RDF log2013kg2024_combined_schema_elements.csv",            16.82, BLUE,  "Bio2RDF all 2013"),
+ ("B", "Bio2RDF log2019kg2024_combined_schema_elements.csv",            29.96, BLUE,  "Bio2RDF all 2019"),
+ ("C", "Bio2RDF robotic log2019_kg2024_combined_schema_elements.csv",   29.96, RED,   "Bio2RDF robotic 2019"),
+ ("D", "Bio2RDF organic log2019KG2024_combined_schema_elements.csv",    29.96, GREEN, "Bio2RDF organic 2019"),
+ ("E", "Wikidata log2017kg2017_combined_schema_elements.csv",            9.46, GREEN, "WD organic 2017 (KG2017)"),
+ ("F", "Wikidata log2017kg2018_combined_schema_elements.csv",            9.46, GREEN, "WD organic 2017 (KG2018)"),
+ ("G", "Wikidata robotic log2017_kg2017_combined_schema_elements.csv",   0.92, RED,   "WD robotic 2017"),
+ ("H", "Wikidata organic-int1 log2018_kg2018_combined_schema_elements.csv",0.92,GREEN,"WD organic 2017 (int1)"),
+ ("L", "Wikidata robotic log2018_kg2018_combined_schema_elements.csv",   0.92, RED,   "WD robotic 2018"),
+ ("M", "Wikidata organic-int7 log2018_kg2018_combined_schema_elements.csv",0.92,GREEN,"WD organic 2018 (int7)"),
 ]
 VOC = re.compile(r'_vocabulary:(.+)$'); QID = re.compile(r'/entity/(Q\d+)$')
 
