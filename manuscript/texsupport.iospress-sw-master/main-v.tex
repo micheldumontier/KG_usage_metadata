@@ -1,0 +1,1315 @@
+% PLEASE USE THIS FILE AS A TEMPLATE
+% Check file iosart2x.tex for more examples
+% test comment
+% add. options: [seceqn,secthm,crcready]
+\documentclass[sw]{iosart2x}
+%\usepackage{dcolumn}
+\usepackage{comment}
+\usepackage{graphicx}
+\usepackage{listings}
+\usepackage{xcolor}
+% \usepackage{caption}  % To use \captionof outside of floats
+
+\definecolor{keywordcolor}{RGB}{255,127,0} % Custom color for keywords
+\definecolor{lightgray}{rgb}{0.95, 0.95, 0.95} % Define a very light gray color
+
+\lstset{
+    language=Python,
+    basicstyle=\ttfamily\scriptsize, % Smaller font size
+    keywordstyle=\color{keywordcolor}\bfseries,
+    commentstyle=\color{gray},
+    stringstyle=\color{blue},
+    showstringspaces=false,
+    frame=single,
+    breaklines=true,
+    tabsize=4,
+    numbers=left, % Disable line numbers in the margin
+    backgroundcolor=\color{lightgray}, % Light gray background color
+}
+
+%%%%%%%%%%% Put your definitions here
+
+%%%%%%%%%%% End of definitions
+
+
+\pubyear{0000}
+\volume{0}
+\firstpage{1}
+\lastpage{1}
+
+\begin{document}
+
+\begin{frontmatter}
+
+%\pretitle{}
+\title{Knowledge graph usage metadata: Insights from SPARQL log analysis
+}
+\runtitle{Knowledge graph usage metadata: Insights from SPARQL log analysis}
+%\subtitle{}
+
+% For one author:
+%\author{\inits{N.}\fnms{Name1} \snm{Surname1}\ead[label=e1]{first@somewhere.com}}
+%\address{Department first, \orgname{University or Company name},
+%Abbreviate US states, \cny{Country}\printead[presep={\\}]{e1}}
+
+% Two or more authors:
+\begin{aug}
+\author[A,B]{\inits{M.}\fnms{Maryam} \snm{Mohammadi}\ead[label=e1]{m.mohammadi@maastrichtuniversity.nl}%
+\thanks{Corresponding author. \printead{e1}.}}
+
+\author[A,B]{\inits{Ch.}\fnms{Chang} \snm{sun}\ead[label=e2]{chang.sun@maastrichtuniversity.nl}}
+
+\author[A,B]{\inits{R.}\fnms{Remzi} \snm{Celebi}\ead[label=e3]{remzi.celebi@maastrichtuniversity.nl}}
+
+\author[A,B,C]{\inits{ch.}\fnms{Christopher} \snm{Brewster}\ead[label=e4]{christopher.brewster@maastrichtuniversity.nl}}
+
+\author[A,B]{\inits{M.}\fnms{Michel} \snm{Dumontier}\ead[label=e5]{michel.dumontier@maastrichtuniversity.nl}}
+
+\address[A]{Institute of Data Science, Faculty of Science and Engineering, \orgname{Maastricht University}, \cny{The Netherlands}}
+\address[B]{Department of Advanced Computing Sciences, Faculty of Science and Engineering, \orgname{Maastricht University}, \cny{The Netherlands}}
+
+% \printead[presep={\\}]{e1,e2,e3,e4,e5}
+% \address[]{\orgname{Institute of Data Science}, Maastricht University, Maastricht, 6229 EN \cny{The~Netherlands}}
+\address[C]{Data Science Group,\orgname{TNO}, Soesterberg, \cny{The Netherlands}}
+
+\end{aug}
+
+%\begin{review}{editor}
+%\reviewer{\fnms{First} \snm{Editor}\address{\orgname{University or Company name}, \cny{Country}}}
+%\reviewer{\fnms{Second} \snm{Editor}\address{\orgname{First University or Company name}, \cny{Country}
+%    and \orgname{Second University or Company name}, \cny{Country}}}
+%\end{review}
+%\begin{review}{solicited}
+%\reviewer{\fnms{First} \snm{Solicited reviewer}\address{\orgname{University or Company name}, \cny{Country}}}
+%\reviewer{\snm{anonymous reviewer}}
+%\end{review}
+%\begin{review}{open}
+%\reviewer{\fnms{First} \snm{Open Reviewer}\address{\orgname{University or Company name}, \cny{Country}}}
+%\end{review}
+
+\begin{abstract}
+Knowledge Graphs (KGs) are key technologies that enable enhanced understanding, knowledge representation, reasoning, and interpretation of complex data. The use of RDF KGs relies heavily on SPARQL queries for knowledge retrieval and manipulation. Analyzing SPARQL query logs can provide valuable insights into KG usage, revealing patterns in user behavior and interactions with the data. While previous studies have mainly examined the syntax and structure of queries, little is known about which parts of a KG are actually queried. This paper introduces content-based methods for analyzing KG usage by examining schema coverage, usage frequency, and changes in usage over time. We apply these methods to organic and robotic queries from Bio2RDF and Wikidata. Robotic queries show higher raw schema coverage (60--97\%) than organic queries (typically 13--21\%). However, this difference disappears when accounting for differences in query volume using rarefaction, indicating that the higher raw coverage mainly reflects the greater volume of robotic traffic. We further find that schema coverage calculations must account for differences in how KGs model their knowledge. In Wikidata, about 30\% of the items counted as queried ``classes'' in organic queries are referenced only as property values in SPARQL queries. Across both KGs, usage is highly concentrated on a small number of schema elements, while many others are rarely queried. Moreover, the most populated classes are not necessarily the most frequently queried. Our temporal analysis reveals a stable core of frequently used elements across seven equal-length intervals. Finally, we demonstrate the practical value of usage metadata through a type-suggestion experiment, in which rankings based on query activity in 2017 outperform those based on KG content in predicting type usage in 2018. These findings provide insights into how KGs are used and can inform KG documentation and schema design.
+\end{abstract}
+
+\begin{keyword}
+\kwd{Usage Metadata}
+\kwd{RDF Knowledge Graph}
+\kwd{SPARQL Query Logs}
+\end{keyword}
+
+\end{frontmatter}
+
+%%%%%%%%%%% The article body starts:
+
+\section{ Introduction }\label{s1}
+
+%%% comment: 
+
+
+Knowledge Graphs (KGs) are widely used as they are powerful representations of complex data. By organizing data into graph structures and ontologies, KGs facilitate semantic data integration, advanced search capabilities, and building neuro-symbolic  models \cite{abu2021domain,peng2023knowledge}. The Resource Description Framework (RDF) is a common model to implement a semantic KG. RDF KGs represent data as triples (subject-predicate-object), which allows for flexible and machine-readable descriptions of entities and their relationships. This standardized format is widely used for Linked Data on the Web \cite{ali2022survey}. SPARQL endpoints enable programmatic interaction with RDF KGs using the SPARQL language, and these interactions can be stored as logs in a web server. Analyzing the SPARQL query logs offers insight into what users are interested in and the manner in which they access desired information \cite{bielefeldt2018practical}, revealing patterns in computational demands, reliability, performance, user behavior, and data modeling decisions \cite{asprino2023your, mohammadi2022semi, Handschuh2010LearningFL,bonifati2017analytical,kaminski2018complexity, picalausa2011real,lorey2013detecting, raghuveer2012characterizing,rietveld2014man}. 
+
+
+Previous studies on SPARQL query logs have primarily focused on the syntax and structure of these queries. These studies have analyzed keyword usage (e.g., count of SELECT, ASK, UNION, OPTIONAL) and query shapes (e.g., chain, tree, cycle), and how these structural characteristics affect the computational complexity of query evaluation \cite{bonifati2020analytical, buil2015preliminary, saleem2015lsq,stadler2024lsq}. More recent work has begun to examine \emph{which} KG terms are queried: Bonifati et al. \cite{bonifati2019navigating} analyze predicate usage in Wikidata query logs, and Hammerer and Martens \cite{hammerer2025compendium} catalog the Wikidata IRIs used for transitive navigation. Asprino et al. \cite{asprino2023your} employed a content-centric approach to summarize query logs and identified query templates that qualitatively characterize user queries, revealing patterns and contexts in which different KG types, relations, and instances are used.
+
+While these studies provide insight into particular elements and patterns of KG usage, they do not provide a KG-wide view of how much of its content is represented in query traffic. We investigate this broader view by asking how much of a KG is queried, how frequently its different parts are used, and how usage varies over time and between organic (human-driven) and robotic (bot-driven) query types. Such information constitutes usage metadata that can help identify highly used and underused parts of a KG and inform documentation, interface design, maintenance, and other usage-driven decisions. Our research seeks to answer two main questions: \textit{(1) How can we quantify the usage of a KG?} and (\textit{2) Do frequency distributions and rankings of used KG elements reveal different usage patterns across log intervals or between organic and robotic query types?}.
+
+% Knowing which parts of a KG are used, how often, and by which kind of user can guide its documentation, maintenance, and optimization.
+
+To make this notion of usage precise, we define KG usage at the schema level, using the schema as an abstraction of KG content. We refer to the set of distinct types and predicates of a KG as its \emph{schema elements}. In this definition, a \emph{type} (or class) is a resource used to classify instances, i.e., the object of a typing predicate such as \texttt{rdf:type}/\texttt{wdt:P31} or a subclass predicate such as \texttt{rdfs:subClassOf}/\texttt{wdt:P279}, while a \emph{predicate} is the property in a triple $(s,p,o)$. We adopt a pragmatic notion of \emph{explicit usage}, in which a schema element is considered used when its IRI is explicitly written in a query, because this captures what is directly expressed in observed query traffic and can serve as a signal of future demand for applications such as documentation, interface design, autocomplete, and schema deprecation. Elements reached only during query evaluation, for example through inference or property-path traversal, are therefore not counted.
+
+Our preliminary work \cite{mohammadi2024analyzing} examined schema coverage in Bio2RDF and reported that most of its types and predicates were referred to within 30 months of SPARQL query logs. That work provided an initial aggregate view of schema usage for a single KG, but did not capture element-level usage frequencies, differences between organic and robotic query types, or changes in usage over time. In this study, we extend this analysis to Wikidata and substantially broaden the characterization of schema usage. The main contributions of this paper, relative to our preliminary work \cite{mohammadi2024analyzing}, are as follows:
+
+\begin{enumerate}
+
+\item \textbf{A refined procedure for computing schema coverage from SPARQL query logs.} We strengthen the schema-coverage workflow through improved extraction of query triple patterns and KG schema elements, together with more robust preprocessing of raw query logs. We further extend the analysis with size-controlled rarefaction, equal-length temporal intervals, recurring query contexts of schema types, and the adoption of newly introduced schema elements, particularly predicates.
+
+\item \textbf{Extension of the schema-coverage method to Wikidata.} We adapt the method, originally developed for Bio2RDF's OWL-style schema, to Wikidata's item-based data model. This broadens the applicability of the approach across KGs with different data models. For Wikidata, we additionally quantify contamination from example queries and examine the relationship between KG content and query demand.
+
+\item \textbf{Organic vs. robotic queries.} We investigate whether schema usage differs between these two query types.
+
+\item \textbf{Characterization of schema-element usage patterns.} We compute schema-element usage-frequency distributions and conduct statistical assessments to evaluate the stability and change of schema-element usage across log intervals, KG versions, and query types.
+
+\item \textbf{A demonstration of downstream utility.} We evaluate the predictive value of usage metadata by using query logs from 2017 to generate a type-suggestion ranking and assessing how well it reflects actual type usage in 2018. We compare this usage-based ranking with a ranking based on KG content (number of instances per class).
+
+\end{enumerate}
+
+
+The remainder of the paper is organized as follows. Section~2 reviews related work on SPARQL query-log analysis. Section~3 describes the proposed methods. Section~4 presents the results, and Section~5 discusses the findings, their implications, and limitations. Section~6 concludes the paper.
+
+\section{Related Work}\label{s2}
+
+This study adopts a content-centric approach to analyzing SPARQL query logs. We therefore review the work most closely related to this type of analysis, as well as the datasets and query classification methods used to prepare our data.
+
+\textbf{Query Log Datasets.}
+Studies \cite{saleem2015lsq,stadler2024lsq} introduced the Linked SPARQL Queries Dataset (LSQ), a publicly accessible dataset of SPARQL queries extracted from KG endpoints. LSQ facilitates reuse by addressing restrictions that may limit access to raw query logs and by providing the logs in a standardized format for analysis. We access and download the query logs for this study through the LSQ SPARQL endpoint.
+
+\textbf{Organic and Robotic Queries.}
+Bielefeldt et al.\ \cite{bielefeldt2018practical,malyshev2018getting} introduced the distinction between organic and robotic SPARQL queries and proposed a method for partitioning Wikidata query logs accordingly. Robotic queries are generated by software tools or bots, whereas organic queries are associated with human interaction through browsers. Organic queries may more directly reflect end-user behavior, while robotic queries often support backend, analytical, or application-related tasks. By distinguishing these query types, the authors identified differences in their usage patterns and observed high volatility and unpredictability in Wikidata robotic traffic. We apply the classification method of \cite{malyshev2018getting} to classify queries in the Bio2RDF logs as organic or robotic.
+
+\textbf{Content-Centric Analysis.}
+Asprino et al.\ \cite{asprino2023your} introduced a content-centric method for analyzing LSQ logs. Their method, termed query-log summarization, categorizes SPARQL queries into common templates based on their content. By examining the ten most executed templates for each log, they identified common usage patterns and the prevalence of queries originating from a single code source. They also examined relationships among templates, finding that related templates often participate in common processes and are frequently executed by similar sets of hosts. Their analysis further identified relationships among queries across different logs, indicating systematic and automated patterns of data querying. This work provides qualitative insight into KG usage but does not quantify the extent of KG content usage.
+
+Closest to our content focus, Bonifati et al.\ \cite{bonifati2019navigating} quantify predicate usage in Wikidata query logs, while Hammerer and Martens \cite{hammerer2025compendium} enumerate the IRIs used in transitive navigation. These studies provide quantitative information about particular KG terms or forms of navigation, but not a KG-wide measure of schema usage. Our work complements these approaches by considering both types and predicates, quantifying schema coverage and schema-element usage frequency, and examining how usage varies across log intervals and between organic and robotic query types.
+
+\section{Method }\label{s3}
+The workflow comprises six main steps as illustrated in Figure \ref{fig:l1}, beginning with retrieving SPARQL logs and downloading KG versions that approximately align with query log periods. The second step involves extracting schema elements from the KG. Next, we clean the SPARQL logs (step 3) in preparation for extracting the schema elements used within these logs (step 4). The fifth step involves calculating SPARQL schema coverage to measure the extent to which the KG schema is referred to in the query logs. Finally, we perform various analyses to discover usage patterns. Details of each step are described in the following subsections. 
+
+\begin{figure} 
+    \centering
+    \includegraphics[width=0.8\textwidth]{image14.png} 
+    \caption{Workflow of the proposed method }
+    \label{fig:l1}
+\end{figure}
+
+
+\subsection{Datasets}\label{sec:claaifyOrgRobo}
+Schema coverage is computed by comparing the schema elements referred to in the query logs with the full set of schema elements extracted from the corresponding KG. Accordingly, the analysis uses both KG data and SPARQL query logs for each dataset.
+
+\textbf{RDF KGs.} We analyze two KGs: Bio2RDF and Wikidata. Bio2RDF is a domain-specific life-sciences KG with a compact, OWL-style schema \cite{belleau2008bio2rdf}. It was selected because large query logs are available, including logs that support analysis by query type. The number of queries per dataset ranges from approximately 0.1 million to 81 million; full counts are reported in Tables~\ref{tab:1} and~\ref{tab:2}. Wikidata is a broad, general-purpose KG with a substantially larger schema and a different modeling approach.
+Our analysis spans Wikidata SPARQL query logs from 2017 to 2018. We therefore use Wikidata versions from 2017 and 2018, which provide the closest available alignment with the query-log periods. Using both versions also allows us to examine changes in schema coverage as Wikidata evolves. We downloaded these two Wikidata dumps from the Internet Archive\footnote{Wikidata version 2017: \url{https://archive.org/download/wikibase-wikidatawiki-20170821} and Wikidata version 2018: \url{https://archive.org/download/wikibase-wikidatawiki-20180205}} and hosted them locally using Blazegraph.
+
+
+For Bio2RDF, the analysis covers two query-log periods, one beginning in 2013 and the other in 2019. Unlike Wikidata, contemporaneous Bio2RDF KG snapshots were not available for these periods. We therefore use the 2024 public endpoint\footnote{\url{https://Bio2RDF.org/sparql/}}. Because the live endpoint may change over time, we save and release the exact set of types and predicates extracted from the 2024 endpoint that underlies this analysis.
+
+\textbf{SPARQL Query Logs.}
+The query logs are primarily retrieved from the Linked SPARQL Queries Dataset 2.0 endpoint\footnote{\url{https://lsq.data.dice-research.org/sparql}} using the query illustrated in Listing~\ref{lst:SPARQL_query}. This query extracts the query text and execution time from 24 datasets in LSQ 2.0 \cite{stadler2024lsq}, including 23 Bio2RDF datasets and one Wikidata query dataset. We additionally downloaded Bio2RDF logs from Dumontier's lab repository\footnote{\url{https://download.dumontierlab.com/Bio2RDF/logs/}} and Wikidata query logs from the International Center for Computational Logic\footnote{\url{https://iccl.inf.tu-dresden.de/web/Wikidata_SPARQL_Logs/en}}.
+
+For the temporal analyses, we use Wikidata intervals~1 and~7 from the ICCL/Dresden release. These intervals provide the organic/robotic partition together with sufficient query volume and span approximately one year, from 2017 to 2018, aligning with the 2017 and 2018 KG dumps used in our analysis. For Bio2RDF, the 2013 and 2019 periods correspond to the two available log dumps from LSQ and the Dumontier-lab repository, respectively. Because the log periods differ in length, all frequency analyses use \emph{time-normalized} counts (Section~\ref{sec:s61}). One month is defined as a fixed 30-day period, and the duration of each log in months is computed as $(\text{end date}-\text{start date})/30$ days.
+\begin{center}
+\begin{minipage}{0.8\textwidth}  % Adjust the width as needed
+\begin{lstlisting}[label={lst:SPARQL_query},linewidth=\linewidth, caption={The templated SPARQL query against the LSQ SPARQL endpoint to retrieve SPARQL queries for selected datasets.}]
+PREFIX lsqv: <http://lsq.aksw.org/vocab#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+SELECT DISTINCT ?text ?timeStamp
+
+FROM <http://lsq.aksw.org/{dataset_name}>
+
+WHERE {
+    ?query  lsqv:text          ?text .
+    ?query  lsqv:hasRemoteExec ?re .
+    ?re     prov:atTime        ?timeStamp .
+}
+\end{lstlisting}
+% \label{lst:SPARQL_query}
+\end{minipage}
+\end{center}
+
+We analyze organic and robotic queries (Section~\ref{s2}) separately, since pooling them would mix human and automated usage and could let high-volume automated traffic mask human usage patterns. The Wikidata query logs include an organic/robotic classification provided by the dataset authors~\cite{malyshev2018getting}.
+Bio2RDF does not provide this distinction, but its 2019 query log includes
+user-agent information, allowing us to construct corresponding organic and
+robotic subsets. To do so, we follow the user-agent-based classification of
+Bielefeldt et al.\ \cite{bielefeldt2018practical, malyshev2018getting}.
+
+In their approach, browser user agents provide the initial indication of
+organic traffic, whereas non-browser user agents indicate robotic traffic.
+They further refine this initial classification using abstract query patterns,
+tool-identifying comments, and source-specific rules, with individual sources
+manually assigned when necessary. This refinement also allows browser traffic
+to be classified as robotic when its query behavior indicates automated use.
+For Bio2RDF, we use the initial user-agent criterion without this additional
+source-specific refinement, which would require a separate analysis and
+classification of Bio2RDF-specific traffic patterns and sources. Consequently, our Bio2RDF organic/robotic classification should be regarded as a user-agent-based proxy:
+``organic'' denotes browser-labelled traffic rather than a definitive identification of human-generated queries. The criteria used for classification are as follows:
+
+\textbf{Organic:} If the user agent string contains indicators commonly associated with web browsers, such as "Mozilla," "Chrome," "Safari," "Firefox," "Edge," or "Opera," it was classified as organic. These are typically representative of human users.
+
+\textbf{Robotic:} Entries whose user agent lacks browser indicators were classified as robotic. In practice these agents carry terms such as "Apache," "HttpClient," "Crawler," "sparqlwrapper," "python," or "Java," which are linked to automated scripts or bots; however, the operational rule is the complement of the organic test (any non-browser, non-empty agent), so that agents not matching a fixed keyword list are still treated as robotic rather than discarded.
+
+\textbf{No agent:} A small number of entries carry no user-agent string and cannot be assigned to either class; they are excluded from the organic/robotic split.
+
+\subsection{Extracting Total Schema Elements}\label{sec:threetwo}
+
+In this study, the \emph{schema} of a KG is the set of its distinct \emph{types} (classes) and \emph{predicates}. A \emph{schema element} is one such type or predicate. A \emph{schema (type) pattern} is a triple pattern at the schema level, $(\text{type}_1,\ \text{predicate},\ \text{type}_2)$, i.e., an edge of the schema graph connecting instances of $\text{type}_1$ to instances of $\text{type}_2$ via $\text{predicate}$. We extract these schema elements directly from the data of each KG because neither KG ships a single authoritative schema document that matches the deployed data.
+
+Listing~\ref{lst:l2} presents the pseudocode and queries used to extract the schema of a KG. The extraction process involves two main queries. Query~1 (line 7 in Listing~\ref{lst:l2}) retrieves all types, while Query~2 (line 13 in Listing~\ref{lst:l2}) extracts relationships between instances of different types. Using two optimized queries instead of a single complex query improved performance in large KGs, preventing timeout issues. For a few types, Query~2 still encountered timeouts due to the high number of instances and relationships; in such cases, simplified queries were used to mitigate the issue.
+
+For Bio2RDF, after extracting the elements through Queries 1 and 2, we apply an additional filter to retain only IRIs belonging to the Bio2RDF-specific vocabulary, following the template \url{http://Bio2RDF.org/DATASET_vocabulary:SCHEMA_ELEMENT}, while excluding the generic \verb|:Resource| element. This filter is applied to both types and predicates. It is particularly important for predicates extracted through Query 2, which identifies relationships between typed resources using the pattern \verb|?s a ?t . ?s ?p ?o . ?o a ?t'|. Without this filter, the query may also capture statements about the vocabulary itself, such as \verb|sgd_vocabulary:Resource rdf:type owl:Class|, introducing generic W3C terms (\verb|rdf:type|, \verb|rdfs:subClassOf|, \verb|owl:sameAs|, and \verb|owl:sourceIndividual|) that do not belong to the Bio2RDF vocabulary and would incorrectly enlarge the schema universe considered in our analysis.
+
+For Wikidata, \verb|wdt:P31| (instance of) and \verb|wdt:P279| (subclass of) replace \verb|rdf:type| and \verb|rdfs:subClassOf|, respectively, while predicates are identified from the \verb|wdt:P| property namespace. Since Wikidata does not use named subgraphs, the Graph component is omitted from Query~2.
+
+
+
+
+
+\begin{center}
+\begin{minipage}{0.76\textwidth} % Adjust width here (e.g., 0.9 for 90% of text width)
+\begin{lstlisting}[label={lst:l2},caption={Pseudocode to extract KG schema. KG schema extraction is consist of two queries, Query 1 and Query 2.}]
+for graph in the KG:
+        for each property in ['type_property', 'subclass_property']:
+            Execute Query_1 to get subject_types
+            for each subject_type and property in ['type_property', 'subclass_property']:
+                execute Query_2 
+                
+Query_1:
+SELECT DISTINCT ?subject_type
+    WHERE {
+        GRAPH <{graph}> {
+            ?s {property} ?subject_type . } }
+
+Query_2:
+SELECT DISTINCT subject_type ?p ?object_type
+WHERE {
+    GRAPH <{graph}> {
+        ?s {property} {subject_type} .
+        ?s ?p ?o .
+        ?o {property} ?object_type .  }} 
+                    
+\end{lstlisting}
+\end{minipage}
+\end{center}
+
+\subsection{Preprocessing SPARQL Queries}
+
+We first clean the raw SPARQL query text and then extract unique queries, storing each query along with its respective execution count. Specifically, we (i) fully percent-decode the query text; (ii) remove the trailing chain of HTTP query-string parameters that the log capture appended to the SPARQL text (queries were submitted as \texttt{GET /sparql?query=<SPARQL>\&format=...\&timeout=...\&callback=...}); we strip a terminal run of \texttt{\&key=value} segments, anchored to the end of the string so that IRIs containing \texttt{\&} mid-query are not affected; and (iii) collapse runs of whitespace (spaces, tabs, and newlines) to a single space and trim leading and trailing whitespace. Deduplication is then performed on the cleaned query text, so queries differing only in incidental HTTP artifacts or whitespace are treated as identical.
+
+We count over \emph{unique} queries because our questions concern the \emph{diversity} of schema elements that users and tools query, and deduplication prevents a small number of very high-frequency automated queries from dominating the distribution. We note that repetition is itself a meaningful signal of demand; deduplication is a deliberate choice to measure intent diversity rather than execution volume, and a complementary volume-weighted analysis is a natural extension.
+
+Before parsing, we incorporate essential RDF syntax prefixes (such as \texttt{rdf}, \texttt{rdfs}, and \texttt{owl}) when they are used but not explicitly declared. While Virtuoso pre-registers these prefixes (allowing users to omit them) our parser, \texttt{sparqljs}\footnote{https://www.npmjs.com/package/sparqljs}, does not support this feature. Therefore, we add the necessary missing prefixes to ensure proper parsing without duplicating or overriding prefixes already declared in the query.
+
+After preprocessing, we parse the queries using \texttt{sparqljs}, a SPARQL~1.1 parser implemented in JavaScript, to eliminate queries that are not syntactically valid and to obtain the parse tree of each query for content extraction. All validity counts and all used-schema-element counts reported in this paper are produced by this \texttt{sparqljs} path. Our released code additionally implements two alternative back-ends, \texttt{rdflib} (Python) and \texttt{pyoxigraph} (Rust), which we use only as an independent check that the validity rates are not an artifact of a single parser (Section~\ref{s4.3}). A parse tree represents the syntactic structure of a query, breaking it down into its components, such as subjects, predicates, and objects. The same preprocessing is applied identically to both the Bio2RDF and Wikidata logs. The output of this preprocessing is a set of unique, cleaned, valid queries.
+
+\subsection{Extracting Used Schema Elements }\label{sec:used}
+We write a Python script to extract ``used schema elements'' from the parse trees of the queries. We first identify the subject, predicate, and object IRIs within each query's parse tree. Then, we determine the intersection of these IRIs with the total schema elements that were retrieved earlier.
+
+
+Throughout, a schema element is counted as \emph{used} if it is \emph{explicitly referenced}, i.e., its IRI is written in the query text, following the \emph{explicit usage} notion introduced in Section~\ref{s1}. We deliberately adopt this explicit-reference notion rather than a closure- or answer-based (\emph{semantic}, effective) one.
+
+For example, the query
+\texttt{?horse wdt:P31/wdt:P279* wd:Q726}
+references the predicates \texttt{P31} and \texttt{P279} and the type \texttt{Q726}; these three are therefore counted as used schema elements. The \texttt{wdt:P279*} closure means that the query may also retrieve subclasses of horse, such as \emph{racehorse} (\texttt{Q2442470}), but those subclass IRIs are not written explicitly in the query and are therefore not counted as used. A similar distinction applies to property hierarchies.
+
+This explicit-reference definition allows schema usage to be measured directly from the query text without attributing to a query schema elements that are only reached indirectly during evaluation.
+
+To assess how much an alternative closure-based notion could differ from explicit usage, we additionally examine property-path usage. In particular, for subclass-traversing paths such as \texttt{wdt:P279*} and \texttt{wdt:P31/wdt:P279*}, we compute the transitive subclass closure of the explicitly referenced anchor classes. This sensitivity analysis is reported in section~\ref{sec:Explicit_result}.
+
+\subsection{Calculating Schema Coverage}
+
+Equation~\ref{eq:1} is used to calculate SPARQL Schema Coverage (SC). This metric quantifies the proportion of the KG schema that is explicitly referenced by the queries. SC is the ratio of Used Schema Elements (USE) to Total Schema Elements (TSE) in the KG, multiplied by 100 to express the result as a percentage. TSE is the count of all distinct types and predicates in the KG, while USE is the count of those types and predicates found in the SPARQL query logs. We obtain the values for USE and TSE from the previously described steps.
+
+Coverage is always reported against a \emph{clearly delimited reference set}: the numerator and denominator are derived from the same set of subgraphs (Section~\ref{s4.1}), and we report coverage for types and predicates separately (Table~\ref{tab:4}) rather than only for their combined set. Because the type sets of Bio2RDF and Wikidata are constructed differently (OWL-style vocabulary IRIs vs.\ the data-driven \texttt{wdt:P31}/\texttt{wdt:P279} operationalization of Section~\ref{sec:threetwo}) and differ greatly in scale, coverage percentages are meaningful \emph{within} a KG (across query types and time) but should not be interpreted as direct cross-KG comparisons.
+
+\begin{equation}
+SC (\%) = \left( \frac{USE}{TSE} \right) \times 100
+\label{eq:1}
+\end{equation}
+
+
+
+\subsection{Identifying Content Usage Patterns}\label{sec:s6}
+Up to this point, we have introduced a method for calculating SPARQL schema coverage, which measures the proportion of schema elements in a KG that are queried. However, this metric alone does not reveal how frequently individual schema elements are used or whether their usage is consistent over time. Step six involves analyzing the frequency distribution of the schema elements, identifying frequently used elements, and detecting commonalities in robotic and organic logs, or across different time periods. Additionally, we apply statistical tests, including the Wilcoxon signed-rank test~\cite{wilcoxon1945individual} and Spearman's rank correlation coefficient~\cite{spearman1961proof}, to assess the consistency and changes in the frequency and ranking of schema element usage over time. The following sections provide a detailed explanation of these methods, with the findings presented in the Results section.
+
+\subsubsection{Frequency Distribution of Schema Elements and Temporal Dynamics}\label{sec:s61}
+To analyze and compare the frequency distributions of schema elements across multiple datasets, we normalize the usage count of each element to account for varying time intervals. We calculate the monthly frequency of each element by dividing its total count by the log collection period expressed in months (Equation \ref{eq:2}). Here one month is a fixed 30-day period, so the normalized count has units of \emph{uses per 30-day month}. To reduce skewness and enhance interpretability, we apply a logarithmic transformation ($\log_{10}$) to these normalized counts. Finally, we visualize the normalized frequency distribution of schema elements across different datasets to facilitate comparison.
+
+\begin{equation}
+\text{Normalized count} = \frac{\text{Total count}}{\text{log collection period}}
+\label{eq:2}
+\end{equation}
+
+Before comparing the two intervals statistically, we must decide whether a parametric (normality-assuming) test is appropriate. The Shapiro--Wilk test \cite{shapiro1965analysis} (Equation~\ref{eq:shapiro}) assesses whether a sample plausibly comes from a normal distribution; we use it purely as a precondition check. We apply it to the per-element \emph{change} in normalized usage frequency between the two intervals (defined below). Thus, the normality assumption concerns the distribution of these numerical differences.
+
+\begin{equation}
+SW = \frac{\left( \sum_{i=1}^n a_i x_i \right)^2}{\sum_{i=1}^n (x_i - \bar{x})^2}
+\label{eq:shapiro}
+\end{equation}
+
+where the \( x_i \) are the ordered sample values, \( \bar{x} \) is the sample mean, and the \( a_i \) are the Shapiro--Wilk coefficients, i.e., tabulated constants derived from the expected values and covariances of the order statistics of a standard-normal sample of size \( n \). In our case each \( x_i \) is, for one schema element common to both intervals, the change in its normalized monthly usage frequency from the first interval to the second (interval-2 value minus interval-1 value).
+
+
+The test returned $p \approx 0$ for both the Wikidata and Bio2RDF interval pairs, so the per-element changes are not normally distributed. We therefore use the non-parametric Wilcoxon signed-rank test (Equation~\ref{eq:wilcoxon}), which compares the same schema element measured in two intervals (a paired design) without assuming normality, to test whether usage frequencies shifted significantly between the two intervals.
+
+\begin{equation}
+W = \sum_{i=1}^n \text{sign}(d_i) R_i
+\label{eq:wilcoxon}
+\end{equation}
+
+where \(d_i\) is the difference between the usage frequency of schema elements (in two intervals), \( \text{sign}(d_i) \) is the sign of \(d_i\), and \(R_i\) is the rank of the absolute differences.
+
+
+\paragraph{\textbf{Changes in Used Schema Element Ranking.}}
+The Wilcoxon test assesses whether schema-element usage frequencies change over time, but it does not indicate whether elements maintain their usage ranking across intervals (e.g., whether the most frequently used elements in interval~1 remain the most frequently used in interval~2). We therefore compute Spearman's rank correlation coefficient (\(\rho\)) between the rankings of two intervals obtained by ordering elements according to their normalized usage frequency within each interval (rank~1 = most frequently used)(Equation~\ref{eq:4}). Spearman's \( \rho \) is the Pearson correlation of the ranks; it summarizes in a single number in \([-1,1]\) whether elements that were popular in one interval remained popular in the other, and it is distribution-free, which suits our non-normal data. Here \( d_i \) is the difference between the ranks of schema element \( i \) in the two intervals, and \( n \) is the number of common schema elements \cite{spearman1961proof}. We use Spearman's \( \rho \) as a compact measure of temporal \emph{stability}, complementing the Wilcoxon test.
+\begin{equation}
+\rho = 1 - \frac{6 \sum d_i^2}{n(n^2 - 1)}
+\label{eq:4}
+\end{equation}
+
+% To measure the proportion of schema element pairs that maintain their relative rank ordering between the two intervals, we calculate the concordance index (equation~\ref{eq:5}), where concordant pairs are defined as a pair of schema elements \( (i, j) \) that their relative ranks are the same in both intervals.
+
+% \begin{equation}
+%     \text{C-index} = \frac{\text{Number of concordant pairs}}{\text{Total number of pairs}}
+%     \label{eq:5}
+% \end{equation}
+
+
+\subsubsection{Frequent Schema Elements} \label{sec:s62}
+We analyze the most frequently queried schema types from robotic and organic logs of Wikidata and Bio2RDF to identify elements that persist across different time intervals and log types. This focus on the most frequent elements is similar in spirit to the predicate-frequency analysis of Bonifati et al.\ \cite{bonifati2019navigating}, to which we add the temporal and organic/robotic dimensions. While our ranking analysis of all schema elements reveals broad usage dynamics and temporal shifts, here we focus on whether a subset of frequently accessed elements remains consistently prominent over time, indicating a stable core of the KG.
+
+To investigate the stable core, we first examine the top 10 schema types in each dataset, as they represent the most frequently queried components, as well as the top 50 types. The top 50 threshold strikes a balance by providing a more comprehensive view of usage patterns compared to the top 10 while still avoiding the inclusion of many low-frequency types. For example, in Wikidata 2017, the frequency for types ranked 51 to 3560 ranges from 149 to 1, whereas the top 50 types have frequencies between 6,962 and 150. 
+
+
+\section{Results}\label{s4}
+In this section, we describe the results of the various steps in the method, including the retrieval of datasets, the pre-processing of SPARQL queries, the extraction of all schema elements, the extraction of the schema elements used, the calculation of the SPARQL schema coverage, and the analysis of usage patterns.
+
+\subsection{Dataset Retrieval }\label{s4.1}
+Table \ref{tab:1} provides an overview of the datasets retrieved for analysis, including the logs from Bio2RDF and Wikidata KGs for multiple periods and query types. We use a single naming convention of the form \emph{KG-agentType[-interval] period}; for example, \emph{Bio2RDF-all-2013} is the full 2013 Bio2RDF log and \emph{Wikidata-organic-int1 log2017} is interval~1 of the 2017 Wikidata organic log. Because most analyses evaluate a log against a specific KG version, we extend the same convention with the version it is paired with, written \emph{log\textlangle period\textrangle\_kg\textlangle version\textrangle}: for instance \emph{Bio2RDF-all-log2013\_kg2024} denotes the \emph{Bio2RDF-all-2013} log evaluated against the 2024 Bio2RDF schema. Tables~\ref{tab:1}--\ref{tab:5} and the figure panels use these two forms throughout, the plain form where only the log matters and the paired form where the KG version does. The \emph{Bio2RDF-all-2013} log originates from LSQ and spans 16.79 months, from May 2013 to September 2014, containing 31,950,877 queries. This LSQ-derived dataset lacks user-agent information and only includes the \texttt{lsqv:hostHash} property, an anonymized hash of the host or IP address issuing each query; the LSQ release therefore cannot itself be split into organic and robotic. To recover that split for the 2013 era we additionally obtained the \emph{raw} Bio2RDF server access log (the upstream source from which LSQ was built, spanning May 2013--September 2015), which retains user agents; we use it to characterize 2013-era organic vs.\ robotic traffic in Section~\ref{sec:bio2013}. The second dataset, \emph{Bio2RDF-all-2019}, covers a longer period of 29.93 months, from January 2019 to July 2021. It comprises 3,880,960 log entries. Of these, 3,212 are server-side log lines that contain no SPARQL query, leaving 3,877,748 SPARQL queries. This dataset retains user-agent information, allowing us to separate robotic (3,816,776) and organic (56,736) queries; a further 7,427 queries lack user-agent information and are excluded from the split.
+
+Wikidata logs contain both organic and robotic queries. The \emph{Wikidata-organic-full log2017} spans 9.43 months, from June 2017 to March 2018, and consists of 3,298,254 organic queries. The shorter intervals used for the temporal comparison each cover 0.88 months: \emph{Wikidata-organic-int1 log2017} and \emph{Wikidata-organic-int7 log2018} comprise 192,331 and 872,556 organic queries, respectively, while \emph{Wikidata-robotic-int1 log 2017} and \emph{Wikidata-robotic-int7 log2018} contain 59,355,579 and 81,339,186 robotic queries, respectively.
+
+\begin{table}[h!]
+\centering
+\caption{Results of the data retrieval step. Datasets follow the naming convention \emph{KG-agenttype[-interval] period}; ``All'' denotes the union of organic and robotic queries.}
+\label{tab:1}
+\begin{tabular}{l|r|l|r} 
+\hline
+\textbf{Dataset} & \#\textbf{Queries} & \textbf{log collection period} & \textbf{Duration (months)} \\ \hline
+Bio2RDF All log2013 & 31,950,877 & 2013-05-05 to 2014-09-28 & 16.79 \\ 
+Bio2RDF All log2019 & 3,880,960  & 2019-01-07 to 2021-07-06 & 29.93 \\ 
+Bio2RDF robotic log2019 & 3,816,776  & 2019-01-07 to 2021-07-06 & 29.93 \\ 
+Bio2RDF organic log2019 & 56,736 & 2019-01-07 to 2021-07-06 & 29.93 \\ 
+Wikidata organic-full log2017 & 3,530,948 & 2017-06-11 to 2018-03-25 & 9.43 \\ 
+Wikidata robotic-int1 log2017 & 59,355,579 & 2017-06-12 to 2017-07-09 & 0.88 \\ 
+Wikidata robotic-int7 log2018 & 81,339,186 & 2018-02-26 to 2018-03-25 & 0.88 \\ 
+ Wikidata organic-int1 log2017&
+192,331&
+2017-06-12 to 2017-07-09&
+0.88\\
+Wikidata organic-int7 log2018&
+872,556&
+ 2018-02-26 to 2018-03-25&
+0.88\\
+\hline
+\end{tabular}
+\end{table}
+
+During our analysis in 2024, the Bio2RDF SPARQL endpoint contained 26 subgraphs/datasets. However, the Bio2RDF log2013 and Bio2RDF log2019 datasets do not contain query logs corresponding to all 26 subgraphs. Figures \ref{fig:l3} and \ref{fig:l4} provide details through Venn diagrams: Figure \ref{fig:l3} illustrates the overlap between the Bio2RDF log2013 datasets and the KG subgraphs, while Figure \ref{fig:l4} represents the Bio2RDF log2019 datasets compared to the KG subgraphs in the 2024 endpoint. This comparison highlights the importance of using a consistent reference set when calculating schema coverage (Equation \ref{eq:1}). That is, the numerator and denominator (i.e., used and total schema elements) should be derived from the same set of datasets, ensuring alignment between KG subgraphs and log datasets.
+
+The Venn diagram in Figure \ref{fig:l3} compares the datasets included in Bio2RDF log2013 with the subgraphs in Bio2RDF KG2024. The left oval represents datasets unique to Bio2RDF log2013. The overlapping section in the center lists 17 datasets common to both Bio2RDF log2013 and Bio2RDF KG2024. The right oval represents datasets unique to Bio2RDF KG2024.
+
+
+The Venn diagram in Figure \ref{fig:l4} compares the datasets included in Bio2RDF log2019 with the subgraphs in Bio2RDF KG2024. The left oval represents datasets unique to Bio2RDF log2019. The overlapping section in the center lists 22 datasets common to both Bio2RDF log2019 and Bio2RDF KG2024. The right oval represents datasets unique to Bio2RDF KG2024. 
+
+The  dataset "Bio2RDF" in log2019 refers to the logs of a general endpoint for all subgraphs and may include queries to the HP, ECO, APO, and GO subgraphs. This is because, historically, Bio2RDF maintained a distinct SPARQL endpoint for each subgraph. Later, a single general endpoint was introduced to host all subgraphs for querying.
+ 
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.53\textwidth]{image9.png} 
+    \caption{Venn diagram illustrating the overlap  between the Bio2RDF log2013 datasets and the Bio2RDF KG 2024
+}
+    \label{fig:l3}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.55\textwidth]{image8.png} 
+    \caption{ Venn diagram illustrating the overlap between the Bio2RDF log2019 datasets and the Bio2RDF KG 2024
+}
+     \label{fig:l4}
+\end{figure}
+
+
+\subsection{Extracting Total Schema Elements}
+Table \ref{tab:3} presents the statistics of total schema elements across different KG versions. Initially, the Bio2RDF schema comprised 166,444 unique types. After excluding types that do not adhere to the template \url{http://Bio2RDF.org/DATASET_vocabulary:SCHEMA_ELEMENT}',' 545 types remain. A further refinement, by excluding elements with the template \url{'http://Bio2RDF.org/DATASET_vocabulary:Resource,'} reduces the count to 350 types and 191 predicates, distributed across 26 subgraphs within the Bio2RDF KG on the 2024 endpoint. Out of these 26 subgraphs, only 17 have corresponding query logs available in the Bio2RDF log2013 dataset, as depicted in Figure \ref{fig:l3}. These 17 subgraphs contain 270 types and 125 predicates, in total 395 schema elements.
+
+As represented in Table \ref{tab:3}, the Wikidata KG version 2017 contains 103,355 types, whereas the Wikidata KG version 2018 contains 97,445 types, reflecting a reduction in the number of schema types. These results illustrate the variability in schema complexity with Wikidata exhibiting a larger and more diverse set of schema elements compared to Bio2RDF.
+\begin{table}[ht]
+\centering
+\caption{Total schema elements Statistics per KG version}
+\label{tab:3}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{l|r|r|r|r}
+\hline
+Source & Bio2RDF KG2024 (17 subgraphs) & Bio2RDF KG2024 (26 subgraphs) & Wikidata KG2017 & Wikidata KG2018 \\
+\hline
+Total number of distinct Elements & 395 & 541 & 104,286 & 98,436 \\
+Number of distinct Types & 270 & 350 & 103,355 & 97,445 \\
+Number of distinct Predicates & 125 & 191 & 931 & 991 \\
+\hline
+\end{tabular}
+}
+\end{table}
+
+% We reviewed the 416,896 queries in the Bio2RDF log 2019 that failed to parse. Approximately 300,000 of the 416,896 failures were simple templates with varying LIMIT and OFFSET values, as shown in Listing \ref{lst:third_list} 6 with a syntactic error. More than 1,819 of these queries were not SPARQL queries at all; rather, they were plain text, mostly in English. For example, one such message reads: "I love your blog... very nice colors \& theme. Did you make ...". Interestingly, the execution agent for these queries is Mozilla, rather than Java, Python, or any web crawler. Nine queries contained only the string "/sparql." 
+% \begin{center}
+% \begin{minipage}{0.76\textwidth} % Adjust width here (e.g., 0.9 for 90% of text width)
+% \begin{lstlisting}[caption={The templated SPARQL query against the LSQ SPARQL endpoint to retrieve SPARQL queries for selected datasets.}]
+% -- Query 1
+
+%     SELECT ?r (COUNT(*) AS ?count) WHERE { ?r ?s ?o } 
+%     OFFSET 177863205 LIMIT 1000 
+%     GROUP BY ?rOFFSET 0 LIMIT 10000
+    
+%  -- Query 2
+ 
+%     SELECT ?r (COUNT(*) AS ?count) WHERE { ?r ?s ?o } 
+%     OFFSET 62950773 LIMIT 1000 
+%     GROUP BY ?rOFFSET 0 LIMIT 10000
+    
+% -- Query 3
+
+%     SELECT ?r (COUNT(*) AS ?count) WHERE { ?r ?s ?o } 
+%     OFFSET 85005378 LIMIT 1000 
+%     GROUP BY ?rOFFSET 0 LIMIT 10000
+
+% \end{lstlisting}
+% \label{lst:third_list}
+% \end{minipage}
+% \end{center}
+
+\subsection{Preprocessing SPARQL Queries}\label{s4.3}
+
+Table~\ref{tab:2} summarizes the number of queries (\#SPARQL Queries), unique queries (\#Unique), queries with incorrect syntax (\#Failed to parse), and unique syntactically valid queries (\#Valid) across all datasets. For \emph{Bio2RDF-all-2019}, the number of valid queries differs from that reported in our preliminary work \cite{mohammadi2024analyzing} because the preprocessing procedure was refined to better handle appended HTTP query-string parameters and to perform this cleaning before deduplication.
+
+\begin{table}[ht]
+\centering
+\caption{Results of parsing and validating the query logs.}
+\label{tab:2}
+\begin{tabular}{l|r|r|r|r}
+\hline
+Dataset & \#SPARQL Queries & \#Unique & \#Failed to parse & \#Valid \\
+\hline
+Bio2RDF All log2013 & 31,950,877 & 1,519,681 & 2,521 & 1,517,160 \\
+Bio2RDF All log2019 & 3,880,939 & 1,050,616 & 9,950 & 1,040,666 \\
+Bio2RDF robotic log2019 & 3,816,776 & 1,040,356 & 5,525 & 1,034,831 \\
+Bio2RDF organic log2019 & 56,736 & 12,579 & 4,439 & 8,140 \\
+Wikidata organic-full log2017 & 3,530,948 & 859,290 & 321 & 858,969 \\
+Wikidata robotic-int1 log2017 & 59,355,579 & 8,234,089 & 20 & 8,234,069 \\
+Wikidata robotic-int7 log2018 & 81,339,186 & 18,939,743 & 86 & 18,939,657 \\
+Wikidata organic-int1 log2017 & 192,330 & 88,514 & 23 & 88,491 \\
+Wikidata organic-int7 log2018 & 872,555 & 185,478 & 35 & 185,443 \\
+\hline
+\end{tabular}
+\end{table}
+
+
+We further examine the invalid queries in the Bio2RDF~2019 logs to provide context for the validity counts reported in Table~\ref{tab:2}. We also evaluate whether the choice of parser affects the validity classification.
+
+First, in the Bio2RDF~2019 logs, organic and robotic queries differ substantially in their validity rates. About 99.5\% of unique robotic queries parse, whereas a large fraction of unique organic entries are not SPARQL at all. Inspection of these entries shows injected non-SPARQL text, mostly blog-comment spam submitted to the public endpoint form (one entry reads ``I love your blog... very nice colors \& theme''), together with nine entries consisting only of the string \texttt{/sparql}. This reflects the use of an open web form on a public endpoint rather than a general characteristic of human querying. 
+
+
+Second, some queries use Virtuoso-specific features, such as \texttt{bif:contains}, \texttt{OPTION}, and \texttt{LIKE}, which occur much more often in organic than robotic queries. We report this pattern only for the Bio2RDF logs, since it may be related to the web form through which organic users access the endpoint rather than to a general difference between human and automated queries.
+
+Third, we assess whether validity depends on the parser. In addition to \texttt{sparqljs}, used for the reported validity counts, we validate the queries with two other SPARQL~1.1 parsers, RDFLib and pyoxigraph. The three parsers agree on 98--99\% of validity classifications.
+
+\subsection{Extracting Used Schema Elements} 
+Table \ref{tab:4} presents the statistics of used schema elements in various datasets, detailing the total number of distinct elements, types, and predicates identified in the queries. From Bio2RDF All log2019\_kg2024, 525 distinct elements were extracted, comprising 334 distinct types and 191 distinct predicates. In comparison, Bio2RDF All log2013\_kg2024 contains 313 distinct elements, with 227 distinct types and 86 predicates. The robotic queries for Bio2RDF log2019 match the All log2019\_kg2024 dataset, both reporting 525 distinct elements, 334 classes, and 191 predicates, while the organic queries yield a much smaller subset of 113 elements, 58 types, and 55 predicates.
+
+For Wikidata, log2017\_kg2017 includes 13,576 distinct elements, 12,773 classes and 803 predicates, while log2017\_kg2018 has 13,900 distinct elements, consisting of 13,054 types and 846 predicates. The robotic queries for Wikidata scale significantly larger, with robotic log2017\_kg2017 containing 59,603 elements, 58,680 types, and 923 predicates, and robotic log2018\_kg2018 reporting 59,582 elements, 58,648 types, and 934 predicates. These counts use the explicit-reference definition of schema usage introduced in Section~\ref{sec:used}. We examine the sensitivity of the resulting coverage values to a closure-based definition below.
+\begin{table}[ht]
+\centering
+\caption{Used schema-element statistics. Each row is based on a \emph{pair} of datasets: a query log and the KG version it is evaluated against (e.g.\ \emph{Bio2RDF-all-log2013\_kg2024} = the 2013 log matched against the 2024 KG). Counts are over unique normalized queries.}
+\label{tab:4}
+\begin{tabular}{l|r|r|r}
+\hline
+Dataset & Total number of distinct Elements & Number of distinct Types & Number of distinct Predicates \\
+\hline
+Bio2RDF All log2013\_kg2024 & 313 & 227 & 86 \\
+Bio2RDF All log2019\_kg2024 & 525 & 334 & 191 \\
+Bio2RDF robotic log2019\_kg2024 &  525 & 334 & 191 \\
+Bio2RDF organic log2019\_kg2024 &  113 & 58 & 55 \\
+Wikidata organic-full log2017\_kg2017 & 13,576 & 12,773 & 803 \\
+Wikidata organic-full log2017\_kg2018 & 13,900 & 13,054 & 846 \\
+Wikidata robotic-int1 log2017\_kg2017 & 59,603 & 58,680 & 923 \\
+Wikidata robotic-int7 log2018\_kg2018 & 59,582 & 58,648 & 934 \\
+Wikidata organic-int1 log2017\_kg2017 & 4,041 & 3,559 & 482 \\
+Wikidata organic-int7 log2018\_kg2018 & 4,859 & 4,310 & 549 \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Calculating SPARQL Schema Coverage}\label{s4.5}
+Table \ref{tab:5} presents the SPARQL schema coverage of datasets and provides insight into the extent to which schema elements of the KGs are used in SPARQL queries. Bio2RDF All log2019\_kg2024 and Bio2RDF robotic log2019\_kg2024 achieved the highest schema coverage at 97.04\%, indicating that nearly all schema elements were queried at least once. This is followed by Bio2RDF All log2013\_kg2024, which achieved a schema coverage of 79.24\%.  
+
+In contrast, the Bio2RDF Organic log2019\_kg2024 exhibited a much lower schema coverage of 20.89\%. Similarly, the schema coverage for Wikidata robotic queries in log2017\_kg2017 and log2018\_kg2018 was moderate, at 57.13\% and 60.51\%, respectively. However, the schema coverage for Wikidata All organic queries in log2017\_kg2017 and log2018\_kg2018 was significantly lower, at 13.02\% and 14.11\%, respectively.
+
+\begin{table}[ht]
+\centering
+\caption{SPARQL schema coverage. Each row pairs a query log with a KG version}
+\label{tab:5}
+\begin{tabular}{l|r}
+\hline
+Dataset & SC \\
+\hline
+Bio2RDF All log2013\_kg2024 & 79.24\% \\
+Bio2RDF All log2019\_kg2024 & 97.04\% \\
+\textbf{Bio2RDF robotic }log2019\_kg2024 & \textbf{97.04}\%\\
+Bio2RDF organic log2019\_kg2024 & 20.89\% \\
+Wikidata organic-full log2017\_kg2017 & 13.02\% \\
+Wikidata organic-full log2017\_kg2018 & 14.11\% \\
+Wikidata robotic-int1 log2017\_kg2017 & 57.13\% \\
+\textbf{Wikidata robotic-int7} log2018\_kg2018 & \textbf{60.51}\% \\
+Wikidata organic-int1 log2017\_kg2017 & 3.87\%  \\
+Wikidata organic-int7 log2018\_kg2018 & 4.93\%  \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Explicit Usage as the Basis for Schema Coverage.}\label{sec:Explicit_result}
+As introduced in Section~\ref{s1} and defined in Section~\ref{sec:used}, the schema coverage reported above is based on \emph{explicit usage}: a schema element is counted as used only when its IRI is explicitly referenced in the query text. We assess how much the resulting coverage could differ under a closure-based notion of usage by examining property-path usage.
+
+Property paths of any kind appear in only about 1\% of valid Bio2RDF organic queries (98 of 8{,}140), but in 21.1\% of Wikidata organic queries in 2017 (18{,}705 of 88{,}491) and 13.7\% in 2018 (25{,}351 of 185{,}443). Restricting the analysis to the transitively traversing \texttt{*} and \texttt{+} operators, which can reach additional schema elements, these operators appear in 16.6\% of Wikidata organic queries in 2017 (14{,}696 of 88{,}491). The explicit and closure-based notions therefore coincide for nearly all Bio2RDF queries, whereas for Wikidata a non-trivial fraction of queries traverse the subclass hierarchy.
+
+We can bound this difference directly. In the 2017 organic Wikidata queries, the subclass-traversing paths (\texttt{wdt:P279*} and \texttt{wdt:P31/wdt:P279*}) are anchored at 1{,}276 distinct classes. The transitive subclass closure of these anchors, computed from the 2017 dump's 2.08 million \texttt{P279} edges, spans 64{,}843 of the KG's approximately 103{,}000 classes, of which 62{,}410 are not named explicitly. A closure-based ``effective usage'' notion would therefore credit up to 62{,}410 additional types, raising organic coverage from approximately 4\% to 62\%.
+
+This difference is dominated by a small number of queries anchored at near-root classes. For example, \texttt{wdt:P279*} from \emph{entity} (\texttt{Q35120}), used in only 12 queries, has a closure of 64{,}356 classes, and \emph{concept} (\texttt{Q151885}) has a closure of 49{,}828, whereas typical anchors are much smaller (\emph{city}: 96; \emph{film}: 94; \emph{organization}: 3{,}538). Thus, a single query rooted at a very general class can cause a closure-based measure to count a large fraction of the ontology as used, conflating elements explicitly queried with elements that are only reachable through the hierarchy. These results support our use of explicit usage as the basis for schema coverage; alternative partially credited closure measures remain future work (Section~\ref{s5}).
+
+\subsubsection{Size-Controlled Coverage: Is the Organic/Robotic Gap a Sampling Artifact?}\label{sec:rarefaction}
+
+The organic and robotic logs differ substantially in size (Table~\ref{tab:2}), which raises the question of whether the difference in schema coverage reported in Table~\ref{tab:5} is partly due to unequal sampling. To examine this, we apply \emph{individual-based rarefaction} \cite{hurlbert1971nonconcept}. Because individual queries may reference different numbers of schema elements, the number of queries does not necessarily represent the same sampling effort. For example, one query may reference only two schema elements, whereas another may reference five. We therefore measure sampling effort using schema element occurrences rather than the number of queries. An occurrence is one reference to one schema element by one unique query. If the same element is referenced multiple times within a query, it is counted only once, and repeated executions of an identical query are not counted again. Summing these occurrences over the organic log gives 1{,}220 occurrences for \emph{Bio2RDF organic 2019} and 1{,}279{,}731 for \emph{Wikidata organic 2017}. For each larger robotic log, we estimate the expected number of distinct schema elements in a random subsample containing the same number of occurrences as the corresponding organic log.
+
+The rarefaction estimate is computed analytically using Hurlbert's expected richness formula. Let \(N\) be the total number of schema element occurrences in the robotic log, \(N_i\) the number of occurrences of schema element \(i\), and \(n\) the sampling effort to which the robotic log is rarefied. Thus, \(n=1{,}220\) for Bio2RDF and \(n=1{,}279{,}731\) for Wikidata. The probability that element \(i\) is absent from a sample of \(n\) occurrences drawn without replacement is
+
+\begin{equation}
+P(i\ \text{absent}) =
+\frac{\binom{N-N_i}{n}}{\binom{N}{n}}
+\label{eq:rarefaction_absent}
+\end{equation}
+
+Thus, the probability that the element is observed is one minus this value. Summing this probability over all schema elements gives the expected number of distinct schema elements at sampling effort \(n\):
+
+\begin{equation}
+E[S_n] =
+\sum_i
+\left(
+1 -
+\frac{\binom{N-N_i}{n}}
+     {\binom{N}{n}}
+\right)
+\label{eq:rarefaction_expected}
+\end{equation}
+
+For example, suppose a robotic log contains 10 schema element occurrences: element A occurs 5 times, B occurs 3 times, and C occurs 2 times. If the corresponding organic log contains 4 occurrences, rarefaction asks how many of A, B, and C we would expect to observe when sampling 4 of the 10 robotic occurrences. Elements that occur frequently have a higher probability of appearing in such a sample, whereas rare elements have a lower probability. The sum of these probabilities gives the expected number of distinct elements at the organic sampling effort.
+
+
+Figure~\ref{fig:rarefaction} shows the resulting rarefaction curves, and Table~\ref{tab:rarefaction} presents the comparison at the maximum common sampling effort, corresponding to the size of the organic log. One limitation should be considered. Individual-based rarefaction assumes that element occurrences are independent, whereas query traffic may contain similar queries submitted by the same client. Using deduplicated unique queries reduces this effect but does not eliminate it completely. Therefore, the equal-effort values should be interpreted as estimates. 
+
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.95\textwidth]{rarefaction.png}
+    \caption{Individual-based rarefaction curves (expected distinct schema elements vs.\ schema-element occurrences sampled, both axes log-scaled) for organic (green) and robotic (red) logs. The dotted line marks the maximum common sampling effort for the organic and robotic logs, corresponding to the size of the organic log. In Bio2RDF the two curves stay close across the shared sampling range, with the organic log slightly richer at the common effort. In Wikidata, organic richness exceeds robotic richness across much of the shared sampling range; the curves converge near the common effort, where the rarefied robotic log is very slightly richer (Table~\ref{tab:rarefaction}).}
+    \label{fig:rarefaction}
+\end{figure}
+
+\begin{table}[ht]
+\centering
+\caption{Schema coverage at equal sampling effort. Robotic logs are rarefied down to the number of schema-element occurrences observed in the corresponding organic log.}
+\label{tab:rarefaction}
+\begin{tabular}{l|r|r}
+\hline
+Comparison (equal effort) & Organic distinct elements (coverage) & Robotic distinct elements, rarefied (coverage) \\
+\hline
+Bio2RDF 2019 ($n=1{,}220$ occ.) & 113 (20.9\%) & $\approx$99 (18.4\%) \\
+Wikidata 2017 ($n=1{,}279{,}731$ occ.) & 13,576 (13.0\%) & $\approx$13,846 (13.3\%) \\
+\hline
+\end{tabular}
+\end{table}
+
+Controlling for sampling effort substantially reduces the apparent robotic advantage in both KGs. We express
+the equal effort comparison as the ratio of robotic to organic coverage, where
+a ratio of 1 indicates equal coverage.
+
+For Bio2RDF, at the maximum common sampling effort the robotic log
+recovers \emph{no} more distinct schema elements than the organic log
+(99 vs.\ 113; 18.4\% vs.\ 20.9\%). A Monte Carlo subsampling bootstrap
+(400 replicates, with the robotic log rarefied to the organic effort of
+1{,}220 occurrences) gives an equal effort ratio of
+0.88$\times$, 95\% CI [0.75, 1.02]. Because the confidence interval
+includes a ratio of 1, the two query types reach comparable breadth once effort
+is equalized. The large raw gap in Table~\ref{tab:5}
+(97\% vs.\ 21\%) is therefore largely attributable to the difference in log
+size.
+
+For Wikidata, at the maximum common sampling effort, the same
+bootstrap gives a ratio of only
+1.03$\times$, 95\% CI [1.02, 1.05]
+(robotic 13.3\% vs.\ organic 12.8\% of TSE). Across much of the shared sampling
+range, organic queries are richer per occurrence, while near the common effort
+the rarefied robotic log becomes slightly richer
+(Figure~\ref{fig:rarefaction}, right). The raw coverage gap in
+Table~\ref{tab:5} (57\% vs.\ 13\%, i.e.\ $4.4\times$) therefore decreases to
+about a 3\% relative difference once effort is equalized. This suggests that
+the raw gap is largely attributable to the much larger robotic log rather than
+to broader robotic interest.
+
+This size dependence is reinforced by how concentrated each log is on once-seen elements (Table~\ref{tab:singletons}). Two thirds of the schema elements counted for \emph{Wikidata-robotic-2017} are used exactly once; removing these singletons (the elements most exposed to one-off or erroneous uses) drops its coverage from 57.1\% to 18.9\% and shrinks the robotic-to-organic coverage ratio from $4.4\times$ to $2.0\times$. By contrast, \emph{Bio2RDF-robotic-2019} has a single singleton: its breadth is exercised repeatedly and is robust. In practical terms, for the two logs analysed here, robotic ``coverage'' on Wikidata largely reflects query volume and a long tail of one-off references, whereas on Bio2RDF it reflects systematic, repeated traversal of the schema. 
+
+
+\begin{table}[ht]
+\centering
+\caption{Singleton sensitivity. Schema elements used exactly once, and coverage with vs.\ without singletons (2017 logs for Wikidata, 2019 for Bio2RDF).}
+\label{tab:singletons}
+\begin{tabular}{l|r|r|r|r}
+\hline
+Log & Used elements & Singletons (\%) & Coverage & Coverage w/o singletons \\
+\hline
+Wikidata robotic & 59,603 & 39,900 (67\%) & 57.1\% & 18.9\% \\
+Wikidata organic (full) & 13,576 & 3,412 (25\%) & 13.0\% & 9.6\% \\
+Bio2RDF robotic & 525 & 1 (0.2\%) & 97.0\% & 96.9\% \\
+Bio2RDF organic & 113 & 32 (28\%) & 20.9\% & 15.0\% \\
+\hline
+\end{tabular}
+\end{table}
+
+
+\subsection{Bio2RDF-specific Analyses}\label{sec:bio2rdfresults}
+Having established the general coverage metric (Section~\ref{s4.5}) and the equal-effort comparison (Section~\ref{sec:rarefaction}), we now group the analyses that apply only to Bio2RDF: what its organic log actually contains, the recovery of an organic/robotic split for the 2013 era, and the effect of matching the schema to the release each log actually queried.
+
+\paragraph{\textbf{What the Bio2RDF organic-2019 log actually contains.}}
+The organic/robotic split (Section~\ref{sec:claaifyOrgRobo}) is a user-agent proxy, and a browser user agent does not guarantee a human information need. Inspecting the 8{,}140 valid unique organic-2019 queries shows that 86.9\% reference no Bio2RDF schema element at all. These include the endpoint's default-sample query (\texttt{select * where \{[] a ?Concept\} LIMIT 100}), liveness checks (\texttt{select ?s where \{?s ?p ?o\} limit 1}), Virtuoso-internal test queries with \texttt{OPTION(RVR/BREAKUP)} against \texttt{no-such-*} IRIs, and bare label/dereference lookups. Such queries represent automated or non-informative browser traffic rather than clear information-seeking activity.
+
+Only 1{,}065 queries (13.1\%) are schema-bearing, and it is these that produce the 113 used elements and the 20.9\% organic coverage. This does not inflate coverage or concentration: schema-less queries contribute \emph{zero} used elements, so the numerator is drawn entirely from the schema-bearing minority. However, it does mean that the Bio2RDF organic-2019 figures characterise the schema-bearing subset of the organic log rather than the full browser stream, and any organic/robotic behavioural contrast on Bio2RDF-2019 should be read with that in mind.
+
+\subsubsection{Organic vs.\ Robotic in Bio2RDF All log2013}\label{sec:bio2013}
+The LSQ-derived \emph{Bio2RDF-all-2013} log is anonymized and cannot be split by user agent. To examine the 2013 era at the same organic/robotic granularity as the rest of the paper, we processed the \emph{raw} Bio2RDF server access log (the upstream source of LSQ), spanning May 2013--September 2015. It contains 127.2M executed SPARQL requests (HTTP~200), each carrying a user agent and the dataset endpoint (\texttt{cu.\textit{dataset}.bio2rdf.org}).
+
+Table~\ref{tab:bio2013comp} shows that organic (browser) queries account for only 0.09\% of executed traffic. Organic (browser) queries are only 0.09\% of executed traffic. The bulk is machine-generated and, revealingly, much of it is \emph{infrastructure}: 24\% are Bio2RDF's own Virtuoso engine acting as an HTTP client (federated \texttt{SERVICE} calls and dereferencing, 99.6\% of these come from a single host in the hosting institution's network, and their bodies are single-entity label/cross-reference lookups), and a further 22\% is a sustained empty-user-agent crawl from the network of the LSQ project itself, i.e.\ the harvesting that built the public dataset. Any usage statistic computed over the raw log without removing such traffic would largely measure the infrastructure rather than users, a concrete instance of the example-/tool-contamination concern that any log study must control for.
+
+\begin{table}[ht]
+\centering
+\caption{Composition of the raw 2013--2015 Bio2RDF server log (127.2M executed SPARQL requests) by user-agent class. Genuine human (browser) traffic is 0.09\%; about half of all traffic is the endpoint's own Virtuoso federation/dereferencing or the LSQ harvest.}
+\label{tab:bio2013comp}
+\begin{tabular}{l|r}
+\hline
+User-agent class & Share of executed requests \\
+\hline
+Programmatic tools / libraries (Java, Jena, \ldots) & 49.8\% \\
+Virtuoso-internal (federation / dereferencing) & 24.4\% \\
+LSQ-harvest (sustained empty-UA crawl) & 22.4\% \\
+Search-engine crawlers & 1.7\% \\
+Other / no agent & 1.6\% \\
+\textbf{Organic (browser)} & \textbf{0.09\% (115{,}420)} \\
+\hline
+\end{tabular}
+\end{table}
+
+Restricting to the 115{,}420 organic queries (61{,}628 unique; 50.3\% syntactically valid, the rest is the non-SPARQL web spam noted in Section~\ref{s4.3}), 2013-era organic queries cover 53.4\% of the 2024 Bio2RDF schema (167/350 types, 122/191 predicates), exercising the expected biomedical core (\emph{drugbank:Drug}, \emph{omim:Gene}/\emph{Phenotype}, \emph{drugbank:Target}, \emph{kegg:Pathway}, \emph{pharmgkb:Disease}). This is far above the 20.9\% of organic-2019, but the comparison must control for effort: the 2013 organic log has roughly five times as many unique queries. Rarefying both to equal sampling effort (Section~\ref{sec:rarefaction}), organic-2013 recovers 26.7\% vs.\ organic-2019's 20.9\%, a residual 1.28$\times$ difference that persists after controlling for sampling effort. One possible explanation is architectural: in 2013 Bio2RDF exposed a \emph{separate endpoint per dataset}, so human exploration may have spread across the specialized subgraphs, whereas the single unified 2019 endpoint may have concentrated organic queries on a narrower core. We cannot test this directly, since the endpoint architecture and the six-year time gap change together.
+
+This analysis contributes two things. First, it supplies the organic/robotic split for the 2013 era, which the anonymized LSQ release does not permit. Second, it adds a temporal comparison of organic coverage within Bio2RDF. Both reinforce the methodological point of Section~\ref{sec:rarefaction}: raw coverage is strongly affected by sampling effort, so equal-effort comparisons provide a fairer basis for comparing schema coverage.
+
+\paragraph{\textbf{Schema-version robustness.}} The coverage above is measured against the 2024 endpoint schema, but the queries hit \emph{earlier} Bio2RDF releases, and the schema evolved substantially across them. The 2019 log queried the same release (Release~4) that the 2024 endpoint still serves, so it is already version-matched. The 2013 log presents a schema-version alignment issue: only \textbf{17.5\% of the vocabulary IRIs it references appear in the 2024 schema}, because datasets were retired and per-dataset vocabularies revised across releases (38 of the 59 datasets queried in 2013 are absent from the 2024 endpoint). Moreover, the raw 2013--2015 organic log \emph{straddles two releases}: Release~2 (2012--2013 data) until Release~3 was deployed in mid-2014 (Release~3 grew the corpus from 25 to 35 datasets, e.g.\ adding \emph{chembl}, \emph{sider}, \emph{reactome}).
+
+We therefore recovered both schemas from Bio2RDF's published per-dataset statistics files (Release~2: 157 types, 628 predicates; Release~3: 351 types, 1{,}744 predicates), split the organic log at the mid-2014 boundary (35.8K queries before, 80.5K after), and matched each part to the release it actually queried. Version alignment recovers most of the apparently ``missing'' vocabulary: the fraction of referenced vocabulary present in the schema rises from 17.5\% (against 2024) to \textbf{48\%} for the Release-2 period (against Release~2) and \textbf{62\%} for the Release-3 period (against Release~3). The corresponding version-matched coverage is 53\% (417/782) and 36\% (761/2{,}095).
+
+The historical schemas and the 2024 schema are obtained differently. Our 2024 denominator is obtained by querying a live endpoint, which lets us apply the restrictive definition of Section~\ref{sec:threetwo} (vocabulary types excluding \texttt{:Resource}, and only those predicates that connect two vocabulary types). Releases~2 and~3 are no longer served by any endpoint, so the only surviving record of their schemas is Bio2RDF's published per-dataset statistics files, which enumerate all predicates and only instantiated types. Because we cannot re-derive the restrictive definition from those files, the historical denominators are on a broader basis than the 2024 one. 
+
+The release-matched percentages are therefore historically better aligned with the 2013 queries, but they are not methodologically identical to the 2024-based percentages. They should therefore not be compared directly with the main 2024-based coverage results. Ideally, the same schema definition would be applied to every release, but this is not possible because Releases~2 and~3 are no longer served by an endpoint and only their published statistics files remain available.
+
+The direction of the resulting bias is nevertheless clear: the broader historical denominators can only lower the version-matched coverage percentages. The robustness check therefore shows that using the 2024 schema underestimates the vocabulary available to the 2013 queries; matching queries to their contemporaneous schemas recovers substantially more of that vocabulary. We retain the 2024-based figures in Tables~\ref{tab:4} and~\ref{tab:5} for consistency across analyses and treat the release-matched estimates as a robustness check. The recovered Release~2 and Release~3 schemas are released with our artifacts.
+
+\subsection{Wikidata-specific Analyses}\label{sec:wdresults}
+We now turn to the analyses specific to Wikidata, whose item-based model raises measurement questions that do not arise for Bio2RDF: whether the entities we extract as classes are genuine schema, and whether they are referenced as classes at all.
+
+\subsubsection{What Wikidata Coverage Actually Measures: Class- vs.\ Value-Position Usage}\label{sec:valuepos}
+We distinguish two schema modeling styles that matter for measurement. In an
+\emph{OWL-style} KG, classes and properties are dedicated vocabulary IRIs,
+disjoint from the instance data, and a class is not itself a legitimate value
+of a property; Bio2RDF is of this kind, and its schema is unambiguous to
+extract. In an \emph{item-based} KG, there is no formal class/instance
+separation: the same kind of resource serves as both, so an entity may act as
+a class in one triple and as an ordinary data value in another. Wikidata is of
+this kind. Its ``classes'' are ordinary items, distinguished only by being used
+as the object of \verb|wdt:P31| (\emph{instance of}) or \verb|wdt:P279|
+(\emph{subclass of}); defining a Wikidata class is genuinely contested
+\cite{brasileiro2016applying,piscopo2018who,patelschneider2024class}.
+
+In the logs that we analyse, some of the Wikidata items  appear both as classes and as values. Items are referenced in
+queries as a property \emph{value}: e.g.\
+\verb|Q33999| (\emph{actor}) as the value of \verb|P106|
+(\emph{occupation}), or \verb|Q142| (\emph{France}) as the value of
+\verb|P27| (\emph{country of citizenship}). A faithful usage analysis must
+therefore distinguish the \emph{position} in which an element is referenced.
+We call an entity reference \emph{class-position} when it is the object of
+\verb|wdt:P31|/\verb|wdt:P279| or subject of \verb|wdt:P279|(or of a property path involving them, such as
+\verb|wdt:P31/wdt:P279*|), and \emph{value-position} otherwise. Conflating the
+two, as a naive ``type coverage'' does, counts value usage as though it were
+schema usage.
+
+
+Table~\ref{tab:classvalue} shows the split. Among the entities our extraction counts as Wikidata \emph{used types} (those referenced in queries that are also objects of \texttt{wdt:P31}/\texttt{wdt:P279} in the KG), \textbf{72.7\% of organic} ones are used at least once as a class, while \textbf{27.3\% are referenced solely as values}; robotic queries use 94.9\% of their counted types at least once as classes. This first comparison is based on distinct elements: each type-item is counted once, regardless of how many times it is referenced across the unique queries. An item that appears at least once in class position is counted as ``used as a class,'' even if it also appears in value position; only items that never appear in class position are counted as value-only.
+
+We then consider the individual references to these type-items across the unique queries. Here, unlike in the distinct-element comparison, repeated references to the same item in different unique queries contribute separately. \textbf{90.9\% of organic type-item references are in class position} (2.79M of 3.07M), compared with \textbf{61.5\% of robotic ones} (6.27M of 10.19M). Thus, at the level of distinct elements, robotic queries are more class-oriented (94.9\% vs.\ 72.7\%), whereas at the level of references, organic queries have the higher share of class-position usage (90.9\% vs.\ 61.5\%).
+
+Both views are correct and measure different things. For organic queries, the value-only items are numerous but individually rare: they are 27.3\% of the distinct type-items referenced, yet account for under a tenth of the references to type-items. Organic value-position usage therefore forms a long tail of infrequent mentions. Robotic traffic shows the opposite profile: few distinct type-items are value-only (5.1\%), but those that are get referenced frequently, so nearly two fifths of robotic type-item references occur in value position.
+
+This matters for how the over-counting should be understood. Because coverage is a breadth measure (Section~\ref{sec:concentration}), it is the \emph{set-level} figure that determines how much type coverage over-counts class usage, and this effect is larger for organic queries. The reference-level figures do not change the coverage metric; instead, they show how often the counted type-items are actually referenced in class or value position across the unique queries.
+
+These results have two implications. First, the published Wikidata coverage \emph{over-counts schema usage}, most strongly for organic queries, where over a quarter of the ``used types'' are actually referenced only as values (\emph{actor}, \emph{female}, \emph{India}). Second, the class/value split differs between the two query types in these logs, depending on whether one counts distinct elements or individual references: a larger \emph{share of the distinct type-items} touched by organic queries is value-only (27.3\% vs.\ 5.1\%), whereas a larger \emph{share of the references} made by robotic queries to type-items is in value position (38.5\% vs.\ 9.1\%). 
+
+\begin{table}[ht]
+\centering
+\caption{Class- vs.\ value-position usage of the Wikidata ``used types'' (2017). A type is used \emph{as a class} only when it is the object of \texttt{wdt:P31}/\texttt{wdt:P279} (or a path involving them) in a query.}
+\label{tab:classvalue}
+\begin{tabular}{l|r|r|r}
+\hline
+Query type & \#Used types & Used as a class & Value-only \\
+\hline
+Wikidata organic 2017 & 12,773 & 9,286 (72.7\%) & 3,487 (27.3\%) \\
+Wikidata robotic 2017 & 58,689 & 55,698 (94.9\%) & 2,991 (5.1\%) \\
+\hline
+\end{tabular}
+\end{table}
+
+We additionally distinguish \emph{instantiated} classes (objects of \verb|wdt:P31|,
+$\geq 1$ instance) from purely hierarchical or uninstantiated items. These
+distinctions are central to interpreting the Wikidata coverage numbers and to
+the discussion of what ``schema coverage'' means for an item-based KG.
+
+\subsubsection{Validity of the extracted classes.}\label{sec:classvalidity}
+Because a Wikidata ``class'' is just an item used as the object of \texttt{wdt:P31}/\texttt{wdt:P279}, one must ask how many extracted classes are genuine schema rather than uninstantiated or one-off (possibly erroneous) edits. We characterize each class by its \emph{support}: the number of times it is the object of \sloppy \texttt{wdt:P31} or \texttt{wdt:P279} in the KG (instances plus subclasses). Of the 103{,}355 extracted 2017 classes, 42.3\% are instantiated ($\geq 1$ instance), 88.2\% are embedded in the subclass hierarchy, and 30.3\% are \emph{singletons} (used as a class exactly once), the elements most exposed to data glitches. Crucially, \emph{querying selects for well-supported classes}: among the classes referenced in organic-2017 queries, 72.5\% are instantiated (vs.\ 42.3\% of all extracted 2017 classes), the median support is 9 (vs.\ 3), and only 15.8\% are singletons. To check whether even the singleton tail is spurious, we drew a random sample of 100 queried singletons and looked them up. Of these, 80\% carry an explicit \texttt{wdt:P279} (\emph{subclass of}) statement or a metaclass marker, meaning they were intentionally modelled as classes. Manual inspection of the remainder finds mostly genuine but rarely used concepts rather than errors: some are biological taxa (e.g.\ \emph{Quercus velutina}, \emph{Pinales}), others are specialised non-taxonomic concepts (e.g.\ \emph{ghat}, a South Asian riverside step structure). Outright noise, such as a disambiguation item, is rare. Thus, data-quality issues may slightly affect the metric, but the effect appears limited and is concentrated among rare, uninstantiated classes that are seldom queried.
+
+\paragraph{\textbf{Subproperties of \emph{subclass of}.}} Wikidata allows subclass relations to be expressed not only through \texttt{wdt:P279} itself but also through its declared subproperties: a statement made with a subproperty of \texttt{P279} implies a subclass relation as well. Because our extraction identifies classes through \texttt{wdt:P31} and \texttt{wdt:P279} only, the counterparts of \texttt{rdf:type} and \texttt{rdfs:subClassOf}, items that act as classes only through such a subproperty are not counted as types. We therefore examined whether this omission affects our results. In the 2017 dump, exactly one property is declared a subproperty of \texttt{P279} (via \texttt{P1647}, \emph{subproperty of}): \emph{parent taxon} (\texttt{P171}). Treating the objects of \texttt{P171} as classes would add 227{,}226 candidate classes, almost all of them taxa with few direct subtaxa (median 2), and would more than triple the class universe, from 103{,}355 to 330{,}581. This hierarchy is rarely used in queries. In the organic Wikidata interval-1 2017log (88{,}514 unique queries), \texttt{P171} occurs in 0.4\% of queries, compared with 15.8\% for \texttt{P279}, and only 97 of the added candidate classes are referenced at all. Including them would lower schema coverage for this log from 3.87\% to about 1.25\%, because the number of classes grows while class usage barely changes. It would also leave the class/value split essentially unchanged: 24.4\% versus 24.2\% of used types are value-only. This agrees with the low class usage of the taxon domain over the full logs (0.4\% of organic and 0.0\% of robotic class-position references; Table~\ref{tab:domains}). We therefore keep \texttt{P31} and \texttt{P279} as the class-defining relations.
+
+
+\subsubsection{Query Demand and KG Supply}\label{sec:Qdemandsec}
+In Bio2RDF, the union of the 2019 queries reaches 97\% of the schema (Table~\ref{tab:5}), leaving only 16 of 541 schema elements unqueried. In Wikidata, by contrast, organic queries reach only about 4\% of the class universe. This raises an important question: are the few classes that users query also the classes that contain most of the KG's instances?
+
+Schema coverage alone cannot answer this question. It tells us how much of the schema is reached, but not whether the queried classes correspond to the most highly populated parts of the KG. A low coverage value may be less concerning if queries are concentrated on classes that contain a large share of the data. We therefore compare query \emph{demand} with KG \emph{supply}, where supply is measured by the number of instances per class extracted from the dump. We perform this analysis for Wikidata, and later for DBpedia, where low class coverage makes this question particularly relevant.
+
+
+The answer is a pronounced inversion (Figure~\ref{fig:mismatch}). The most heavily instantiated Wikidata classes are almost never queried: e.g.\ \emph{ravine} ($\sim$17{,}000 instances), \emph{reef}, \emph{cairn}, \emph{qanat}, \emph{shoal}, and (for bots) \emph{Wikimedia navigational template} ($\sim$27{,}000), \emph{protein domain}, and \emph{microRNA}, all bulk- or bot-imported categories with essentially zero human or robotic class-position demand. Conversely, the genuinely class-queried core is small and intuitive: \emph{human} (\texttt{Q5}), \emph{city}, \emph{film}, \emph{country}, \emph{painting} for organic queries, and \emph{human-geographic territorial entity}, \emph{film}, \emph{album}, \emph{church building}, \emph{book}, \emph{business} for robotic. In other words, the bulk of what Wikidata \emph{contains} is not what users \emph{query}, and much of what users query as ``types'' the model does not treat as classes at all.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.6\textwidth]{wd_mismatch.png}
+    \caption{Wikidata schema-element supply (instances per class, from the 2017 dump) vs.\ organic query demand (query frequency). Dotted lines mark the high-supply and high-demand thresholds. Heavily instantiated classes (lower right) attract little query demand, while the highest-demand items (upper left) have few or no instances because they are queried as values, not classes.}
+    \label{fig:mismatch}
+\end{figure}
+
+The inversion is not confined to individual classes: a similar pattern is observed across the analyzed \emph{domains}. We assigned each class to a top-level domain by walking up its \texttt{wdt:P279} ancestry to a curated set of anchor classes, and compared each domain's share of KG content with its share of query demand (Table~\ref{tab:domains}).
+
+In this table the ``supply'' column is a share of \emph{instances}, not of classes: it gives the proportion of all classified Wikidata items whose class falls in that domain. For example, \emph{taxon} accounts for 7.6\% of supply because 7.6\% of all classified items are instances of some class in the taxon domain, not because 7.6\% of classes are taxonomic. We compare the instance-level supply with class-level demand: we count how often classes in a domain are referenced in queries, and compare that with how much data sits under those classes in the KG. The question it answers is whether users query classes in proportion to the amount of data available under them; The pattern is stark: the bulk-imported scientific and bibliographic domains: \emph{taxon}, \emph{gene/protein}, \emph{astronomical object}, and \emph{scholarly publication}, together hold \textbf{32\% of all instances but draw only $\sim$5\% of organic demand} (\emph{taxon} alone: 7.6\% of content, 0.4\% of demand). Conversely, the \emph{person} and \emph{organization} domains hold 15\% of content but attract \textbf{$\sim$39\% of organic demand}. The split also sharpens the organic/robotic contrast, and the two demand-to-supply ratio columns make it directly comparable: human queries concentrate on \emph{person} (29.8\%, ratio 2.48, vs.\ 14.4\% and 1.20 for bots), whereas robotic queries are far heavier on \emph{scholarly publication} (14.3\%, ratio 0.75, vs.\ 2.4\% and 0.13) and \emph{geographic features} (21.9\%, ratio 1.37, vs.\ 11.1\% and 0.69). Notably, \emph{geographic features} is the one domain that bots over-query relative to content while humans under-query it. This is consistent with automated bibliographic and gazetteer harvesting. (The residual ``Other'' bucket carries 17.9\% of organic demand and includes the value-position items of Section~\ref{sec:valuepos}, which have no clean class-domain.)
+
+\begin{table}[ht]
+\centering
+\caption{Content--demand inversion by domain (Wikidata 2017). ``Organic''/``Robotic'' are its shares of class-position query demand. Each demand share is accompanied by its ratio to the supply share ($<1$ = under-queried relative to content, $>1$ = over-queried); no ratio is given for the unclassified residual, whose supply share is not a meaningful denominator.}
+\label{tab:domains}
+\begin{tabular}{l|r|r|r|r|r}
+\hline
+Domain & Supply (\% instances) & Organic (\%) & Org/supply & Robotic (\%) & Rob/supply \\
+\hline
+Taxon / species              & 7.6\%  & 0.4\%  & 0.05 & 0.0\%  & 0.00 \\
+Scholarly / publication      & 19.1\% & 2.4\%  & 0.13 & 14.3\% & 0.75 \\
+Gene / protein / biomedical  & 4.9\%  & 1.9\%  & 0.39 & 1.7\%  & 0.35 \\
+Astronomical object          & 0.5\%  & 0.3\%  & 0.60 & 0.1\%  & 0.20 \\
+Creative work                & 33.1\% & 21.8\% & 0.66 & 23.3\% & 0.70 \\
+Geographic feature           & 16.0\% & 11.1\% & 0.69 & 21.9\% & 1.37 \\
+Person (human/occupation)    & 12.0\% & 29.8\% & 2.48 & 14.4\% & 1.20 \\
+Organization / company       & 3.3\%  & 9.1\%  & 2.76 & 14.0\% & 4.24 \\
+Event                        & 1.2\%  & 5.4\%  & 4.5  & 3.0\%  & 2.50 \\
+Other / unclassified         & 2.2\%  & 17.9\% & - & 7.2\%  & - \\
+\hline
+\end{tabular}
+\end{table}
+
+\paragraph{\textbf{DBpedia as an Additional Case Study.}} The preceding analysis shows that a substantial fraction of the schema elements referenced in Wikidata queries are not used in class position. We therefore extend the same analysis to DBpedia to examine whether this pattern is also observed in another large, general-purpose KG. DBpedia provides an informative additional setting because, while it is broad and large like Wikidata, it follows a more conventional OWL-style schema in which classes are represented by dedicated ontology IRIs (\texttt{dbo:}). Across 4.26M distinct executed queries, 722 \texttt{dbo:} classes are referenced. Of these, \textbf{682 (94.5\%) are used in class position}, while only \textbf{40 (5.5\%) occur exclusively outside class position}. This value-only fraction is substantially lower than the 27.3\% observed for organic Wikidata queries and is closer to the near-zero fraction observed for Bio2RDF (Table~\ref{tab:generality}). Across the three KGs, value-only class references are therefore considerably more common in Wikidata than in the two OWL-style KGs. This suggests that the way classes are represented in the underlying data model may contribute to the difference. We also examine the relation between class population and query demand in DBpedia. As in Wikidata, highly populated classes are not necessarily the ones most frequently queried in class position. Some of DBpedia's most heavily instantiated classes, including \emph{Tenure} ($\sim$1.3M instances), \emph{WikimediaTemplate} ($\sim$223k), \emph{MilitaryService}, and \emph{Academic}, receive little or no class-position demand, while queries are concentrated on classes such as \emph{Place}, \emph{Airport}, \emph{Person}, \emph{MusicalArtist}, \emph{PopulatedPlace}, and \emph{Film}. Thus, the mismatch between class population and query demand is also observed beyond Wikidata.
+
+\begin{table}[ht]
+\centering
+\caption{Class- and value-position usage of entities counted as used types in Bio2RDF, DBpedia, and Wikidata. The table reports the proportion of distinct entities used at least once in class position and the proportion referenced only as values.}
+\label{tab:generality}
+\begin{tabular}{l|l|r|r}
+\hline
+KG (queries) & Schema model & Used as a class & Value-only \\
+\hline
+Bio2RDF 2019 (organic) & OWL classes-with-instances & $\sim$100\% & $\sim$0\% (by construction) \\
+DBpedia (all executed) & OWL ontology (\texttt{dbo:}) & 682 (94.5\%) & 40 (5.5\%) \\
+Wikidata 2017 (organic) & item-based & 9,286 (72.7\%) & 3,487 (27.3\%) \\
+\hline
+\end{tabular}
+\end{table}
+
+% These observations reframe the coverage results for Wikidata: a single ``schema coverage'' percentage, borrowed from the OWL-style Bio2RDF setting, conflates class usage with value usage on an item-based KG. Restricting coverage to class-position references over instantiated classes provides a more faithful estimate of schema usage.
+
+
+\subsection{Identifying Content Usage Patterns}
+Thus far, we have introduced a method for calculating SPARQL schema coverage, which quantifies interactions with KGs through SPARQL queries. This measure may provide only a superficial view of KG usage, as it does not capture how usage is distributed across schema elements or how these patterns change over time. In this section, we present the results of the methods described in Section \ref{sec:s6}, focusing on the frequency distribution and temporal changes in KG usage. For this analysis, we have used unique queries.
+
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.9\textwidth]{image10.png} 
+    \caption{Frequency distribution of schema elements across datasets (A–M). The datasets include: A) Bio2RDF All log2013\_kg2024, B) Bio2RDF All log2019\_kg2024,  C) Bio2RDF robotic log2019\_kg2024, D) Bio2RDF organic log2019\_kg2024, E) Wikidata organic-full log2017\_kg2017, F) Wikidata organic-full log2017\_kg2018,  G) Wikidata robotic-int1 log2017\_kg2017, H) Wikidata organic-int1 log2017\_kg2017, L) Wikidata robotic-int7 log2018\_kg2018, M) Wikidata organic-int7 log2018\_kg2018. The plot's color represents it's log type: blue for all logs, red for robotic logs, and green for organic logs. Within each KG, all panels share the same x- and y-axis limits, so that differences in peak usage magnitude across query types and time periods are directly comparable; Bio2RDF and Wikidata use separate scales. }
+     \label{fig:l6}
+\end{figure}
+
+
+\subsubsection{Frequency Distribution of Schema Elements}
+As described in Section \ref{sec:s61}, we analyze schema element usage patterns by visualizing the frequency distribution of elements across various intervals of robotic and organic query logs from Bio2RDF and Wikidata. Figure \ref{fig:l6} illustrates this distribution on logarithmic axes: the y-axis is the normalized monthly usage count of each schema element and the x-axis is the schema-element rank (most- to least-frequently used). The Bio2RDF contain 541 schema elements, whereas Wikidata 2017 and 2018 include 104,286 and 98,436 elements, respectively. The color scheme distinguishes log types: green represents organic logs, red represents robotic logs, and blue represents all logs (organic and robotic combined). The plots (A–M) exhibit a consistent trend: a sharp decline in schema element usage frequency, suggesting that most schema elements are infrequently used.
+
+Plot A (Bio2RDF All log2013\_kg2024) exhibits a more gradual decline in schema element usage compared to Plot B (Bio2RDF All log2019\_kg2024). Plot C (Bio2RDF robotic log2019\_kg2024) demonstrates a far higher maximum frequency, its most-used element reaching about $2.5\times10^{3}$ uses per month, whereas Plot D (Bio2RDF organic log2019\_kg2024) peaks at roughly $5$ uses per month, nearly three orders of magnitude lower. This contrast highlights the greater intensity of schema element usage in Bio2RDF robotic queries.
+
+Plots E and F (Wikidata organic-full log2017\_kg2017 and Wikidata organic-full log2017\_kg2018) show a similar distribution of schema element usage across two different versions of Wikidata. Both intervals of robotic logs in Wikidata, Plot G and Plot L (Wikidata robotic-int1 log2017\_kg2017 and Wikidata robotic-int7 log2018\_kg2018), exhibit steep declines in schema element usage, with maximum frequencies of about $1.8\times10^{6}$ and $2.0\times10^{6}$ uses per month. In contrast, Plot H (Wikidata organic-int1 log2017\_kg2017) and Plot M (Wikidata organic-int7 log2018\_kg2018) peak an order of magnitude lower, around $4$--$6\times10^{4}$, indicating less intensive schema element usage in organic queries.
+
+Across all datasets, both organic and robotic queries display a sharp decline in schema element usage. However, robotic queries exhibit higher initial usage, with greater peak frequencies and broader schema element usage, followed by a steeper decline.
+
+
+\subsubsection{Concentration of Usage: Breadth versus Evenness}\label{sec:concentration}
+Schema coverage is a \emph{breadth} measure: it counts how many distinct elements are touched and treats an element queried once and one queried a million times alike. The frequency distributions above already suggest that this breadth is exercised very unevenly; we quantify that concentration directly so that coverage is not mistaken for uniform demand. For each dataset we compute, over the per-element usage-frequency vector (unique-query counts, the same basis as Tables~\ref{tab:4}--\ref{tab:5}), the Gini coefficient (0 = perfectly even, 1 = all demand on a single element), Pielou's evenness $J = H/\ln N$ (Shannon entropy normalised by its maximum; 1 = perfectly even), the share of all references captured by the ten most-used elements, and $P_{80}$, the fraction of used elements needed to account for 80\% of all references (Table~\ref{tab:concentration}).
+
+Usage is highly concentrated in almost every dataset: the used-element Gini ranges from 0.91 to 0.99 and evenness $J$ from 0.31 to 0.56 across the Wikidata logs and the two full Bio2RDF logs, far below the uniform value of 1. The $P_{80}$ column makes the long tail concrete: on the full Bio2RDF logs about $1\%$ of used elements carry 80\% of all references, and on the much larger Wikidata robotic logs the figure is below 0.1\% (a few dozen of $\sim$60{,}000); the ten most-used elements of the full Bio2RDF logs capture 70--91\% of references.
+
+\emph{Bio2RDF-organic-2019} is a clear exception. Its used-element Gini is 0.662 with $J=0.821$, and 27\% of its used elements account for 80\% of references, indicating a comparatively more even distribution of demand among the elements that are actually used. However, this result should be interpreted together with coverage: the log reaches only 113 of the 541 schema elements, and only 13\% of its queries reference any schema element. Thus, the relatively low used-element Gini describes usage within a small subset of the schema rather than even usage across the schema as a whole. When the 428 untouched elements are included as zeros, the full-universe Gini increases to $Gini^*=0.930$. This illustrates why concentration and coverage should be considered together: a relatively even distribution among used elements can coexist with very limited schema coverage.
+
+Because Gini and $J$ are sensitive to $N$, these figures are meant for \emph{within-KG} comparison (across query types and time), like coverage itself, not as a cross-KG ranking of a $N{=}113$ against a $N{=}60{,}000$ distribution. Table~\ref{tab:concentration} also reports Gini and $J$ over the \emph{full schema universe} (the unused elements enter as zeros, so the basis is the same $TSE$ as coverage); this is the stricter reading, since coverage concerns exactly that unused mass. Full-universe Gini is higher still (0.93--0.996), and it is where the sparsest logs move most: Bio2RDF-organic-2019 rises from 0.662 to 0.930 and Wikidata organic from 0.96 to 0.99, because most of the schema is never touched. A high coverage figure such as Bio2RDF's 97\% must therefore be interpreted as ``almost every element is referenced at least once,'' \emph{not} as ``usage is spread across the schema'', These two interpretations convey very different usage patterns. Coverage and concentration are thus complementary: the former measures how much of the schema is reached, the latter how unequally that reach is distributed, and a faithful usage report needs both. The slightly higher used-element evenness of the Wikidata organic logs ($J \approx 0.51$) than the robotic ones ($J \approx 0.31$--$0.40$) is consistent with the singleton-dominated robotic tail of Section~\ref{sec:rarefaction}.
+
+\begin{table}[ht]
+\centering
+\caption{Concentration of schema-element usage. $N$ = distinct used elements, $TSE$ = total schema elements of the reference KG version. Gini and $J$ (Pielou evenness) are computed over the per-element usage-frequency vector; top-10\% = share of all references captured by the ten most-used elements; $P_{80}$ = fraction of \emph{used} elements accounting for 80\% of references. The last two columns, Gini$^{\ast}$/$J^{\ast}$, recompute Gini/$J$ over the full schema universe (unused elements as zeros).}
+\label{tab:concentration}
+\begin{tabular}{l|r|r|r|r|r|r|r}
+\hline
+Dataset & $N$ & $TSE$ & Gini & $J$ & top-10\% & $P_{80}$ & Gini$^{\ast}$ / $J^{\ast}$ \\
+\hline
+Bio2RDF All-2013 & 313 & 395 & 0.913 & 0.556 & 70.3\% & 4.47\% & 0.931 / 0.535 \\
+Bio2RDF All-2019 & 525 & 541 & 0.936 & 0.411 & 90.6\% & 0.95\% & 0.938 / 0.409 \\
+Bio2RDF robotic-2019 & 525 & 541 & 0.938 & 0.407 & 91.0\% & 0.95\% & 0.940 / 0.405 \\
+\textbf{Bio2RDF organic-2019} & 113 & 541 & \textbf{0.662} & \textbf{0.821} & 44.7\% & \textbf{27.43}\% & 0.930 / 0.616 \\
+Wikidata robotic-int1 log2017\_kg2017 & 59{,}603 & 104{,}286 & 0.992 & 0.404 & 39.9\% & 0.09\% & 0.996 / 0.385 \\
+Wikidata robotic-int7 log2018\_kg2018 & 59{,}582 & 98{,}436 & 0.984 & 0.308 & 74.4\% & 0.02\% & 0.990 / 0.295 \\
+Wikidata organic-full log2017\_kg2017 & 13{,}576 & 104{,}286 & 0.957 & 0.506 & 52.7\% & 1.08\% & 0.994 / 0.416 \\
+Wikidata organic-full log2017\_kg2018 & 13{,}900 & 98{,}436 & 0.957 & 0.508 & 52.1\% & 1.09\% & 0.994 / 0.421 \\
+\hline
+\end{tabular}
+\end{table}
+
+\paragraph{\textbf{Wilcoxon signed-rank test.}}We applied the Wilcoxon signed-rank test, as described in Section \ref{sec:s61}, to assess the consistency in schema element usage frequency between the two intervals of query logs for both Bio2RDF and Wikidata datasets.
+
+For Bio2RDF, comparing Bio2RDF All log2013\_kg2024 with Bio2RDF All log2019\_kg2024 yielded a statistic of 6250.000 ($p < 10^{-3}$), indicating a statistically significant difference in schema element usage between these intervals.
+
+For Wikidata, the Wilcoxon signed‐rank test also rejected the no-change null: the robotic logs (Wikidata robotic-int1 log2017\_kg2017 vs. Wikidata robotic-int7 log2018\_kg2018) gave a test statistic of 126{,}884{,}288.5 ($p < 10^{-3}$) and the organic logs (Wikidata organic-int1 log2017\_kg2017 vs. Wikidata organic-int7 log2018\_kg2018) a statistic of 607{,}273.0 ($p < 10^{-3}$). These findings indicate that schema element usage in Wikidata varied significantly between the examined
+intervals
+
+However, with tens of thousands of paired elements, a significant $p$-value does not necessarily imply a meaningful change, as even small systematic differences can become statistically significant with a large sample size. Thus, these tests indicate that usage is not fully stable over time but provide limited information about the magnitude of the change. The magnitude and pattern of change are better assessed through the analyses that follow, including the rank correlation ($\rho$), the equal-length-interval analysis (Section~\ref{sec:equalintervals}), and the frequency distributions. 
+
+% Together, these analyses indicate that changes are concentrated in a relatively small number of elements, while the overall usage pattern remains largely stable.
+
+
+\paragraph{\textbf{Changes in Used Schema Element Ranking}}
+Using Equation \ref{eq:4}, introduced in Section \ref{sec:s61}, we computed Spearman's rank correlation and found weak to moderate consistency in schema element usage ranking across datasets. For the Bio2RDF logs (Bio2RDF All log2013\_kg2024 and Bio2RDF All log2019\_kg2024), the correlation coefficient of $\rho = 0.158$ ($p = 0.00497$) indicates a weak positive correlation. However, significant rank changes were observed for individual elements, such as \sloppy  % Allows words to break over lines more easily
+\href{http://bio2rdf.org/kegg_vocabulary:Target}{kegg\_vocabulary:Target} (dropped 171 ranks), \href{http://bio2rdf.org/drugbank_vocabulary:group}{drugbank\_vocabulary:group} (dropped 167 ranks), and \href{http://bio2rdf.org/kegg_vocabulary:Disease}{kegg\_vocabulary:Disease} (dropped 165 ranks).
+
+For the Wikidata robotic logs (Wikidata robotic-int1 log2017\_kg2017 vs. Wikidata robotic-int7 log2018\_kg2018), a correlation coefficient of $\rho = 0.484$ ($p = 0$) suggests a
+moderate positive correlation, with notable rank changes for schema elements such as 
+\href{http://www.wikidata.org/entity/Q4220917}{film award} (Q4220917) (fell by 458 ranks), 
+\href{http://www.wikidata.org/entity/Q2831984}{comic book album} (Q2831984) (fell by 443 ranks), and 
+\href{http://www.wikidata.org/entity/Q1667921}{novel series} (Q1667921) (fell by 437 ranks).
+
+For the Wikidata organic logs (Wikidata organic-int1 log2017\_kg2017 vs. Wikidata organic-int7 log2018\_kg2018), a correlation coefficient ($\rho = 0.571$, $p = 7.46 \times 10^{-167}$) indicates a moderate positive correlation, with extreme rank changes for elements such as 
+\href{http://www.wikidata.org/prop/direct/P1811}{P1811} (dropped 212 ranks), 
+\href{http://www.wikidata.org/entity/Q811534}{remarkable tree} (Q811534) (rose 200 ranks), and 
+\href{http://www.wikidata.org/prop/direct/P1423}{P1423} (dropped 182 ranks).
+
+These rank shifts highlight changes in user interactions with the KG. The weak correlation ($\rho = 0.158$) observed for Bio2RDF may be partially attributed to the 6-year interval. In contrast, the Wikidata logs, which had a one-year interval, showed moderate positive correlations ($\rho = 0.484$ for robotic logs and $\rho = 0.571$ for organic logs). The stronger correlations for Wikidata suggest a more consistent use of schema elements over a shorter time frame.
+
+
+
+% To evaluate consistency in the relative rank ordering of the schema element pairs between two intervals, we calculated the concordance index (C-index), as defined in Equation~\ref{eq:5}. 
+% For the Bio2RDF logs, comparing the intervals of 2013 and 2019, the concordance index (C-index) was 0.539. This indicates a moderate level of agreement in the relative rank ordering of schema element pairs between these two years. For the Wikidata organic logs, comparing the intervals of 2017 and 2018, the concordance index (C-index) was 0.639, reflecting a slightly higher consistency in the rank ordering of schema elements between the two periods. These results suggest varying degrees of stability in the relative ranking of schema elements across the different datasets and time intervals.
+
+
+\subsubsection{Frequent Schema Types}
+As described in Section \ref{sec:s62}, we analyze the most frequently queried schema types to identify common elements that persist across different time intervals and log types. Figure \ref{fig:l8} illustrates the top 10 schema types queried across multiple datasets, comparing robotic and organic query logs from Wikidata and Bio2RDF. The x-axis shows the total usage count on a logarithmic scale (with natural-value tick labels), while the y-axis lists the schema types. In this diagram, colors indicate log types: green for organic logs, red for robotic logs, and blue for all logs (both organic and robotic). Common schema classes across paired datasets are highlighted in bold.
+
+
+Plot A and Plot B (Bio2RDF All log 2013 vs. 2019) show that four out of the ten schema types—\href{http://bio2rdf.org/omim:Gene}{omim:Gene}, \href{http://bio2rdf.org/wormbase:Gene}{wormbase:Gene}, \href{http://bio2rdf.org/drugbank:Target}{drugbank:Target}, and \href{http://bio2rdf.org/drugbank:Drug}{drugbank:Drug}—remain highly frequent despite a six-year gap between the two intervals. Plot C and Plot D (robotic vs. organic Bio2RDF queries of 2019) share only two common elements: \href{http://bio2rdf.org/drugbank:Drug}{drugbank:Drug} and \href{http://bio2rdf.org/phrmgkb:Variation}{phrmgkb:Variation}.
+
+Plot E and Plot F (Wikidata All organic log 2017 with KG versions of 2017 and 2018) reveal a notable update in schema types, with \href{https://www.wikidata.org/wiki/Q142}{"France (Q142)"} newly classified as a schema type, while the rest of the frequently used schema types remain consistent with those from 2017. Plot G and Plot H (Wikidata robotic vs. organic 2017) share only three common elements: \href{https://www. wikidata.org/wiki/Q5}{"human (Q5)"}, \href{https://www.wikidata.org/wiki/Q11424}{"film (Q11424)"}, and \href{https://www.wikidata.org/wiki/Q515}{"city (Q515)"}. Plot L and Plot M (Wikidata robotic vs. organic 2018) also have three common elements: \href{https://www.wikidata.org/wiki/Q5}{"human (Q5)"}, \href{https://www.wikidata.org/wiki/Q11424}{"film (Q11424)"}, and \href{https://www.wikidata.org/wiki/Q21191270}{"television series episode (Q21191270)"}. Notably, \href{https://www.wikidata.org/wiki/Q5}{"human (Q5)"} and \href{https://www.wikidata.org/wiki/Q11424}{"film (Q11424)"} remain frequent across both 2017 and 2018 for both robotic and organic query types.
+
+The comparison of the top 50 schema types across different intervals and query types further reveals that 24\% of the elements are common between Bio2rdf 2013 and 2019, 42\% overlap between robotic and organic queries in Bio2rdf 2019. For Wikidata, the overlap between robotic and organic queries is 30\% in 2017 and 36\% in 2018, with a 46\% commonality when comparing organic queries across the two years and 32\% common between robotic queries across 2017 and 2018.
+
+Together, the analyses using both the top 10 and top 50 thresholds demonstrate that a core set of schema elements consistently drives query activity across these KGs. This consistency demonstrates the fundamental role of these schema types in shaping user interactions, regardless of temporal or query-type variations. In practical terms, this stable core is exactly the set that a documentation effort, an autocomplete feature, or a query-recommendation tool for the KG could prioritize with confidence.
+
+\subsubsection{Adoption of Newly Introduced Predicates}\label{sec:adoption}
+
+The analyses above examine how the usage of schema elements changes over time, but they do not distinguish newly introduced elements from those that have been available for longer. This distinction is important when usage is used to guide documentation or interface support, since newly introduced elements may not yet have reached the same level of usage as established ones. We therefore ask to what extent newly added properties are used relative to established ones.
+
+To examine this, we identify schema elements that appear in a newer KG version but not in the earlier one, and then examine whether and how prominently they are referenced in the corresponding query logs. For Wikidata, we lack property-creation timestamps, so we use as a proxy the 68 predicates present in our 2018 extracted schema but absent from the 2017 one. Wikidata property identifiers are allocated sequentially, which allows us to further assess this proxy. The highest identifier in the 2017 extraction is \texttt{P4151}; 56 of the 68 candidates (82\%) have higher identifiers, while the remaining 12 are older properties that were absent from the 2017 extraction. We therefore report the results for both the full set of 68 candidates and the subset of 56 higher-identifier properties. We restrict this analysis to predicates because the recency proxy above relies on Wikidata's sequential, property-only identifier namespace; item identifiers (\texttt{Q}-numbers) are shared by all Wikidata entities, not only those used as types, so a type's absence from the 2017 extraction cannot be distinguished from an existing item that was simply not yet used as a type, and no equivalent recency check is available.
+
+Among all 68 candidate properties, 66\% are referenced at least once by robotic queries in 2018 and 28\% by organic queries. For the 56 higher-identifier properties, the corresponding values are similar, at 64\% and 27\%, respectively. Although many of the newly appearing properties are therefore referenced at least once, none occurs among the 100 most frequently queried predicates in the 2018 logs. The highest-ranked candidate is 216th among 934 predicates for robotic queries and 161st among 549 predicates for organic queries. Thus, newly appearing properties are used in queries, but they do not reach the most frequently used part of the predicate distribution during the observed period.
+
+Bio2RDF does not provide a clean setting for the same analysis with the schema snapshots available here. Release~3 introduced 264 types and 1{,}357 predicates, but much of this vocabulary, particularly the predicates, is no longer present in the 2024 schema used in our analysis: 91.5\% of the added predicates and 16.5\% of the added types are absent. Consequently, comparing the Release~3 additions with the 2019 logs using the 2024 schema would confound adoption with subsequent schema changes. Moreover, among the Release~3 elements that remain in the 2024 schema, all 213 types and all 115 predicates are referenced in the 2019 log. Given the already high overall coverage of the Bio2RDF 2019 robotic log (97\%), this subset provides little variation for examining adoption. We therefore restrict the adoption analysis to Wikidata.
+
+\subsubsection{Example-query contamination, measured and bounded.}\label{sec:examplecon}
+To assess whether example queries inflate the observed schema-usage statistics, we measured their prevalence in the organic log and evaluated their effect on the coverage and frequency results. We matched the full organic log against the Wikidata Query Service example set as it stood in our log period (the 2017-06-30 revision of the examples page: 348 templates, 313 of which we could fingerprint), using a variable- and literal-invariant canonical fingerprint that is robust to variable renaming and label-service boilerplate. Verbatim example runs account for only \textbf{2.5\% of unique organic queries and 1.4\% of executions}; removing them changes the used-type count by a single element (12,773 to 12,772) and leaves the top-type ranking unchanged. Example traffic is therefore present but does not distort the aggregate coverage or frequency results, and our use of deduplicated (unique-query) counts further limits its influence.
+
+This measurement also lets us settle a specific case where example-query traffic has been suspected of distorting a highly ranked schema type. The item \href{https://www.wikidata.org/wiki/Q6581072}{\emph{female} (\texttt{Q6581072})} appears among the most frequently queried ``types'' in the organic logs (Figure~\ref{fig:l8}), and its apparent counterpart \emph{male} does not, which invites the inference that the ranking is driven by the women-focused queries in the Wikidata Query Service example set. Measured directly, the asymmetry is real but far smaller than that inference supposes: \emph{female} is referenced in 9,753 unique organic queries and \href{https://www.wikidata.org/wiki/Q6581097}{\emph{male} (\texttt{Q6581097})} in 2,931, a ratio of roughly 3:1 rather than the near-total absence the argument requires. Since verbatim example runs account for only 1.4\% of executions and their removal leaves the top-type ranking unchanged, the residual skew is not explained by example traffic that we can match. We attribute it to two factors we cannot separate with these logs: the female-weighting of the example set, whose queries users \emph{adapt} and which therefore escape verbatim matching, and genuine research interest in gender-gap analyses on Wikidata. More importantly, this case illustrates the class-extraction caveat of Section~\ref{sec:threetwo}: \emph{female} is counted as a ``used type'' only because it is an object of \texttt{wdt:P31}/\texttt{wdt:P279} somewhere in the data, even though in queries it functions as a property value, not a class. It is thus one of the value-position items quantified in Section~\ref{sec:valuepos}.
+
+ \begin{figure}
+    \centering
+    \includegraphics[width=0.8\textwidth]{image7.png} 
+    \caption{The most frequent schema types across datasets (A–M). The datasets include: A) Bio2RDF All log2013\_kg2024, B) Bio2RDF All log2019\_kg2024,  C) Bio2RDF robotic log2019\_kg2024, D) Bio2RDF organic log2019\_kg2024, E) Wikidata organic-int1 log2017\_kg2017, F) Wikidata organic-int1 log2017\_kg2018,  G) Wikidata robotic-int1 log2017\_kg2017, H) Wikidata organic-int1 log2017\_kg2017, L) Wikidata robotic-int7 log2018\_kg2018, M) Wikidata organic-int7 log2018\_kg2018. The plot's color represents it's log type: blue for all logs, red for robotic logs, and green for organic logs. Bold labels indicate common schema classes that appear across paired datasets side by side.}
+     \label{fig:l8}
+\end{figure}
+
+\subsubsection{Schema usage over equal-length intervals}\label{sec:equalintervals}
+
+So far, schema coverage and the frequency- and rank-based analyses have been calculated over the available log periods. To examine schema coverage over equal-length periods and assess whether the ``moderate stability'' observed in the 2017--2018 comparison are specific to those two intervals or persist across shorter successive periods, we extend the analysis to equal-length time windows. This also provides a finer-grained view of temporal changes in schema-element usage. The ICCL/Dresden release provides the organic Wikidata log in consecutive 28-day windows, from which we analyze seven windows spanning 2017-06 to 2018-03. For each window, we examine schema coverage as well as the frequency and rank of schema-element usage. We keep the schema universe fixed to the 2017 dump so that changes across windows reflect differences in query behavior rather than schema evolution.
+
+
+\begin{table}[ht]
+\centering
+\caption{Organic Wikidata schema coverage over seven successive equal-length (28-day) windows, against the fixed 2017 schema universe (TSE${=}104{,}286$). Coverage is stable at $\sim$4\% despite a $4.7\times$ range in query volume.}
+\label{tab:temporaltraj}
+\begin{tabular}{l|r|r|r|r}
+\hline
+Window (28 days) & \#Queries & Used types & Used preds & Coverage \\
+\hline
+2017-06-12 -- 07-09 & 192,330 & 3,559 & 479 & 3.87\% \\
+2017-07-10 -- 08-06 & 200,726 & 3,486 & 505 & 3.83\% \\
+2017-08-07 -- 09-03 & 268,464 & 3,360 & 478 & 3.68\% \\
+2017-12-03 -- 12-30 & 500,339 & 4,269 & 561 & 4.63\% \\
+2018-01-01 -- 01-28 & 600,767 & 3,977 & 518 & 4.31\% \\
+2018-01-29 -- 02-25 & 895,767 & 3,991 & 536 & 4.34\% \\
+2018-02-26 -- 03-25 & 872,555 & 4,300 & 528 & 4.63\% \\
+\hline
+\end{tabular}
+\end{table}
+
+
+Three findings emerge (Table~\ref{tab:temporaltraj}). First, \emph{coverage is remarkably stable}, between 3.68\% and 4.63\%, even though query volume ranges from 192K to 896K across the windows; coverage remains within a narrow range despite the large variation in query volume. Second, \emph{rank stability is consistent across the whole trajectory}: the successive-window Spearman correlation of type frequencies — computed over the types observed in both compared windows, not the full fixed 2017 universe — stays in a narrow band ($\rho = 0.52$--$0.59$ for all six adjacent pairs), decaying only mildly to $\rho = 0.43$ over the full $\sim$9-month endpoint gap. The moderate organic stability we reported for the single 2017/2018 pair is therefore not an artifact of those two endpoints, it holds uniformly window-to-window, with gradual long-range drift. Third, the Wilcoxon signed-rank test on per-type frequency change — computed, like the Spearman correlation above, over the types common to each compared window pair — is significant for five of the six adjacent windows ($p$ from $9{\times}10^{-15}$ to $0.037$; only the December--January pair is not, at $p = 0.23$). We do not read this as evidence of instability, for the reason given in Section~\ref{sec:concentration}: with 1{,}500--1{,}900 paired types per comparison, the test detects arbitrarily small systematic differences, so it establishes only that usage is not perfectly stationary. The effect-oriented measures are the informative ones here, and they point the other way: coverage varies by less than a percentage point across the seven windows, and the rank correlation stays within $\rho = 0.52$--$0.59$. Finally, fifteen types appear in the top-50 of \emph{every} window: \emph{human}, \emph{city}, \emph{film}, \emph{country}, \emph{book}, \emph{year}, \emph{human settlement}, \emph{painting}, \emph{business enterprise}, \emph{television film}, \emph{scientific article}, \emph{cat}, \emph{male}, \emph{female}, and \emph{politician}, a far stronger demonstration of a persistent ``core'' than the pairwise top-50 overlaps above. Notably, two core members (\emph{male}, \emph{female}) are value-position items (Section~\ref{sec:valuepos}), reinforcing that the human-query ``type'' core is partly composed of items the model does not treat as classes.
+
+
+\subsubsection{Contexts of Queried types (Classes)}\label{sec:templates}
+Coverage and frequency tell us which schema elements are used, but not the query contexts in which they occur. To examine these contexts, we group queries according to their \emph{predicate co-occurrence signature}: the sorted set of schema predicates referenced by a query, including predicates occurring in property paths. Queries that use the same set of schema predicates therefore belong to the same group.
+
+
+This idea is related to the query-template analysis of Asprino et al.~\cite{asprino2023your}, but our signatures capture a different aspect of queries. Their templates capture structural properties of the query, whereas our signatures retain only the combination of schema predicates and ignore join structure, variables, filters, and aggregation. Our aim here is correspondingly narrower: rather than characterising complete query structures, we use these signatures to examine the recurring schema contexts through which classes are queried.
+
+
+We perform this analysis on the Bio2RDF organic-2019 log and on the Wikidata organic queries pooled across the seven 28-day windows of Section~\ref{sec:equalintervals} (2017-06-12 to 2018-03-25). We consider only \emph{schema-bearing} queries (as Section~\ref{sec:bio2rdfresults} shows), i.e., queries that reference at least one schema predicate or class. This excludes 86.9\% of the Bio2RDF organic queries, most of which correspond to endpoint default-sample or probe traffic and contain no schema element, and 23.1\% of the Wikidata organic queries. The resulting datasets contain \textbf{1{,}065} Bio2RDF queries and \textbf{660{,}672} Wikidata queries. In Bio2RDF, 61\% of these queries are bare type assertions of the form \texttt{?x a Class} with no schema predicate, which form one high-volume group. Wikidata has no corresponding group because classes are typically reached through schema predicates \texttt{wdt:P31}/\texttt{wdt:P279}.
+
+
+In both KGs, query volume is concentrated in a relatively small subset of signatures. In Bio2RDF, \textbf{25 of 174} signatures account for 80\% of schema-bearing queries, while in Wikidata \textbf{1{,}078 of 31{,}495} signatures (3.4\%) account for the same fraction. At the other end, 63\% of Bio2RDF signatures and 42\% of Wikidata signatures occur only once, indicating a long tail of infrequently observed predicate combinations. Because the two KGs differ substantially in schema size, modelling style, and log volume, we do not interpret their absolute numbers of signatures directly; instead, we compare how query volume is distributed among signatures within each log.
+The most frequent Bio2RDF signature is the generic type-assertion pattern. Because this signature groups queries referring to many different classes, the ten most frequent signatures together contain $86.5\%$ of the distinct queried classes while accounting for $72.7\%$ of query volume. In Wikidata, the ten most frequent signatures contain $62.5\%$ of queried classes and account for $35.8\%$ of query volume.
+
+
+We next ask whether rarely queried classes tend to appear in less frequently observed predicate signatures, and frequently queried classes in more common ones. Here, the \emph{frequency of a class} is the number of queries in which that class occurs. For each class, we then identify all predicate signatures associated with queries that mention it and record the frequency of the most common such signature. Thus, a class may itself occur in only a few queries while appearing in a predicate combination that is common across many other queries.
+The two quantities are positively associated in both KGs (Spearman $\rho = 0.14$ for Bio2RDF and $\rho = 0.40$ for Wikidata). The difference is also visible at the extremes. For classes in the bottom frequency decile, the median most-common signature occurs only once in Bio2RDF and 50 times in Wikidata. For classes in the top frequency decile, the corresponding medians are 654 and 54{,}072 occurrences, respectively. Thus, classes that are queried less frequently also tend to occur in less frequently observed predicate combinations.
+Because the frequency of a signature includes queries that mention the class itself, these two quantities are not completely independent. We therefore also examine whether the most common signature associated with a class is more frequent than the class itself. This is the case for 84\% of Bio2RDF classes and 99\% of Wikidata classes, with median signature-frequency-to-class-frequency ratios of $109\times$ and $5{,}407\times$, respectively. Hence, for most classes, their most common predicate context is used by many queries that do not mention that class. Frequently queried classes tend to occur within broadly reused predicate combinations, whereas infrequently queried classes are more often confined to less commonly observed schema contexts.
+
+
+\subsection{Usage Metadata}\label{sec:usagemetadata}
+The analyses above produce, for each (log, KG-version) pair, a schema coverage percentage, the set of schema elements used, and a usage frequency for each element. Together, these constitute the usage metadata generated by the proposed method. Figure~\ref{fig:l9} provides an overview of this metadata, which is available online\footnote{\url{https://github.com/MaastrichtU-IDS/KG_usage_metadata/tree/main/metadata-files}} in CSV and RDF formats. The following subsections examines its utility in a downstream applications.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.8\textwidth]{image16.png}
+    \caption{Usage metadata model.}
+    \label{fig:l9}
+\end{figure}
+
+
+\subsubsection{Utility: Type Autocompletion }\label{sec:utility}
+The usage metadata generated by our method may be useful in applications such as type autocompletion in a query builder. To demonstrate this potential utility, we examine whether class usage observed in an earlier query log is informative of class demand in a later log.
+
+
+To examine this, we rank Wikidata classes by how frequently they occur in class position in the \emph{early-2017} organic query logs, and evaluate how well this ranking captures the class demand observed in the \emph{2018} organic log, approximately eight months later. Specifically, we measure what fraction of the later class demand is covered by the top-$k$ classes in the earlier-usage ranking. As in the preceding frequency analyses (Section~\ref{s4}), frequencies are computed over unique (deduplicated) queries so that heavily repeated queries do not dominate the evaluation.
+We also compare the usage-based ranking with a simple baseline that does not use query-log information. For this baseline, we rank the same classes by their number of instances in the 2017 Wikidata dump. This provides a readily available content-based ranking derived from the KG itself and allows us to assess whether usage in the earlier log is more informative of later class demand than class size alone.
+
+This use of class ranking is related to prior work on SPARQL autocompletion. Bast et al.~\cite{bast2022autocompletion} study ranked context-sensitive and context-agnostic autocompletion on Wikidata, while de la Parra and Hogan~\cite{delaparra2021autocompletion} derive suggestions using KG structure and content-based ranking signals. Both rank against the KG (and, in the context-sensitive case, against the partially written query). Our experiment focuses specifically on whether query-log usage can provide an additional signal for prioritizing classes. Incorporating such usage information into a full autocompletion system and evaluating it together with context-sensitive and other KG-derived signals remains future work.
+
+
+\begin{table}[ht]
+\centering
+\caption{Percentage of 2018 organic class-type demand (deduplicated) captured by the top-$k$ suggested types, ranked by past (2017) usage or by KG supply (instances/class).}
+\label{tab:utility}
+\begin{tabular}{r|r|r}
+\hline
+Top-$k$ suggestions & Ranked by past usage & Ranked by KG supply \\
+\hline
+10   & 40.3\% & 32.1\% \\
+50   & 54.1\% & 42.3\% \\
+100  & 61.8\% & 49.0\% \\
+500  & 75.9\% & 62.5\% \\
+1000 & 80.2\% & 68.1\% \\
+\hline
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:utility} and Table~\ref{tab:utility} present the results of this experiment. The top 50 classes in the usage-based ranking cover 54.1\% of the class demand observed in the 2018 organic log, compared with 42.3\% for the top 50 classes in the KG-supply ranking. For the top 1000 classes, the corresponding coverage is 80.2\% and 68.1\%, respectively. The higher coverage achieved by the usage-based ranking is consistent with the relationship between KG content and query demand observed in Section~\ref{sec:Qdemandsec}. Several classes with many instances in the KG, including \emph{scholarly article}, \emph{Wikimedia category}, \emph{taxon}, \emph{disambiguation page}, \emph{Wikimedia template}, \emph{gene}, and \emph{protein}, occur relatively infrequently in the organic query log. In contrast, the usage-based ranking places frequently queried classes such as \emph{human}, \emph{film}, \emph{city}, \emph{country}, \emph{human settlement}, \emph{university}, and \emph{business} near the top.
+
+
+Top-$k$ coverage considers whether a class appears within the first $k$
+positions, but not its position within that set. We therefore also compare the
+two rankings using order-sensitive measures. We compute nDCG@$k$, using each
+class's deduplicated 2018 demand as graded relevance, and a demand-weighted
+mean reciprocal rank,
+$\mathrm{MRR}_w = \sum_t (d_t / r_t) / \sum_t d_t$,
+where $d_t$ is the 2018 demand for class $t$ and $r_t$ is its rank.
+
+\begin{table}[ht]
+\centering
+\caption{Order-sensitive evaluation of the type-suggestion task using the same train/test split as Table~\ref{tab:utility}. nDCG@$k$ uses graded relevance equal to each type's deduplicated 2018 demand; $\mathrm{MRR}_w$ is demand-weighted mean reciprocal rank over the full ranking.}
+\label{tab:ranking}
+\begin{tabular}{r|r|r}
+\hline
+Top-$k$ & nDCG@$k$ (past usage) & nDCG@$k$ (KG supply) \\
+\hline
+10   & 94.9\% & 44.5\% \\
+50   & 94.1\% & 46.3\% \\
+100  & 93.8\% & 47.2\% \\
+500  & 92.7\% & 48.6\% \\
+1000 & 92.6\% & 49.3\% \\
+\hline
+\multicolumn{3}{l}{$\mathrm{MRR}_w$: past usage $0.338$ \quad KG supply $0.117$ \quad (ratio $2.9\times$)} \\
+\hline
+\end{tabular}
+\end{table}
+
+The order-sensitive measures show the same pattern. The usage-based ranking
+achieves an nDCG@10 of 94.9\%, compared with 44.5\% for the supply-based
+ranking, and remains above 92\% through $k=1000$. Demand-weighted MRR is also
+higher for the usage-based ranking ($0.338$ versus $0.117$). Thus, in this
+temporal comparison, the earlier usage ranking both covers more of the later
+demand within its top-$k$ classes and ranks the classes with greater later
+demand closer to the top.
+
+Finally, we assess whether the observed coverage difference is sensitive to
+the particular set of 2018 queries. Across 2{,}000 query-level bootstrap
+resamples of the 185{,}443 deduplicated 2018 queries, the usage-minus-supply
+coverage difference remains positive at every evaluated value of $k$. At
+top-50, the difference is 11.8 percentage points (95\% CI $[11.2,12.4]$);
+at top-1000, it is also 11.8 points (95\% CI $[11.3,12.4]$).
+
+This demonstration is limited to one KG, one schema-element type, and one
+temporal comparison. Evaluating whether the same pattern holds across other
+KGs, schema-element types, and time periods remains future work.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.62\textwidth]{utility_autocomplete.png}
+    \caption{Future class-type demand covered by the top-$k$ suggestions when Wikidata types are ranked by their 2017 usage frequency or by KG supply in instances per class.}
+    \label{fig:utility}
+\end{figure}
+
+\paragraph{\textbf{Predicate suggestion.}}
+The evaluation above ranks types, but the usage metadata covers predicates too, and predicate
+suggestion matters at least as much in a query builder. We therefore repeated the experiment over
+predicates, with the same train/test split, both rankings restricted to the 931-predicate 2017
+schema, and the content-side analogue of instances-per-class, namely triples per predicate in the
+2017 dump, likewise restricted to that schema (Table~\ref{tab:predranking}). Usage remains the stronger predictor, but its advantage is substantially smaller than that observed for types. The margin narrows sharply as the list grows: nDCG@10
+is 76.4\% against 62.5\%, and top-10 demand coverage 35.8\% against 26.8\%, while at $k=931$, the
+full predicate schema, coverage is \emph{exactly} equal for both rankings (51.3\% vs 51.3\%) --
+a mathematical consequence of both rankings including every schema predicate once $k$ reaches schema
+size, not itself a finding about ranking quality. Demand-weighted MRR is $0.227$ against $0.200$, a
+$1.1\times$ ratio, narrower still than the $2.9\times$ seen for types.
+
+This asymmetry is informative and can be explained by two factors. First,
+Wikidata's predicate schema is small (931 elements) relative to its class universe (103,355 types), so once $k$ approaches schema size both rankings necessarily include the same
+candidates and coverage must converge regardless of ranking quality -- this is why the gap narrows
+toward $k=931$ specifically, not evidence that usage and content-based ranking are equally informative.
+Second, and more informative, coverage saturates well below 100\% for either ranking: at most 51.3\%
+of demand-weighted test references are ever reachable once the entire predicate schema is included.
+Because the Wikidata predicate schema is defined as the \texttt{wdt:P} namespace only
+(Section~\ref{sec:threetwo}), predicate references that use other patterns, such as statement/qualifier
+predicates or general RDF vocabulary, fall outside it by construction and cannot be covered by a
+schema-restricted ranking regardless of method -- the predicate-side counterpart of the class/value-
+position issue examined in Section~\ref{sec:valuepos}, where a non-trivial share of what queries
+reference sits outside the definition used for ranking. Even so, at every $k$ short of the full
+schema the usage-based ranking recovers meaningfully more of the reachable demand than the
+content-based one, indicating that usage metadata carries real predictive signal on the predicate
+side too, just a smaller and more quickly saturating one than for classes.
+
+\begin{table}[ht]
+\centering
+\caption{Predicate-suggestion counterpart to Table~\ref{tab:ranking}, same train/test split, both rankings restricted to the 931-predicate 2017 schema. Predicates are ranked by past usage or by KG supply (triples per predicate). $k$ runs up to 931, the full schema size. The usage advantage is real but smaller than for types, and narrows as $k$ grows, reaching exact coverage parity by construction at $k=931$.}
+\label{tab:predranking}
+\begin{tabular}{r|r|r|r|r}
+\hline
+Top-$k$ & nDCG@$k$ (past usage) & nDCG@$k$ (KG supply) & Coverage (usage) & Coverage (supply) \\
+\hline
+10  & 76.4\% & 62.5\% & 35.8\% & 26.8\% \\
+50  & 69.8\% & 62.7\% & 44.5\% & 42.8\% \\
+100 & 68.9\% & 62.0\% & 47.7\% & 45.8\% \\
+500 & 67.7\% & 61.4\% & 51.2\% & 50.7\% \\
+931 & 67.5\% & 61.4\% & 51.3\% & 51.3\% \\
+\hline
+\multicolumn{5}{l}{$\mathrm{MRR}_w$: past usage $0.227$ \quad KG supply $0.200$ \quad (ratio $1.1\times$)} \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Documentation and Exploration Interface} Beyond predictive ranking, the same usage frequencies can support a documentation and exploration interface.
+Figure \ref{fig:l5} illustrates the extent to which schema elements of the Bio2RDF KG are used in the organic queries of 2019. Nodes represent schema types and edges represent predicates linking instances of those types. Both the size and the color of a node encode the same quantity, its usage frequency: nodes grow larger and brighter as they are queried more often, while rarely used nodes are small and dark. Edge width likewise grows with predicate usage, and schema elements that appear in no query are shown in gray. The visualization makes the long tail visible directly: a handful of large, bright hubs (drug, gene, and disease types) concentrate the bulk of organic usage, while most of the schema remains gray and unqueried. The interactive version, with exact per-element values, is available online\footnote{\url{https://marmhm.github.io/Schema-usage-graph/}}. This extends the usage-frequency visualization approach of Bonifati et al.~\cite{bonifati2019navigating}, whose interactive sunburst chart shows Wikidata predicate-usage frequency, to a joint view of types and predicates together, applied here to an OWL-style KG (Bio2RDF) rather than an item-based one.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.6\textwidth]{image21.png}
+    \caption{Visualization of schema-element usage in \emph{Bio2RDF-organic-2019} (KG2024). Node size and color both increase with usage frequency (small/dark = rarely used, large/bright = heavily used); edge width increases with predicate usage; schema elements not used in any query are gray. The few large, bright hubs concentrate most of the usage.}
+    \label{fig:l5}
+\end{figure}
+
+\section{Discussion}\label{s5}
+In this study, we analyzed SPARQL query logs to explore how users interact with knowledge graphs (KGs) by addressing two key questions: (1) How can we quantify the usage of a KG? and (2) Do frequency distribution and ranking analyses of used KG elements reveal usage patterns over different log intervals or across organic and robotic query types? We applied the proposed method to the both robotic and organic query logs from Bio2RDF and Wikidata, uncovering several patterns in schema element usage.
+
+To quantify overall KG usage, we introduced the SPARQL schema coverage metric, which measures the proportion of schema elements explicitly referenced in queries. Raw coverage is substantially higher in robotic than in organic logs (97\% vs.\ 21\% for Bio2RDF and 60\% vs.\ 14\% for Wikidata). However, robotic logs contain many more queries, which may explain their higher coverage rather than indicating broader schema usage. To account for this difference, we use individual-based rarefaction (Section~\ref{sec:rarefaction}) to compare robotic and organic logs at equal sampling effort. The results show that robotic queries do not achieve greater schema coverage in either KG when sampling effort is equalized. In Bio2RDF, the estimated robotic-to-organic usage ratio at the maximum common sampling effort is \(0.88\) (95\% CI \([0.75, 1.02]\)). In Wikidata, the two curves are similarly close at the common sampling effort, with organic queries exhibiting greater usage across much of the shared sampling range. These findings indicate that the large differences in raw schema coverage are largely explained by differences in query volume rather than broader schema usage by robotic queries.
+
+Beyond coverage, we observed a pronounced long-tail distribution in the frequency of schema-element usage in both datasets. While a small number of schema elements are queried very frequently, the majority are used only rarely. We quantify this concentration in Section~\ref{sec:concentration} and Table~\ref{tab:concentration}: the Gini coefficient exceeds 0.91 in every dataset except the very sparse \emph{Bio2RDF-organic-2019} log, and only 0.1--4\% of used elements account for 80\% of all schema-element references. These results show that high schema coverage does not imply that usage is broadly distributed across the schema: many elements may be queried, while most query activity remains concentrated on a small subset. Coverage and usage concentration therefore capture complementary aspects of schema usage; the breadth of elements accessed and the extent to which usage is concentrated among them.
+
+We computed Spearman's rank correlations to assess the stability of common schema-element usage rankings over time within each KG. For Bio2RDF All logs, the weak correlation between 2013 and 2019 suggests that usage rankings changed considerably over time. In contrast, the moderate correlations between 2017 and 2018 for both Wikidata robotic and organic logs indicate greater stability in usage rankings over shorter periods.
+
+Focusing on the most frequently queried schema types, our findings reveal a dual pattern in both the top 10 and top 50 elements. In the top 10 analysis, a small stable core, typically comprising 2 to 4 elements, appears consistently across different datasets, time intervals, and query types, while the remaining elements tend to vary. In the top 50 frequent elements, we observe an overlap of 24\% to 46\% common elements across different comparisons. This indicates that although a core set of schema elements remains persistently frequent (likely due to their fundamental role or inherent relevance), the majority of frequently queried elements are variable, reflecting evolving user interests or updates in data structures. Importantly, the persistent core can be leveraged in KG documentation and design, ensuring that these key elements are prioritized and optimized to better serve user needs.
+
+% Taken together, these findings provide a nuanced view of KG usage patterns. Both organic and robotic queries exhibit a long-tail distribution in schema element usage; however, robotic queries access a broader range of elements, while organic queries concentrate on a smaller subset. Recognizing this distinction is important because it reveals that, despite similar overall distributions, the type of query (automated vs. human-driven) influences the breadth of schema elements used. Furthermore, the presence of a stable core in the top 10—coupled with substantial variability in the remaining elements—and the Spearman’s rank correlation results highlight a dual pattern of stability and evolution in KG usage. Short-term consistency exists among the most frequently queried elements, while longer time spans witness more substantial reordering in element popularity. These insights offer valuable perspectives for optimizing knowledge graph design and query strategies to better cater to diverse user needs.
+
+These findings have implications for prioritizing KG documentation, interface design, and schema deprecation decisions. This study has several limitations, which we discuss below along with directions for future work.
+
+\emph{Comparability of the two KGs.} The log collection periods differ (Bio2RDF $\sim$30 months vs.\ Wikidata $\sim$9 months) and the schemas differ in scale by roughly two orders of magnitude. We mitigate the first with time-normalized counts and the second by reporting coverage primarily within each KG; nonetheless, cross-KG coverage percentages should not be read as a direct ranking. For the within-Wikidata temporal comparison, the original analysis compared just two intervals (2017 and 2018); we additionally verified that result against seven successive equal-length (28-day) windows (Section~\ref{sec:equalintervals}), confirming that coverage ($\sim$4\%) and rank stability ($\rho \approx 0.52$--$0.59$) are not artifacts of the particular pair of intervals chosen. Direct comparison across KGs of similar scale remains valuable future work.
+
+\emph{Schema coverage does not transfer cleanly from an OWL-style KG to an item-based one.}
+This is the study's most consequential lesson, and it emerged from extending a metric
+designed for Bio2RDF to Wikidata. In Bio2RDF, types (classes) and predicates are OWL-style
+vocabulary terms and ``coverage'' is well defined. In Wikidata there is no formal
+class/instance separation; ``classes'' are ordinary items, and, as Section~\ref{sec:valuepos}
+shows, a large share of the items counted as queried types (about 30\% in organic
+queries) are referenced only as property \emph{values}, never as classes. A single
+coverage percentage therefore conflates value usage with schema usage. For item-based KGs, a faithful usage measure must
+(i) separate class-position from value-position references and (ii) restrict to
+instantiated classes. The content--demand inversion (Section~\ref{sec:Qdemandsec}, Figure~\ref{fig:mismatch})
+sharpens the point: Wikidata's most heavily instantiated classes, bulk- and
+bot-imported geographic, biological, and structural categories, attract almost no
+query demand, while demand concentrates on a small, intuitive class core and on items
+queried as values. This also refines the organic/robotic contrast: organic queries reference
+type-items as values far more than robotic queries do (which traverse them as classes), so organic
+``coverage'' is the more inflated of the two. A third KG, DBpedia, isolates the size effect:
+it is as large and broad as Wikidata but OWL-style like Bio2RDF, and only 5.5\% of its
+queried classes are value-only (Table~\ref{tab:generality}), with the same content--demand
+inversion (heavily instantiated \emph{Tenure}/\emph{WikimediaTemplate} unqueried; demand on
+\emph{Place}/\emph{Person}/\emph{Film}). Across these three KGs, then, value-position inflation
+appears to be associated with the modeling style rather than with KG size, and the
+content--demand inversion is present under both modeling styles.
+
+One residual caveat remains: a principled, instance-aware notion of ``class'' for Wikidata is still an open problem~\cite{brasileiro2016applying,piscopo2018who,patelschneider2024class}; our choice of \texttt{wdt:P31} and \texttt{wdt:P279} as the class-defining relations is supported by the check in Section~\ref{sec:classvalidity}, which shows that following the only declared subproperty of \texttt{wdt:P279} would mainly add taxa that are rarely used in queries. The broader message is that usage metrics must be matched to a KG's modeling style.
+
+\emph{Explicit vs.\ semantic (effective) usage.} We measure \emph{explicit} usage: a schema element is used when it is explicitly written in a query. This is the right notion for documentation, interface, and deprecation decisions, but it is not the same as a \emph{semantic} (effective) notion that would also credit the subclasses and subproperties a property path (e.g.\ \texttt{wdt:P31/wdt:P279*}) traverses at evaluation time and that also contribute to answers. As we show in Section~\ref{sec:Explicit_result}, a naive closure-based notion is in fact \emph{ill-behaved} on an item-based KG: because users occasionally anchor \texttt{wdt:P279*} at near-root classes such as \emph{entity}, crediting the full subclass closure would mark $\sim$62\% of all Wikidata classes as ``used,'' driven by a handful of queries. A useful effective-usage measure would therefore need to attribute usage \emph{partially} (e.g.\ weighting by how many traversed elements actually contribute answers, or capping anchor generality) rather than crediting the whole closure; designing such a measure is a natural and substantial extension.
+
+
+\emph{Example-query contamination and weighting.} ``Organic'' Wikidata logs can be contaminated by demonstration and example queries. We measured this directly against the period's Wikidata Query Service example set (Section~\ref{sec:examplecon}'s frequent-types discussion): verbatim example runs are only $\sim$1.4\% of executions and do not change the coverage or top-type results. This is a lower bound, it does not capture example queries that users \emph{adapt} before running (e.g.\ swapping the occupation or class in a template), which a fuzzier, subpattern-based matcher could estimate. Complementing our deduplicated (intent-diversity) counts with volume-weighted counts, and detecting adapted-example traffic, would further sharpen the behavioral interpretation.
+
+\emph{The Bio2RDF organic/robotic classification is a proxy.}
+As described in Section~\ref{sec:claaifyOrgRobo}, the Bio2RDF organic/robotic partition is based on user-agent information and should not be interpreted as a direct distinction between human and automated querying. Notebook kernels, programmatic API clients, browser extensions, and increasingly LLM-driven agents do not map cleanly onto ``human vs.\ bot,'' and a determined client can spoof any user-agent string. The two classes also differ syntactically in these logs, with vendor-specific full-text and \texttt{OPTION} syntax concentrating in organic traffic (Section~\ref{s4.3}), although, as noted there, this contrast may reflect the web-form access path rather than an inherent human/automated distinction. The partition should therefore be treated as an informative but imperfect proxy, and a classification incorporating query content or session structure remains an avenue for future refinement.
+
+\emph{Scope: an exploratory study across contrasting modeling styles.} We deliberately position this work as an exploratory study across two contrasting KG architectures: the OWL-style biomedical Bio2RDF and the item-based encyclopedic Wikidata, with DBpedia as a third point that separates modeling style from scale. The headline patterns (extreme usage concentration, a stable queried core, value-position inflation tracking modeling style, and the content--demand inversion) are consistent across these systems, but confirming that they hold for other large public endpoints with their own conventions, e.g.\ UniProt, ChEMBL, OpenAlex, Europeana, or government data portals, and for KGs of similar scale but differing style, remains important future work that requires access to their query logs.
+
+\emph{Toward demand-aware governance and execution-aware usage.} Two extensions would tighten the bridge to KG maintenance. First, our supply--demand analysis (Section~\ref{sec:Qdemandsec}) identifies schema elements that are heavily populated yet rarely queried; pairing this with a \emph{maintenance-cost} signal (e.g.\ update frequency, provenance complexity, or storage footprint per class) would let maintainers target review at elements that are expensive to keep current but attract little demand, a direct input to deprecation and curation decisions. Second, our usage notion is binary (an element is referenced or not). A richer, execution-aware hierarchy: referenced, executed, executed successfully, and actually contributing to returned results, would distinguish these increasingly stringent notions of ``use''; the LSQ-derived logs we work with do not carry result-set, so this requires instrumented endpoints and is left to future work.
+
+\section{Conclusion}\label{s6}
+
+This study introduces a content-based approach for analyzing SPARQL query logs to gain deeper insights into interactions with KGs. We introduce the SPARQL schema coverage metric and conduct frequency-distribution and ranking analyses of queried KG elements across different log intervals and organic and robotic query types from Bio2RDF and Wikidata.
+
+The findings reveal that both query types in both datasets exhibit a long-tail distribution in schema-element usage. Raw coverage is higher for robotic queries (60--97\%) than organic ones (13--21\%), but size-controlled rarefaction shows that this advantage is substantially reduced once sampling effort is equalized: it disappears for Bio2RDF and is reduced to a small residual difference for Wikidata. Thus, the large raw gap chiefly reflects the much greater volume of robotic traffic.
+
+A further central finding is that schema coverage does not transfer cleanly between KGs with different modeling styles. In the item-based Wikidata, roughly 30\% of the items counted as queried ``classes'' in organic queries are in fact used only as property values, and the most heavily instantiated classes are rarely queried, revealing a mismatch between KG content and query demand that a single coverage percentage obscures. A comparison with DBpedia suggests that this value-position inflation is associated with modeling style (item-based vs.\ OWL) rather than KG size, while the content--demand inversion is present under both styles. The same modeling difference also makes closure-based notions of ``effective usage'' problematic on Wikidata, where a handful of queries anchored at near-root classes can cause most of the ontology to be counted as used, supporting explicit reference as the more appropriate primitive for an item-based KG.
+
+The temporal analysis identifies a stable core of elements that consistently drive queries over time. Across seven successive equal-length intervals, organic coverage remains stable and element rankings remain highly correlated, showing that the observed stability is not an artifact of comparing only two intervals. Over the six-year Bio2RDF span, however, the rankings shift more substantially.
+
+Finally, we demonstrate that this usage metadata has concrete predictive value: a type-suggestion ranking learned from one year of logs captures most of the following year's query demand and substantially outperforms a ranking based on KG content, which places bulk-imported but rarely queried classes among its top suggestions.
+
+Overall, our findings advance the understanding of KG usage patterns and provide guidance for KG design, documentation, and query support, contributing to more usage-aware knowledge graphs.
+
+The implementation of this method is publicly available on the GitHub repository: \url{https://github.com/MaastrichtU-IDS/KG_usage_metadata}.
+
+
+\section{Acknowledgment}\label{s7}
+This project has received funding from the European Union’s Horizon 2020 research and innovation program under the Marie Skłodowska-Curie grant agreement No 860801.
+
+%\subsection{}\label{s1.1}
+
+%\begin{figure}[t]
+%\includegraphics{}
+%\caption{Figure caption.}\label{f1}
+%\end{figure}
+
+%\begin{table*}
+%\caption{} \label{t1}
+%\begin{tabular}{lll}
+%\hline
+%&&\\
+%&&\\
+%\hline
+%\end{tabular}
+%\end{table*}
+
+%%%%%%%%%%% The bibliography starts:
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%                  The Bibliography                       %%
+%%                                                         %%
+%%  ios1.bst will be used to                               %%
+%%  create a .BBL file for submission.                     %%
+%%                                                         %%
+%%                                                         %%
+%%  Note that the displayed Bibliography will not          %%
+%%  necessarily be rendered by Latex exactly as specified  %%
+%%  in the online Instructions for Authors.                %%
+%%                                                         %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\nocite{*}
+% if your bibliography is in bibtex format, use those commands:
+\bibliographystyle{ios1}           % Style BST file.
+\bibliography{bibliography}        % Bibliography file (usually '*.bib')
+
+% or include bibliography directly:
+%\begin{thebibliography}{0}
+%\bibitem{r1} F. Author, Information about cited object.
+%
+%\bibitem{r2} S. Author and T. Author, Information about cited object.
+%\end{thebibliography}
+% \begin{thebibliography}{0}
+
+% \bibitem{1} B. Abu-Salih, \textit{Domain-specific knowledge graphs: A survey}, \textit{Journal of Network and Computer Applications} \textbf{185} (2021), 103076.
+
+% \bibitem{2} W. Ali, M. Saleem, B. Yao, A. Hogan, and A.-C. Ngonga Ngomo, \textit{A survey of RDF stores \& SPARQL engines for querying knowledge graphs}, \textit{The VLDB Journal} (2022), 1-26.
+
+% \bibitem{3} L. Asprino and M. Ceriani, \textit{How is Your Knowledge Graph Used: Content-Centric Analysis of SPARQL Query Logs}, in: \textit{International Semantic Web Conference}, Springer Nature Switzerland, 2023, pp. 197-215.
+
+% \bibitem{4} A. Bielefeldt, J. Gonsior, and M. Krötzsch, \textit{Practical Linked Data Access via SPARQL: The Case of Wikidata}, in: \textit{LDOW@WWW}, 2018.
+
+% \bibitem{5} A. Bonifati, W. Martens, and T. Timm, \textit{An analytical study of large SPARQL query logs}, \textit{The VLDB Journal} \textbf{29}(2) (2020), 655-679.
+
+% \bibitem{6} C. Buil-Aranda, M. Ugarte, M. Arenas, and M. Dumontier, \textit{A preliminary investigation into SPARQL query complexity and federation in Bio2RDF}, in: \textit{Alberto Mendelzon International Workshop on Foundations of Data Management}, 2015, p. 196.
+
+% \bibitem{7} M. Saleem, M. I. Ali, A. Hogan, Q. Mehmood, and A.-C. Ngonga Ngomo, \textit{LSQ: the linked SPARQL queries dataset}, in: \textit{The Semantic Web-ISWC 2015: 14th International Semantic Web Conference}, Springer International Publishing, 2015, pp. 261-269.
+
+% \bibitem{8} C. Stadler, M. Saleem, Q. Mehmood, C. Buil-Aranda, M. Dumontier, A. Hogan, and A.-C. Ngonga Ngomo, \textit{LSQ 2.0: A linked dataset of SPARQL query logs}, \textit{Semantic Web Preprint} (2024), 1-23.
+
+% \bibitem{9} \url{https://www.npmjs.com/package/sparqljs}.
+
+% \bibitem{10} F. Belleau, M.-A. Nolin, N. Tourigny, P. Rigault, and J. Morissette, \textit{Bio2RDF: towards a mashup to build bioinformatics knowledge systems}, \textit{Journal of Biomedical Informatics} \textbf{41}(5) (2008), 706-716.
+
+% \bibitem{11} A. Hogan, E. Blomqvist, M. Cochez, C. d’Amato, G. De Melo, C. Gutierrez, S. Kirrane, et al., \textit{Knowledge graphs}, \textit{ACM Computing Surveys (Csur)} \textbf{54}(4) (2021), 1-37.
+
+% \bibitem{12} M. Mohammadi, \textit{(Semi-) Automatic Construction of Knowledge Graph Metadata}, in: \textit{European Semantic Web Conference}, Springer International Publishing, 2022, pp. 171-178.
+
+% \bibitem{14} M. Mohammadi, and M. Dumontier,\textit{ Analyzing SPARQL Query Logs: A Study on Schema Coverage and Query Content}, \textit{Semantic Web Applications and Tools for Health Care and Life Sciences (SWAT4HCLS)}, 2024, \url{https://ceur-ws.org/Vol-3890/paper-14.pdf}.
+
+% \bibitem{15} K. Möller, M. Hausenblas, R. Cyganiak, S. Handschuh, and G.A. Grimnes, \textit{Learning from Linked Open Data Usage: Patterns \& Metrics}, in: \textit{Proc. Web Science Conf. (WebSci’10)}, 2010.
+
+% \bibitem{16} A. Bonifati, W. Martens, and T. Timm, \textit{An Analytical Study of Large SPARQL Query Logs}, \textit{Proceedings of the VLDB Endowment} \textbf{11}(2017), 149–161, Issue 2.
+
+% \bibitem{17} M. Kaminski and E.V. Kostylev, \textit{Complexity and Expressive Power of Weakly Well-Designed SPARQL}, \textit{Theory of Computing Systems} (2018), 1–38, \url{https://doi.org/10.1007/s00224-017-9802-9}.
+
+% \bibitem{18} F. Picalausa and S. Vansummeren, \textit{What are real SPARQL queries like?}, in: \textit{Proc. Int.Workshop on SemanticWeb Information Management (SWIM’11)}, ACM, 2011, pp. 6.
+
+% \bibitem{19} J. Lorey and F. Naumann, \textit{Detecting SPARQL Query Templates for Data Prefetching}, in: \textit{Proc. 10th Extended Semantic Web Conference (ESWC’13)}, Springer, 2013, pp. 124–139.
+
+% \bibitem{20} A. Raghuveer, \textit{Characterizing Machine Agent Behavior through SPARQL Query Mining}, in: \textit{Proc. 2nd Int. Workshop on Usage Analysis and the Web of Data (USEWOD’12)}, 2012.
+
+% \bibitem{21} L. Rietveld and R. Hoekstra, \textit{Man vs. Machine: Differences in SPARQL Queries}, in: \textit{Proc. 4th USEWOD Workshop on Usage Analysis and the Web of Data}, 2014.
+
+% \bibitem{22} C. Peng, F. Xia, M. Naseriparsa, and F. Osborne, \textit{Knowledge graphs: Opportunities and challenges}, \textit{Artificial Intelligence Review} \textbf{56}(11) (2023), 13071-13102.
+
+% \bibitem{23} C. Spearman, \textit{The proof and measurement of association between two things}, (1961).
+
+% \bibitem{24} S. Malyshev, M. Krötzsch, L. González, J. Gonsior, and A. Bielefeldt, \textit{Getting the most out of Wikidata: Semantic technology usage in Wikipedia’s knowledge graph}, in: \textit{The Semantic Web–ISWC 2018: 17th International Semantic Web Conference}, Springer International Publishing, 2018, pp. 376-394.
+
+
+% \end{thebibliography}
+
+
+\end{document}
+
