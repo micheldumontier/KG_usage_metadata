@@ -31,15 +31,21 @@ Figure numbers are those of the current `main.pdf`.
 | Figure | Image file | Produced by |
 |---|---|---|
 | 1 | `image14.png` | hand-drawn (workflow diagram) |
-| 2 | `image17.png` | hand-drawn (variable standardization) |
-| 3, 4 | `image9.png`, `image8.png` | hand-drawn Venn diagrams |
-| 5 | `rarefaction.png` | `KG-Usage-analysis/rarefaction_size_control.py` |
-| 6 | `wd_mismatch.png` | `KG-Usage-analysis/wd_mismatch.py` |
-| 7 | `image10.png` | `KG-Usage-analysis/regenerate_figures.py` |
-| 8 | `image7.png` | `KG-Usage-analysis/regenerate_figures.py` |
-| 9 | `image16.png` | hand-drawn (usage-metadata model) |
-| 10 | `utility_autocomplete.png` | `KG-Usage-analysis/wd_utility.py` |
-| 11 | `image21.png` | external, <https://marmhm.github.io/Schema-usage-graph/> |
+| 2, 3 | `image9.png`, `image8.png` | hand-drawn Venn diagrams |
+| 4 | `rarefaction.png` | `KG-Usage-analysis/rarefaction_size_control.py` |
+| 5 | `wd_mismatch.png` | `KG-Usage-analysis/wd_mismatch.py` |
+| 6 | `image10.png` | `KG-Usage-analysis/regenerate_figures.py` |
+| 7 | `image16.png` | hand-drawn (usage-metadata model) |
+| 8 | `utility_autocomplete.png` | `KG-Usage-analysis/wd_utility.py` |
+| 9 | `image21.png` | external, <https://marmhm.github.io/Schema-usage-graph/> |
+
+The former top-10 frequent-types figure (`image7.png`, still written by
+`regenerate_figures.py`) was replaced by Tables 15 and 16 (see Section 3), which are
+readable at print size and report the counts directly.
+
+Figure 6 normalizes each element's count by its log's duration in months, with one month =
+30.44 days and both end dates counted: 16.82 (Bio2RDF 2013), 29.96 (Bio2RDF 2019),
+9.46 (Wikidata organic-full) and 0.92 (each 28-day Wikidata interval).
 
 The old Figure 6 (`image24.png`, the Bio2RDF 2013-vs-2019 pairwise-subgraph heatmap
 from `KG-Usage-analysis/Bio2RDF-federated-querying/`) was removed along with the
@@ -49,8 +55,7 @@ from the 2019 unified-endpoint architecture, so the reported "3 vs 22" compariso
 conflated a real usage question with an architectural artifact. `image21.png` also
 moved position (comment #6): it now illustrates a usage-aware exploration
 interface in the Utility subsection rather than sitting in the Bio2RDF results,
-which is why it is Figure 11, not Figure 6, despite being one of the
-earlier-produced images. The `Bio2RDF-federated-querying/` notebooks and their
+which is why it is the last figure despite being one of the earlier-produced images. The `Bio2RDF-federated-querying/` notebooks and their
 `generated-usage-metadata/Bio2RDF-federated-querying-datasets/` outputs are no
 longer cited by the manuscript. Decision (2026-09-24, comment #5's repo-reorg pass):
 **keep** rather than remove — one of the notebooks turned out to be the only
@@ -58,11 +63,11 @@ surviving source of the 17-subgraph schema allowlist (see
 `KG-Schema-extractors/build_bio2rdf_canonical_schema.py`'s docstring). See
 `KG-Usage-analysis/Bio2RDF-federated-querying/README.md`.
 
-**Figures 5, 7 and 8 read the per-element count files in `generated-usage-metadata/`.**
+**Figures 4 and 6 and Tables 15 and 16 read the per-element count files in `generated-usage-metadata/`.**
 Any change to the schema definition or to those counts requires re-running the
 corresponding script; both have silently gone stale after a numeric correction before.
 
-**Figure 5 needs a manual copy step.** `rarefaction_size_control.py` writes its figure next to
+**Figure 4 needs a manual copy step.** `rarefaction_size_control.py` writes its figure next to
 itself, as `KG-Usage-analysis/rarefaction_organic_vs_robotic.png`, which must be manually copied
 to `manuscript/texsupport.iospress-sw-master/rarefaction.png` — confirmed byte-identical as of
 2026-09-24, so this had already been done correctly, just undocumented. See
@@ -72,17 +77,24 @@ to `manuscript/texsupport.iospress-sw-master/rarefaction.png` — confirmed byte
 
 | Table | Produced by |
 |---|---|
-| 2, 3 (schema totals) | `KG-Schema-extractors/schema_gnrator_Bio2RDF.py`, `wd_schema_extract.py` |
-| 4, 5 (used elements, coverage) | `Schema-coverage-method/sparql_log_preprocess.py`; Bio2RDF cross-check in `KG-Usage-analysis/bio2rdf_recompute_conformant.py` |
+| 2 (schema totals) | `KG-Schema-extractors/schema_gnrator_Bio2RDF.py`, `wd_schema_extract.py` |
+| 3 (parsing / validity) | `Schema-coverage-method/sparql_log_preprocess.py` |
+| 4, 5 (used elements, coverage) | `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF), `KG-Usage-analysis/wd_coverage.py` (Wikidata); Bio2RDF cross-check in `KG-Usage-analysis/bio2rdf_recompute_conformant.py` |
 | 6 (rarefaction) | `KG-Usage-analysis/rarefaction_size_control.py` |
-| 7 (singletons), 12 (concentration) | `KG-Usage-analysis/concentration_metrics.py`, `bio2rdf_recompute_conformant.py` |
+| 7 (singletons), 13 (concentration) | `KG-Usage-analysis/concentration_metrics.py`, `bio2rdf_recompute_conformant.py` |
 | 8 (2013 log composition) | `KG-Usage-analysis/bio2rdf2013_log_compose.py` |
-| 9 (class vs value) | `KG-Usage-analysis/wd_classvalue.py` |
-| 10 (domains) | `KG-Usage-analysis/wd_domains.py` |
-| 11 (generality / DBpedia) | `KG-Usage-analysis/dbpedia_analysis.py` |
-| 13 (temporal windows) | `KG-Usage-analysis/wd_temporal.py` |
-| 14, 15 (utility, ranking) | `KG-Usage-analysis/wd_utility.py`, `wd_utility_ranking.py` |
-| 16 (predicate ranking) | `KG-Usage-analysis/wd_utility_predicates.py` |
+| 9 (Release-2/3 schema-version robustness) | `KG-Schema-extractors/bio2rdf_release_schema.py`, `KG-Usage-analysis/bio2rdf_split_organic_by_release.py`, `bio2rdf_coverage_vs_schema.py` |
+| 10 (class vs value) | `KG-Usage-analysis/wd_classvalue.py` |
+| 11 (domains) | `KG-Usage-analysis/wd_domains.py` |
+| 12 (generality / DBpedia) | `KG-Usage-analysis/dbpedia_analysis.py` |
+| 14 (Wilcoxon / Spearman tests) | `KG-Usage-analysis/stat_tests.py` |
+| 15, 16 (top-10 frequent types); top-50 overlaps in §4.8.3 | `KG-Usage-analysis/top_types_tables.py` |
+| 17 (temporal windows) | `KG-Usage-analysis/wd_temporal.py` |
+| 18, 19 (utility, ranking) | `KG-Usage-analysis/wd_utility.py`, `wd_utility_ranking.py` |
+| 20 (predicate ranking) | `KG-Usage-analysis/wd_utility_predicates.py` |
+
+The subproperty check on `P279` (final paragraph of §4.7.2) is produced by
+`KG-Usage-analysis/wd_p279_subproperty_check.py`; see `analysis-results/wikidata-subproperty/`.
 
 The utility subsection's bootstrap-CI robustness check (2,000 query-level resamples confirming
 the usage-minus-supply coverage difference stays positive at every evaluated *k*; not its own

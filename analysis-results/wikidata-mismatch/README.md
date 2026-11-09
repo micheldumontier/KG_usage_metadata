@@ -1,10 +1,10 @@
-# Wikidata content-supply vs. query-demand mismatch (Figure 6, Table `tab:domains`)
+# Wikidata content-supply vs. query-demand mismatch (Figure 5, Table `tab:domains`)
 
 Checks whether the classes Wikidata contains the most instances of are the classes users
 actually query as classes; groups classes into top-level domains and compares each domain's
 share of KG content against its share of query demand.
 
-Run: `python3 KG-Usage-analysis/wd_mismatch.py <year> <demand_file>` (Figure 6),
+Run: `python3 KG-Usage-analysis/wd_mismatch.py <year> <demand_file>` (Figure 5),
 `python3 KG-Usage-analysis/wd_domains.py` (Table `tab:domains`)
 
 Input: `generated-usage-metadata/wikidata-supply/instances_per_class_2017.csv`,

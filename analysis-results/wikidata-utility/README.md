@@ -1,4 +1,4 @@
-# Wikidata utility ranking (Tables 14–16)
+# Wikidata utility ranking (Tables 18–20)
 
 Ranks Wikidata types/predicates by 2017 query usage vs. by KG content (instances/triples), and
 evaluates each ranking against 2018 query demand (nDCG@k, coverage@k, demand-weighted MRR).

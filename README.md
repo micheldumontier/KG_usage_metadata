@@ -9,7 +9,7 @@
 - **Wikidata 2017**: [Internet Archive](https://archive.org/download/wikibase-wikidatawiki-20170821)  
 - **Wikidata 2018**: [Internet Archive](https://archive.org/download/wikibase-wikidatawiki-20180205)  
 
-Both versions were hosted on Blazegraph on a local server to analyze SPARQL schema coverage changes over time.
+Both dumps are processed by streaming the compressed files directly (no triple store): schema elements are extracted with `KG-Schema-extractors/wd_schema_extract.py` and KG-content counts with `KG-Usage-analysis/wd_supply.py` (see `generated-usage-metadata/wikidata-schema/README.md`).
 
 - **Bio2RDF SPARQL Endpoint**: [https://Bio2RDF.org/sparql/](https://Bio2RDF.org/sparql/)  
 

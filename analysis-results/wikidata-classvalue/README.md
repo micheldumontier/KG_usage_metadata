@@ -1,4 +1,4 @@
-# Wikidata class-position vs. value-position (Table 9)
+# Wikidata class-position vs. value-position (Table 10)
 
 Classifies each Wikidata "used type" as class-position (object of `wdt:P31`/`wdt:P279`, or
 subject of `wdt:P279`) or value-only, for organic and robotic 2017 query logs.

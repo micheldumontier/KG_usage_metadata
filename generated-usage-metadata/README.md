@@ -10,7 +10,7 @@ One row per referenced schema element (`Schema Element,TotalCount`), one file pe
 log/KG-version pair (e.g. `Bio2RDF organic log2019KG2024_combined_schema_elements.csv`). The
 matching `.ttl` files are an RDF serialization of the same counts (produced by `csv-2-rdf.ipynb`).
 
-## Schema totals (Table 3)
+## Schema totals (Table 2)
 
 - `bio2rdf-schema/`, `bio2rdf-schema-release{2,3}/` — Bio2RDF schema, current + historical
 - `wikidata-schema/` — Wikidata schema (2017/2018)

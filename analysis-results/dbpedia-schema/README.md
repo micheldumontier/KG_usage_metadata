@@ -1,4 +1,4 @@
-# DBpedia schema + class-position analysis (Table 11)
+# DBpedia schema + class-position analysis (Table 12)
 
 DBpedia serves as a third KG (OWL-style schema like Bio2RDF, but broad like Wikidata), used to
 test whether Wikidata's value-position inflation (§sec:classvalue) is item-based-KG-specific or

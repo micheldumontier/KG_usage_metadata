@@ -1,4 +1,4 @@
-# Bio2RDF schema (26 subgraphs, current endpoint) — Table 3
+# Bio2RDF schema (26 subgraphs, current endpoint) — Table 2
 
 The canonical Bio2RDF schema (types + predicates) as currently served by the live 2024 endpoint,
 across all 26 subgraphs. `*_vocabulary:Resource` excluded.

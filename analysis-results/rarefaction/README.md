@@ -1,4 +1,4 @@
-# Rarefaction / size-controlled coverage (Table 6, Figure 5)
+# Rarefaction / size-controlled coverage (Table 6, Figure 4)
 
 Controls for sample size when comparing organic vs. robotic schema coverage, via rarefaction
 (Hurlbert 1971) and Chao1 asymptotic richness (Chao 1984), then bootstraps a CI on the
@@ -11,7 +11,7 @@ Input: `generated-usage-metadata/*_combined_schema_elements.csv` (no raw logs or
 
 Output: `rarefaction_size_control.py` writes `rarefaction_organic_vs_robotic.png` next to itself
 in `KG-Usage-analysis/` — copy to `manuscript/texsupport.iospress-sw-master/rarefaction.png` for
-the LaTeX build (Figure 5). This folder holds the console output of both scripts:
+the LaTeX build (Figure 4). This folder holds the console output of both scripts:
 `table6_point_estimates.txt`, `bootstrap_ci.txt`.
 
 Note: the bootstrap CI depends on `numpy.random.Generator.choice`'s sampling algorithm, which has
