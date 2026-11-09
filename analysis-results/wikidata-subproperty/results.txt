@@ -1,0 +1,11 @@
+properties declared subproperty of P279 in 2017 dump: ['P171']
+P171 statements: 2,252,830; distinct P171 objects: 228,168; already types: 942
+new candidate classes: 227,226 (median children 2.0); class universe 103,355 -> 330,581
+unique queries using P31: 34,904 (39.4%)
+unique queries using P279: 13,781 (15.6%)
+unique queries using P171: 362 (0.4%)
+organic int1: unique queries 88,514
+A published (P31/P279)            : used types 3,559 | class 2,691 (75.6%) | value-only 868 (24.4%)
+B + P171 class-position           : used types 3,559 | class 2,700 (75.9%) | value-only 859 (24.1%)
+C + P171 class-position and types : used types 3,656 | class 2,773 (75.8%) | value-only 883 (24.2%)
+added used types: 97; coverage 3.87% -> 1.25%
