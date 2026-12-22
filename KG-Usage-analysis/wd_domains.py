@@ -17,19 +17,23 @@ for r in csv.DictReader(open(f"{B}/wikidata-supply/instances_per_class_2017.csv"
     try: inst[r["class"]]=int(r["instances"])
     except: pass
 
-# top-level domain anchors (priority order: specific scientific domains first)
+# top-level domain anchors, in priority order: a class that reaches anchors of several
+# domains is assigned to the first of them in this list (specific domains first).
+# Structure / building and Wikimedia maintenance must come before Creative work: the
+# broad anchor "work" (Q386724) is reached by buildings and by Wikimedia categories,
+# templates and disambiguation pages, which would otherwise all land in Creative work.
 DOMAINS=[
  ("Taxon / species",      {"Q16521","Q713623","Q427626"}),
  ("Gene / protein / biomedical", {"Q7187","Q8054","Q11173","Q12136","Q12140","Q417841","Q897314"}),
  ("Astronomical object",  {"Q6999","Q3242597"}),
- ("Scholarly / publication", {"Q591041","Q13442814","Q732577","Q11032","Q571","Q732577"}),
+ ("Scholarly / publication", {"Q591041","Q13442814","Q732577","Q11032","Q571"}),
  ("Person (human/occupation)", {"Q5","Q215627","Q28640","Q12737077"}),
- ("Creative work",        {"Q17537576","Q386724","Q2188189","Q11424","Q7889","Q482994","Q3305213"}),
- ("Organization / company", {"Q43229","Q4830453","Q783794","Q3918","Q43229"}),
- ("Structure / building", {"Q811979","Q41176","Q811430","Q83620"}),
- ("Event",                {"Q1656682","Q1190554","Q1656682"}),
- ("Geographic feature",   {"Q27096213","Q2221906","Q618123","Q271669","Q486972","Q56061"}),
  ("Wikimedia maintenance",{"Q17442446","Q4167836","Q4167410","Q11266439","Q15184295"}),
+ ("Structure / building", {"Q811979","Q41176","Q811430","Q83620"}),
+ ("Creative work",        {"Q17537576","Q386724","Q2188189","Q11424","Q7889","Q482994","Q3305213"}),
+ ("Organization / company", {"Q43229","Q4830453","Q783794","Q3918"}),
+ ("Event",                {"Q1656682","Q1190554"}),
+ ("Geographic feature",   {"Q27096213","Q2221906","Q618123","Q271669","Q486972","Q56061"}),
 ]
 ANCHOR2DOM={}
 for name,qs in DOMAINS:
@@ -58,8 +62,15 @@ def used(path):
                 try: d[r[0][3:]]=int(r[1])
                 except: pass
     return d
-org=used("out/wd_allorganic2017_used.csv") or used("out/wd_organic2017_used.csv")
-rob=used("out/wd_robotic2017_used.csv")
+# Optional arguments: organic and robotic usage files (default: any-position counts from
+# wd_coverage.py). For class-position usage pass out/wd_classpos_organic2017_used.csv and
+# out/wd_classpos_robotic2017_used.csv, written by wd_classvalue.py.
+import sys
+if len(sys.argv) > 2:
+    org=used(sys.argv[1]); rob=used(sys.argv[2])
+else:
+    org=used("out/wd_allorganic2017_used.csv") or used("out/wd_organic2017_used.csv")
+    rob=used("out/wd_robotic2017_used.csv")
 classes=set(inst)|set(org)|set(rob)
 print(f"classifying {len(classes):,} classes (with instances or queried) into domains...",flush=True)
 dom={c:domain_of(c) for c in classes}

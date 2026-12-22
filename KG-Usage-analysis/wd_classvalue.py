@@ -43,11 +43,12 @@ qs=list(counts); print(f"[{src}] unique={len(qs):,}; parsing class/value positio
 res=parallel([pv.add_prefixes(q,False) for q in qs])
 
 cls_ent=set(); all_ent=set(); cls_dem={}; val_dem={}
+cls_uq={}  # class-position usage counted once per unique query (cls_dem weights by executions)
 for q,r in zip(qs,res):
     if not r.get("v"): continue
     c=counts[q]
     for e in r["ents"]: all_ent.add(e)
-    for e in r["cls"]:  cls_ent.add(e); cls_dem[e]=cls_dem.get(e,0)+c
+    for e in r["cls"]:  cls_ent.add(e); cls_dem[e]=cls_dem.get(e,0)+c; cls_uq[e]=cls_uq.get(e,0)+1
     for e in set(r["ents"])-set(r["cls"]): val_dem[e]=val_dem.get(e,0)+c
 value_only=all_ent-cls_ent
 inst_classpos=[e for e in cls_ent if inst.get(e,0)>0]
@@ -81,10 +82,19 @@ print(f"  demand-weighted (KG-schema types only):    class-position refs={t_cls:
 import json as _json
 _out = f"out/wd_classvalue_demand_{src}.json"
 os.makedirs("out", exist_ok=True)
-_json.dump({"cls_dem": cls_dem, "val_dem": val_dem,
+_json.dump({"cls_dem": cls_dem, "val_dem": val_dem, "cls_uq": cls_uq,
             "used_types": sorted(used_types), "class_used": sorted(class_used)},
            open(_out, "w"))
 print(f"  wrote {_out}")
+# Class-position usage per KG-schema type, counted as the number of unique queries that use
+# the type in class position. Same format as wd_coverage.py's out/wd_<src>_used.csv, so it
+# can be passed to wd_mismatch.py and wd_domains.py as their usage file.
+_cp = f"out/wd_classpos_{src}_used.csv"
+with open(_cp, "w", newline="") as f:
+    w = csv.writer(f); w.writerow(["element", "count"])
+    for e, c in sorted(((e, c) for e, c in cls_uq.items() if e in tse), key=lambda x: -x[1]):
+        w.writerow([f"wd:{e}", c])
+print(f"  wrote {_cp}")
 print("  top class-position (genuine class demand):")
 for e,c in sorted(cls_dem.items(),key=lambda x:-x[1])[:8]:
     print(f"     {e} demand={c:,} instances={inst.get(e,0):,}")
