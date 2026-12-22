@@ -7,12 +7,20 @@ pv=importlib.util.module_from_spec(spec); spec.loader.exec_module(pv)
 NODE=os.path.expanduser("~/.local/bin/node"); EXW=os.path.expanduser("~/.local/sparqljs-worker/extract_worker.js")
 QID=re.compile(r'wikidata\.org/entity/(Q\d+)$'); PID=re.compile(r'wikidata\.org/prop/direct/(P\d+)$')
 WD="data/logs/wikidata"
+def first(*names):
+    """First of several possible file names that exists (int1_... locally, date-named on the server)."""
+    for n in names:
+        if os.path.exists(f"{WD}/{n}"): return f"{WD}/{n}"
+    return f"{WD}/{names[0]}"
+# source -> (log files, sourceCategory filter, schema years). The first year names the
+# main output files; each further year is counted from the same parse and written with a
+# _kg<year> suffix (e.g. organic-full log2017 against KG2018 for Tables 4-5).
 SRC={
- "organic2017":  ([f"{WD}/int1_2017_organic.tsv.gz"], None, "2017"),
- "organic2018":  ([f"{WD}/int7_2018_organic.tsv.gz"], None, "2018"),
- "allorganic2017":(sorted(glob.glob(f"{WD}/*organic*.tsv.gz")), None, "2017"),
- "robotic2017":  ([f"{WD}/int1_2017_all.tsv.gz"], "robotic", "2017"),
- "robotic2018":  ([f"{WD}/int7_2018_all.tsv.gz"], "robotic", "2018"),
+ "organic2017":  ([first("int1_2017_organic.tsv.gz","2017-06-12_2017-07-09_organic.tsv.gz")], None, ["2017"]),
+ "organic2018":  ([first("int7_2018_organic.tsv.gz","2018-02-26_2018-03-25_organic.tsv.gz")], None, ["2018"]),
+ "allorganic2017":(sorted(glob.glob(f"{WD}/*organic*.tsv.gz")), None, ["2017","2018"]),
+ "robotic2017":  ([f"{WD}/int1_2017_all.tsv.gz"], "robotic", ["2017"]),
+ "robotic2018":  ([f"{WD}/int7_2018_all.tsv.gz"], "robotic", ["2018"]),
 }
 def wclean(q): return pv.normalize_ws(pv.HTTP_TAIL.sub('', urllib.parse.unquote_plus(q)))
 def parallel_extract(prepped, nw=14):
@@ -32,10 +40,8 @@ def parallel_extract(prepped, nw=14):
 
 def main():
     src=sys.argv[1]
-    files,filt,year=SRC[src]
-    types=set(open(f"generated-usage-metadata/wikidata-schema/types_{year}.txt").read().split())
-    preds=set(open(f"generated-usage-metadata/wikidata-schema/preds_{year}.txt").read().split())
-    TSE=len(types)+len(preds)
+    files,filt,years=SRC[src]
+    print(f"[{src}] files: {files}",flush=True)
     counts={}; nq=0
     for path in files:
         with gzip.open(path,'rt',encoding='utf-8',errors='replace') as f:
@@ -47,22 +53,38 @@ def main():
                 k=wclean(row[qi]); counts[k]=counts.get(k,0)+1; nq+=1
     qs=list(counts); print(f"[{src}] occ={nq:,} unique={len(qs):,}; extracting...",flush=True)
     results=parallel_extract([pv.add_prefixes(q,False) for q in qs])
-    type_occ={}; pred_occ={}
-    for r in results:
-        if not r.get("v"): continue
-        for iri in r["iris"]:
-            m=QID.search(iri)
-            if m and m.group(1) in types: type_occ[m.group(1)]=type_occ.get(m.group(1),0)+1
-        for p in r["preds"]:
-            m=PID.search(p)
-            if m and m.group(1) in preds: pred_occ[m.group(1)]=pred_occ.get(m.group(1),0)+1
-    USE=len(type_occ)+len(pred_occ)
+    valid=sum(1 for r in results if r.get("v")); failed=len(results)-valid
+    print(f"[{src}] failed to parse={failed:,} valid={valid:,}",flush=True)
     os.makedirs("out",exist_ok=True)
-    with open(f"out/wd_{src}_used.csv","w",newline='') as f:
-        w=csv.writer(f); w.writerow(["element","count"])
-        for e,c in sorted(type_occ.items(),key=lambda x:-x[1]): w.writerow([f"wd:{e}",c])
-        for e,c in sorted(pred_occ.items(),key=lambda x:-x[1]): w.writerow([f"wdt:{e}",c])
-    print(f"[{src}] USE={USE} (types {len(type_occ)}, preds {len(pred_occ)}) TSE={TSE} "
-          f"coverage={100*USE/TSE:.2f}%",flush=True)
+    for i,year in enumerate(years):
+        tag=src if i==0 else f"{src}_kg{year}"
+        types=set(open(f"generated-usage-metadata/wikidata-schema/types_{year}.txt").read().split())
+        preds=set(open(f"generated-usage-metadata/wikidata-schema/preds_{year}.txt").read().split())
+        TSE=len(types)+len(preds)
+        type_occ={}; pred_occ={}
+        for r in results:
+            if not r.get("v"): continue
+            for iri in r["iris"]:
+                m=QID.search(iri)
+                if m and m.group(1) in types: type_occ[m.group(1)]=type_occ.get(m.group(1),0)+1
+            for p in r["preds"]:
+                m=PID.search(p)
+                if m and m.group(1) in preds: pred_occ[m.group(1)]=pred_occ.get(m.group(1),0)+1
+        USE=len(type_occ)+len(pred_occ)
+        with open(f"out/wd_{tag}_used.csv","w",newline='') as f:
+            w=csv.writer(f); w.writerow(["element","count"])
+            for e,c in sorted(type_occ.items(),key=lambda x:-x[1]): w.writerow([f"wd:{e}",c])
+            for e,c in sorted(pred_occ.items(),key=lambda x:-x[1]): w.writerow([f"wdt:{e}",c])
+        print(f"[{tag}] KG{year}: USE={USE} (types {len(type_occ)}, preds {len(pred_occ)}) TSE={TSE} "
+              f"coverage={100*USE/TSE:.2f}%",flush=True)
+        # Keep the counts behind Tables 1-5 (queries, unique, failed, valid, used elements,
+        # coverage) next to the used-element file, so they need not be read back from a log.
+        summary={"source":src,"files":files,"filter":filt,"schema_year":year,
+                 "queries":nq,"unique":len(qs),"failed_to_parse":failed,"valid":valid,
+                 "used_types":len(type_occ),"used_preds":len(pred_occ),"used_total":USE,
+                 "tse_types":len(types),"tse_preds":len(preds),"tse_total":TSE,
+                 "coverage_pct":round(100*USE/TSE,4)}
+        with open(f"out/wd_{tag}_summary.json","w") as f: json.dump(summary,f,indent=2)
+        print(f"[{tag}] wrote out/wd_{tag}_used.csv and out/wd_{tag}_summary.json",flush=True)
 
 if __name__=="__main__": main()
