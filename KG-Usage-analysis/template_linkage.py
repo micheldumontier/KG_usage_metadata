@@ -13,7 +13,16 @@ enough to answer the reviewer's two questions:
       templates that reference it (Spearman), and measure how much breadth is
       contributed by singleton (used-once) templates.
 
-Run: python3 KG-Usage-analysis/template_linkage.py [bio2rdf|wikidata|both]"""
+Run: python3 KG-Usage-analysis/template_linkage.py [bio2rdf|wikidata|both] [BIO2RDF_2019_LOG]
+
+Input:
+  bio2rdf  -- the processed Bio2RDF 2019 log (CSV: query,domain,agent,timestamp); organic
+              queries are selected and cleaned with sparql_log_preprocess.stream_unique, as in
+              the parsing table; the worker keeps the syntactically valid ones.
+              Default path: data/logs/bio2rdf_2019-2021.csv (override with the 2nd argument).
+  wikidata -- the seven date-named 28-day organic interval logs
+              data/logs/wikidata/YYYY-MM-DD_YYYY-MM-DD_organic.tsv.gz (aliases such as
+              int1_2017_organic.tsv.gz are not read)."""
 import csv, gzip, sys, json, os, subprocess, tempfile, glob, urllib.parse, re, importlib.util
 csv.field_size_limit(min(sys.maxsize, 2**31 - 1))  # Windows 32-bit C long overflow guard
 spec = importlib.util.spec_from_file_location("pv", "Schema-coverage-method/sparql_log_preprocess.py")
@@ -40,23 +49,27 @@ CONFIG = {
     },
 }
 
+BIO2RDF_LOG = "data/logs/bio2rdf_2019-2021.csv"
+WD_INTERVAL = re.compile(r"^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}_organic\.tsv\.gz$")
+
 def load_queries(name):
     if name == "bio2rdf":
-        out = []
-        with open("out/bio2rdf2019_organic_unique_VALID.csv", newline='') as f:
-            r = csv.reader(f); h = next(r); qi = h.index("query_cleaned"); ci = h.index("count")
-            for row in r:
-                if len(row) > qi: out.append((row[qi], int(row[ci]) if row[ci].isdigit() else 1))
-        return out, "Bio2RDF organic-2019 (valid uniques)"
+        counts, stats = pv.stream_unique(BIO2RDF_LOG, "organic", False)
+        print(f"Bio2RDF log: records={stats['records']:,} malformed={stats['malformed']:,} "
+              f"organic={stats['agent_organic']:,} unique organic={len(counts):,}", flush=True)
+        return list(counts.items()), "Bio2RDF organic log2019 (unique queries)"
     else:
         counts = {}
-        for path in sorted(glob.glob("data/logs/wikidata/*_organic.tsv.gz")):
+        paths = sorted(p for p in glob.glob("data/logs/wikidata/*_organic.tsv.gz")
+                       if WD_INTERVAL.match(os.path.basename(p)))
+        print("Wikidata interval logs:", ", ".join(os.path.basename(p) for p in paths), flush=True)
+        for path in paths:
             with gzip.open(path, 'rt', encoding='utf-8', errors='replace') as f:
                 r = csv.reader(f, delimiter='\t'); h = next(r); qi = h.index('anonymizedQuery')
                 for row in r:
                     if len(row) > qi:
                         k = wclean(row[qi]); counts[k] = counts.get(k, 0) + 1
-        return list(counts.items()), "Wikidata organic (pooled 2017-2018 windows)"
+        return list(counts.items()), "Wikidata organic, seven 28-day intervals pooled (unique queries)"
 
 def extract(queries, base, typeprops, nw=14):
     prepped = [pv.add_prefixes(q, False) for q in queries]
@@ -169,5 +182,6 @@ def spearman(x, y):
 
 if __name__ == "__main__":
     which = sys.argv[1] if len(sys.argv) > 1 else "both"
+    if len(sys.argv) > 2: BIO2RDF_LOG = sys.argv[2]
     for name in (["bio2rdf", "wikidata"] if which == "both" else [which]):
         analyze(name)
