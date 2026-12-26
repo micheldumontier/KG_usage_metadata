@@ -1,0 +1,32 @@
+2017-06-12..07-09  q= 192,330  usedTypes= 3559  usedPreds= 479  coverage= 3.87%
+2017-07-10..08-06  q= 200,726  usedTypes= 3486  usedPreds= 505  coverage= 3.83%
+2017-08-07..09-03  q= 268,464  usedTypes= 3360  usedPreds= 478  coverage= 3.68%
+2017-12-03..12-30  q= 500,339  usedTypes= 4269  usedPreds= 561  coverage= 4.63%
+2018-01-01..01-28  q= 600,767  usedTypes= 3977  usedPreds= 518  coverage= 4.31%
+2018-01-29..02-25  q= 895,767  usedTypes= 3991  usedPreds= 536  coverage= 4.34%
+2018-02-26..03-25  q= 872,555  usedTypes= 4300  usedPreds= 528  coverage= 4.63%
+
+=== type-frequency rank stability (Spearman rho) ===
+consecutive intervals:
+  2017-06-12..07-09 -> 2017-07-10..08-06:  rho=0.555  (n=1558 common types)
+  2017-07-10..08-06 -> 2017-08-07..09-03:  rho=0.533  (n=1562 common types)
+  2017-08-07..09-03 -> 2017-12-03..12-30:  rho=0.518  (n=1483 common types)
+  2017-12-03..12-30 -> 2018-01-01..01-28:  rho=0.590  (n=1796 common types)
+  2018-01-01..01-28 -> 2018-01-29..02-25:  rho=0.539  (n=1849 common types)
+  2018-01-29..02-25 -> 2018-02-26..03-25:  rho=0.555  (n=1872 common types)
+endpoint 2017-06-12..07-09 -> 2018-02-26..03-25:  rho=0.425  (n=1557)
+
+=== Wilcoxon signed-rank on per-type frequency change (consecutive) ===
+  2017-06-12..07-09->2017-07-10..08-06: W=427729 p=0.000454 (n=1558)
+  2017-07-10..08-06->2017-08-07..09-03: W=443326 p=0.00103 (n=1562)
+  2017-08-07..09-03->2017-12-03..12-30: W=408914 p=0.0369 (n=1483)
+  2017-12-03..12-30->2018-01-01..01-28: W=588370 p=0.234 (n=1796)
+  2018-01-01..01-28->2018-01-29..02-25: W=547048 p=9.18e-15 (n=1849)
+  2018-01-29..02-25->2018-02-26..03-25: W=620964 p=2.65e-05 (n=1872)
+
+=== persistent top-50 'core' types (in top-50 of ALL intervals) ===
+  15 types in every interval's top-50:
+   ['Q11424', 'Q13442814', 'Q146', 'Q3305213', 'Q4830453', 'Q486972', 'Q5', 'Q506240', 'Q515', 'Q571', 'Q577', 'Q6256', 'Q6581072', 'Q6581097', 'Q82955']
+
+=== coverage trajectory CSV ===
+  wrote out/wd_temporal_trajectory.csv

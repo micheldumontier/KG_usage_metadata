@@ -28,7 +28,7 @@ single, streaming, parameterized command. It addresses the issues found in that 
     (e.g. wdt:P279*) are walked to recover every predicate IRI inside them.
 
 Agent classification follows the paper's *effective* rule (which differs from the
-keyword list stated in the methods): organic = browser UA; none = empty UA;
+keyword list stated in the methods): organic = browser UA; none = empty UA or the "-" placeholder;
 robotic = everything else. Use --strict-robotic to require the stated keyword list.
 
 Usage:
@@ -60,7 +60,7 @@ ROBOT_KW = re.compile(r'apache|httpclient|crawler|sparqlwrapper|python|java|wget
 
 def classify_agent(agent, strict):
     a = (agent or "").strip()
-    if not a:
+    if not a or a == "-":          # "-" is the log's placeholder for a missing agent
         return "none"
     if BROWSER.search(a):
         return "organic"

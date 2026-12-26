@@ -88,8 +88,8 @@ LaTeX build. See `analysis-results/rarefaction/README.md`.
 | 12 (generality / DBpedia) | `KG-Usage-analysis/dbpedia_analysis.py` |
 | 14 (Wilcoxon / Spearman tests) | `KG-Usage-analysis/stat_tests.py` |
 | 15, 16 (top-10 frequent types); top-50 overlaps in §4.8.3 | `KG-Usage-analysis/top_types_tables.py` |
-| 17 (temporal windows) | `KG-Usage-analysis/wd_temporal.py` |
-| 18, 19 (utility, ranking) | `KG-Usage-analysis/wd_utility.py`, `wd_utility_ranking.py` |
+| 17 (temporal windows) | `KG-Usage-analysis/wd_temporal.py`; outputs in `analysis-results/wikidata-temporal/` |
+| 18, 19 (utility, ranking) | `KG-Usage-analysis/wd_utility.py`, `wd_utility_ranking.py`; bootstrap CIs `wd_utility_ci.py`; outputs in `analysis-results/wikidata-utility/` |
 | 20 (predicate ranking) | `KG-Usage-analysis/wd_utility_predicates.py` |
 
 The validity check of the extracted Wikidata classes (§4.7.2: class profiles, median support,
@@ -101,9 +101,14 @@ exporting the singletons' `P31` values from the 2017 KG; see
 The subproperty check on `P279` (last paragraph of the class/value section, `sec:subproperty`) is produced by
 `KG-Usage-analysis/wd_p279_subproperty_check.py`; see `analysis-results/wikidata-subproperty/`.
 
-The utility subsection's bootstrap-CI robustness check (2,000 query-level resamples confirming
-the usage-minus-supply coverage difference stays positive at every evaluated *k*; not its own
-numbered table) is produced by `KG-Usage-analysis/wd_utility_ci.py`.
+The utility subsection's bootstrap-CI robustness check (2,000 query-level resamples; the 95% CI
+of the usage-minus-content coverage difference lies above zero at every evaluated *k*; not its
+own numbered table) is produced by `KG-Usage-analysis/wd_utility_ci.py`; outputs in
+`analysis-results/wikidata-utility/`.
+
+The example-query analysis (`sec:examplecon`: share of verbatim example queries, used types
+before and after removing them, *female*/*male* counts) is produced by
+`KG-Usage-analysis/wd_decontaminate.py`; see `analysis-results/wikidata-example-queries/`.
 
 ## 4. Environment
 

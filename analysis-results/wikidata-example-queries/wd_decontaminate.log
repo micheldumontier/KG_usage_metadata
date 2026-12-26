@@ -1,0 +1,18 @@
+distinct example fingerprints: 313
+organic: 859,290 unique queries, 3,530,948 occurrences
+
+=== EXAMPLE-TEMPLATE CONTAMINATION (lower bound) ===
+unique queries matching an example template: 21,725 (2.53% of unique)
+occurrences from example templates:          49,516 (1.40% of all organic occurrences)
+
+Top-12 'used types' BEFORE decontamination:
+  [('Q2095', 488972), ('human', 160338), ('Q233324', 48973), ('female(gender)', 26927), ('city', 24990), ('sovereign state', 22213), ('film', 21865), ('book', 15903), ('Q7397', 15468), ('country', 11508), ('painting', 10703), ('actor', 9378)]
+
+Top-12 'used types' AFTER  decontamination:
+  [('Q2095', 488972), ('human', 137158), ('Q233324', 48973), ('female(gender)', 26321), ('city', 23541), ('sovereign state', 22054), ('film', 21790), ('book', 15693), ('Q7397', 15431), ('country', 11218), ('painting', 10542), ('actor', 9228)]
+  female(gender)   Q6581072: unique-queries=9,753  occurrences=26,927
+  male(gender)     Q6581097: unique-queries=2,931  occurrences=5,589
+  Q6581080         Q6581080: unique-queries=0  occurrences=0
+
+type 'used' set: before 12,773 (12.36% of types) -> after 12,772 (12.36%)
+ALL DONE

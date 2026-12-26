@@ -17,12 +17,14 @@ its own README with the script(s) to run, inputs, and outputs.
 - `wikidata-domains/` — instances and class usage per domain (`tab:domains`)
 - `dbpedia-schema/` — DBpedia class position vs. value position (`tab:generality`) and class size vs. class usage
 - `wikidata-closure/` — explicit vs. P279-closure class usage (`sec:Explicit_result`)
-- `wikidata-utility/` — Tables 18–20 (utility ranking)
+- `wikidata-utility/` — Tables 18–20 (utility ranking) and the bootstrap confidence intervals
+- `wikidata-temporal/` — equal-length intervals (`sec:equalintervals`, `tab:temporaltraj`)
+- `wikidata-example-queries/` — effect of example queries (`sec:examplecon`)
 - `adoption/` — adoption of newly introduced predicates (`sec:adoption`)
 
 ## Not regenerable on every machine
 
-`wd_temporal.py`, `wd_decontaminate.py`, and `template_linkage.py` (all
-in `KG-Usage-analysis/`, no dedicated result folder here) need Wikidata log intervals or the
+`wd_temporal.py` and `wd_decontaminate.py` (results in `wikidata-temporal/` and
+`wikidata-example-queries/`) and `template_linkage.py` (all in `KG-Usage-analysis/`) need Wikidata log intervals or the
 Bio2RDF 2019 log beyond what's kept locally by default — see `REPRODUCIBILITY.md` for the full
 input-data list and sources.

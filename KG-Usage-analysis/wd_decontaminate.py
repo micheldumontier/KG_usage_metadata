@@ -3,7 +3,8 @@ the WDQS example-query templates (2017-06-30 revision) via a variable-invariant 
 and quantify how much 'organic' traffic is demonstration/example-driven. Recompute the
 'used types' top-list and coverage with example-template traffic removed.
 Conservative (lower-bound): matches only verbatim example runs (modulo variable names,
-literals, and label-service boilerplate); 329/348 example templates fingerprint."""
+literals, and label-service boilerplate); 329/348 example templates parse, giving 313
+distinct fingerprints."""
 import csv, gzip, sys, json, os, subprocess, tempfile, urllib.parse, importlib.util
 csv.field_size_limit(min(sys.maxsize, 2**31 - 1))  # Windows 32-bit C long overflow guard
 spec=importlib.util.spec_from_file_location("pv","Schema-coverage-method/sparql_log_preprocess.py")
