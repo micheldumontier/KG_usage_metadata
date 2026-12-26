@@ -21,10 +21,12 @@ its own README with the script(s) to run, inputs, and outputs.
 - `wikidata-temporal/` — equal-length intervals (`sec:equalintervals`, `tab:temporaltraj`)
 - `wikidata-example-queries/` — effect of example queries (`sec:examplecon`)
 - `adoption/` — adoption of newly introduced predicates (`sec:adoption`)
+- `query-signatures/` — contexts of queried schema types (`sec:templates`) and composition of Bio2RDF organic log2019
+- `bio2rdf-2019-agents/` — Bio2RDF 2019 agent classes and parsing counts (`tab:1`, `tab:2`)
 
 ## Not regenerable on every machine
 
 `wd_temporal.py` and `wd_decontaminate.py` (results in `wikidata-temporal/` and
-`wikidata-example-queries/`) and `template_linkage.py` (all in `KG-Usage-analysis/`) need Wikidata log intervals or the
+`wikidata-example-queries/`) and `template_linkage.py` (results in `query-signatures/`; all in `KG-Usage-analysis/`) need Wikidata log intervals or the
 Bio2RDF 2019 log beyond what's kept locally by default — see `REPRODUCIBILITY.md` for the full
 input-data list and sources.

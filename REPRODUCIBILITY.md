@@ -76,8 +76,8 @@ LaTeX build. See `analysis-results/rarefaction/README.md`.
 
 | Table | Produced by |
 |---|---|
-| 2 (schema totals) | `KG-Schema-extractors/schema_gnrator_Bio2RDF.py`, `wd_schema_extract.py` |
-| 3 (parsing / validity) | `Schema-coverage-method/sparql_log_preprocess.py` |
+| 2 (schema totals) | `KG-Schema-extractors/schema_gnrator_Bio2RDF.py` (raw extraction, saved in `generated-usage-metadata/bio2rdf-schema/raw/`) + `build_bio2rdf_canonical_schema.py` (canonical 350 types / 191 predicates), `wd_schema_extract.py` |
+| 3 (parsing / validity) | `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF, `--parser sparqljs`; outputs in `analysis-results/bio2rdf-2019-agents/`), `KG-Usage-analysis/wd_coverage.py` (Wikidata) |
 | 4, 5 (used elements, coverage) | `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF), `KG-Usage-analysis/wd_coverage.py` (Wikidata); Bio2RDF cross-check in `KG-Usage-analysis/bio2rdf_recompute_conformant.py` |
 | 6 (rarefaction) | `KG-Usage-analysis/rarefaction_size_control.py` (table), `rarefaction_ci.py` (sampling interval); outputs in `analysis-results/rarefaction/` |
 | 7 (singletons), 13 (concentration) | `KG-Usage-analysis/concentration_metrics.py`, `bio2rdf_recompute_conformant.py` |
@@ -105,6 +105,10 @@ The utility subsection's bootstrap-CI robustness check (2,000 query-level resamp
 of the usage-minus-content coverage difference lies above zero at every evaluated *k*; not its
 own numbered table) is produced by `KG-Usage-analysis/wd_utility_ci.py`; outputs in
 `analysis-results/wikidata-utility/`.
+
+The query-signature analysis (`sec:templates`) and the composition of the Bio2RDF organic
+log2019 (schema-less vs. schema-bearing queries) are produced by
+`KG-Usage-analysis/template_linkage.py`; see `analysis-results/query-signatures/`.
 
 The example-query analysis (`sec:examplecon`: share of verbatim example queries, used types
 before and after removing them, *female*/*male* counts) is produced by

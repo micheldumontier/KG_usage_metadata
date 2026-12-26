@@ -30,7 +30,7 @@ for r in list(csv.reader(open(f"{G}/bio2rdf-schema/schema_elements_26subgraphs.c
     if r: kind[r[0].strip()] = r[1].strip()
 TSE26_pub = len(kind)
 TSE26_fix = sum(1 for e in kind if TEMPL.match(e))
-s17 = [r[0].strip() for r in list(csv.reader(open(f"{G}/schema-Bio2RDF-17Subgraphs.csv")))[1:] if r]
+s17 = [r[0].strip() for r in list(csv.reader(open(f"{G}/bio2rdf-schema/schema_elements_17subgraphs.csv")))[1:] if r]
 TSE17_pub, TSE17_fix = len(s17), sum(1 for e in s17 if TEMPL.match(e))
 
 LOGS = [("Bio2RDF All log2013_kg2024",  "Bio2RDF log2013kg2024_combined_schema_elements.csv",        TSE17_pub, TSE17_fix),

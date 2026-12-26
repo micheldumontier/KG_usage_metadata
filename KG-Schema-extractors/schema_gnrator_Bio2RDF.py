@@ -134,9 +134,16 @@ with open('schema.csv', mode='w', newline='') as file, \
                                 # filter here so types and predicates are treated consistently.
                                 if "_vocabulary:" not in predicate:
                                     continue
+                                # The object class must be a Bio2RDF schema type as well (same
+                                # rule as for stype: _vocabulary IRI, not *_vocabulary:Resource),
+                                # so a predicate enters the schema only if it links two typed
+                                # Bio2RDF classes. build_bio2rdf_canonical_schema.py applies the
+                                # same rule to the raw pattern file.
+                                if "_vocabulary:" not in otype or otype.endswith(":Resource"):
+                                    continue
                                 writer.writerow([stype, predicate, otype])
 
-print("CSV files '16_March_kg_schema_optimized.csv' and 'all_classes.csv' have been created.")
+print("CSV files 'schema.csv' and 'all_classes.csv' have been created.")
 # nohup python bioSchema.py > OutputLog.txt 2>&1 &
 
 

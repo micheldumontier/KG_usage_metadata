@@ -9,9 +9,6 @@ reference rather than deleted.
   specific class/predicate relationships.
 - `schema-wiki2017.csv`, `schema-wiki2018.csv` — output of the superseded Wikidata extractor
   above.
-- `schema-Bio2RDF-26Subgraphs.RAW.csv` — raw, non-deduplicated Bio2RDF class/predicate pattern
-  dump (includes `*_vocabulary:Resource` entries). Superseded by the canonical, deduplicated
-  `generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv`.
 - `Schema_coverage_calculation_BIO2RDF.ipynb`, `Schema_coverage_calculation_Wikidata.ipynb` —
   the original notebook-based coverage pipeline. Superseded by
   `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF) and

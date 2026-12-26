@@ -28,7 +28,7 @@ log<year>_kg<year>`) and come from `KG-Usage-analysis/wd_coverage.py` (its
 
 - `bio2rdf-schema/`, `bio2rdf-schema-release{2,3}/` — Bio2RDF schema, current + historical
 - `wikidata-schema/` — Wikidata schema (2017/2018)
-- `schema-Bio2RDF-17Subgraphs.csv` — Bio2RDF schema restricted to 2013-log-covered subgraphs
+- `bio2rdf-schema/schema_elements_17subgraphs.csv` — Bio2RDF schema restricted to 2013-log-covered subgraphs
 
 ## Other
 

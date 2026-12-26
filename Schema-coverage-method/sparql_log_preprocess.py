@@ -37,9 +37,9 @@ Usage:
       --schema generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv \
       --agent organic --out out/bio2rdf2019_organic
 
-  (archive/schema-Bio2RDF-26Subgraphs.RAW.csv, formerly shown here, is a raw non-deduplicated
-  pattern file that still includes *_vocabulary:Resource entries -- not the canonical schema.
-  See generated-usage-metadata/README.md.)
+  (generated-usage-metadata/bio2rdf-schema/raw/schema_patterns_26subgraphs.csv is the raw
+  Class1,Predicate,Class2 pattern file the canonical schema is built from, not the schema
+  itself. See generated-usage-metadata/bio2rdf-schema/README.md.)
 
 Outputs (per run):
   <out>_used_schema_elements.csv   element,TotalCount   (unique-query occurrence counts)
@@ -262,54 +262,55 @@ def parse_batch_sparqljs(items, workdir, virtuoso=False):
     return results
 
 # ----- schema reference -----------------------------------------------------
-VOCAB_IRI = re.compile(r'^http://[Bb]io2[Rr][Dd][Ff]\.org/\w+_vocabulary:')
 
 def load_schema(path):
-    """Build the reference (TSE) universe from the (Class1, Predicate, Class2)
-    schema-pattern file:
-       types      = distinct Bio2RDF '_vocabulary:' class IRIs, excluding ':Resource'
-       predicates = distinct IRIs in the Predicate column (incl. rdf:type, subClassOf,
-                    owl:sameAs, which the published used-set also contains)
-    NOTE: this universe is derived from the committed pattern CSV. The paper's published
-    TSE (350 types / 191 predicates, generated-usage-metadata/bio2rdf-schema/) comes from
-    the KG-Schema-extractors run against the live endpoint and is NOT byte-reproducible from
-    this file (its predicate column lists more distinct vocabulary predicates, since it is
-    not restricted to predicates connecting two typed vocabulary classes -- see
-    generated-usage-metadata/README.md). Coverage is therefore reported against the
-    universe actually provided here; pass a flat one-column element list as --schema to
-    override with the canonical TSE when available.
-    """
+    """Read the reference (TSE) universe from the canonical schema file
+    (generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv, columns
+    "Schema Element,kind" with kind = type | predicate), as built by
+    KG-Schema-extractors/build_bio2rdf_canonical_schema.py. Any other format is refused, so
+    the schema definition is applied in one place only."""
     classes, predicates = set(), set()
-    with open(path, newline='') as f:
-        head = f.readline()
-        f.seek(0)
-        if "," in head and ("Predicate" in head or "Class1" in head):
-            r = csv.DictReader(f)
-            for row in r:
-                for c in (row.get("Class1"), row.get("Class2")):
-                    if c and VOCAB_IRI.match(c) and not c.endswith(":Resource"):
-                        classes.add(c)
-                p = row.get("Predicate")
-                if p:
-                    predicates.add(p)
-        else:                                          # flat one-column element list
-            r = csv.reader(f); next(r, None)
-            for row in r:
-                if not row:
-                    continue
-                el = row[0]
-                (classes if el.rstrip("/").split(":")[-1][:1].isupper() else predicates).add(el)
+    with open(path, newline='', encoding='utf-8') as f:
+        r = csv.reader(f); hdr = [h.strip() for h in (next(r, None) or [])]
+        if "kind" not in hdr:
+            sys.exit(f"--schema {path}: no 'kind' column. Use the canonical schema file "
+                     "generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv "
+                     "(built by KG-Schema-extractors/build_bio2rdf_canonical_schema.py).")
+        k = hdr.index("kind")
+        for row in r:
+            if not row:
+                continue
+            kind = row[k].strip()
+            if kind == "type":
+                classes.add(row[0].strip())
+            elif kind == "predicate":
+                predicates.add(row[0].strip())
+            else:
+                sys.exit(f"--schema {path}: unknown kind '{kind}' for {row[0]}")
     return classes, predicates
 
 # ----- main -----------------------------------------------------------------
 def stream_unique(log_path, agent_filter, strict):
     """Yield (query_text, count) for unique whitespace-normalized queries that match
-    the requested agent class. Also returns tallies via the closure dict `stats`."""
+    the requested agent class. Also returns tallies via the closure dict `stats`.
+    Two log formats are read, recognised by their header:
+      query,domain,agent,timestamp  -- Bio2RDF 2019 server log (agent classes available)
+      text,timeStamp                -- Bio2RDF 2013 log extracted from LSQ (no agent; --agent all)"""
     counts = Counter()
     stats = Counter()
     with open(log_path, newline='', encoding='utf-8', errors='replace') as f:
         reader = csv.reader((line.replace('\x00', '') for line in f))
-        header = next(reader)
+        header = [h.strip() for h in next(reader)]
+        if header == ["text", "timeStamp"]:            # LSQ export: no user agent
+            if agent_filter != "all":
+                sys.exit(f"{log_path} has no agent column (LSQ export); use --agent all")
+            for row in reader:
+                if len(row) != 2:
+                    stats["malformed"] += 1
+                    continue
+                stats["records"] += 1
+                counts[clean(row[0])] += 1             # STAGE 1: clean BEFORE dedup
+            return counts, stats
         for row in reader:
             if len(row) != 4:
                 stats["malformed"] += 1
@@ -318,7 +319,10 @@ def stream_unique(log_path, agent_filter, strict):
             stats["records"] += 1
             cls = classify_agent(agent, strict)
             stats[f"agent_{cls}"] += 1
-            if agent_filter != "all" and cls != agent_filter:
+            if agent_filter == "known":                # organic + robotic (no "none"/"unknown")
+                if cls not in ("organic", "robotic"):
+                    continue
+            elif agent_filter != "all" and cls != agent_filter:
                 continue
             counts[clean(q)] += 1                      # STAGE 1: clean BEFORE dedup
     return counts, stats
@@ -329,7 +333,8 @@ def main():
     ap.add_argument("--log", required=True)
     ap.add_argument("--schema", required=True)
     ap.add_argument("--agent", default="all",
-                    choices=["all", "organic", "robotic", "none", "unknown"])
+                    choices=["all", "known", "organic", "robotic", "none", "unknown"],
+                    help="known = organic + robotic, i.e. all entries with a classifiable agent")
     ap.add_argument("--strict-robotic", action="store_true",
                     help="use the stated keyword rule (else: non-browser, non-empty = robotic)")
     ap.add_argument("--parser", default="rdflib",

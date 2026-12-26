@@ -1,0 +1,28 @@
+[1/4] streaming + dedup (none) ...
+      records=3,880,939 malformed=21 unique(none)=1,870
+[2/4] parsing + extracting (sparqljs) ...
+[3/4] writing used-schema-element counts ...
+[4/4] summary
+{
+  "parser": "sparqljs",
+  "virtuoso_aware": false,
+  "agent_filter": "none",
+  "strict_robotic": false,
+  "records": 3880939,
+  "malformed_rows": 21,
+  "agent_breakdown": {
+    "robotic": 3816776,
+    "organic": 56736,
+    "none": 7427
+  },
+  "unique_queries": 1870,
+  "valid": 1755,
+  "invalid": 115,
+  "not_assessed_service": 0,
+  "queries_using_property_path": 21,
+  "used_types": 312,
+  "used_predicates": 9,
+  "USE": 321,
+  "TSE": 541,
+  "schema_coverage_pct": 59.33
+}

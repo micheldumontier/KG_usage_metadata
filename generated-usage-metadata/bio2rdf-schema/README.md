@@ -1,13 +1,21 @@
-# Bio2RDF schema (26 subgraphs, current endpoint) — Table 2
+# Bio2RDF schema (26 subgraphs) — Table 3
 
-The canonical Bio2RDF schema (types + predicates) as currently served by the live 2024 endpoint,
-across all 26 subgraphs. `*_vocabulary:Resource` excluded.
+The canonical Bio2RDF schema (types + predicates) across all 26 subgraphs of the Bio2RDF
+endpoint. `*_vocabulary:Resource` excluded.
 
-Run: `python3 KG-Schema-extractors/schema_gnrator_Bio2RDF.py` (raw extraction, needs a live
-Bio2RDF SPARQL endpoint), then `python3 KG-Schema-extractors/build_bio2rdf_canonical_schema.py`
-(assembly)
+Run: `python3 KG-Schema-extractors/build_bio2rdf_canonical_schema.py` (builds the canonical
+files from `raw/` and reports whether they are identical to the committed files).
+A fresh extraction: `python3 KG-Schema-extractors/schema_gnrator_Bio2RDF.py` (needs a live
+Bio2RDF SPARQL endpoint; writes `all_classes.csv` and `schema.csv`).
 
-Input: `all_classes.csv`, `schema.csv` (raw output of `schema_gnrator_Bio2RDF.py`, not committed)
+Input (`raw/`, the original extraction):
+- `all_classes.csv` — Query 1: classes of resources in each dataset graph (735 rows)
+- `schema_patterns_26subgraphs.csv` — Query 2: Class1, Predicate, Class2 patterns (98,755 rows)
 
-Output: `types_26subgraphs.txt` (350 types), `predicates_26subgraphs.txt` (191 predicates),
-`schema_elements_26subgraphs.csv` (combined, 541 total).
+Output:
+- `types_26subgraphs.txt` — 350 types (from `all_classes.csv`)
+- `predicates_26subgraphs.txt` — 191 predicates (vocabulary predicates linking two Bio2RDF
+  types in `schema_patterns_26subgraphs.csv`)
+- `schema_elements_26subgraphs.csv` — both, with a `kind` column (541 elements)
+- `schema_elements_17subgraphs.csv` — the 17 subgraphs with 2013 query logs (395 elements;
+  TSE of Bio2RDF All log2013)
