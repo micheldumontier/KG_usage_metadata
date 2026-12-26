@@ -1,0 +1,9 @@
+organic singleton classes (support == 1): 2,023
+  support from one instance: 902; from one subclass: 1,121
+  with own P279 parent (2017):         1,175 (58.1%)
+  instance of a metaclass (2017):      1 (0.0%)
+  either (modelled as a class):        1,175 (58.1%)
+  neither:                             848 (41.9%)
+  (P31 values found for 1,232 of 2,023 classes)
+  unmarked singletons: 848 = 6.6% of the 12,773 organic-used types
+  organic-full schema coverage: 13.02% -> 12.20% without them

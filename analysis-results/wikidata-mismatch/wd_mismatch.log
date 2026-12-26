@@ -1,0 +1,48 @@
+=== Wikidata 2017 classes: supply×demand quadrants (hi_sup=11, hi_dem=7) ===
+  tail: 36,339
+  LOdem_HIsup: 6,919
+  HIdem_HIsup: 1,682
+  HIdem_LOsup: 641
+
+=== class size vs. usage ===
+  instantiated classes never used: 36,295 of 43,708 (83.0%), holding 2.9% of all instances
+  schema types never used: 94,069 of 103,355 (91.0%), holding 2.9% of all instances; 92.6% of them have at most 10 instances
+  Spearman rho (size vs. usage), used classes (9,286): 0.41 (p=0.0e+00)
+  Spearman rho (size vs. usage), all classes (45,581): 0.16 (p=3.6e-271)
+
+ENRICHMENT candidates (high query demand, low instance supply):
+  Q17537576   demand=    872 instances=        7  creative work
+  Q901        demand=    715 instances=        7  scientist
+  Q16707842   demand=    553 instances=        0  Member of Parliament
+  Q639669     demand=    507 instances=        0  musician
+  Q33999      demand=    423 instances=        0  actor
+  Q3966183    demand=    404 instances=        1  Pokémon species
+  Q483501     demand=    394 instances=        8  artist
+  Q5107       demand=    350 instances=        8  continent
+  Q215627     demand=    346 instances=        0  person
+  Q2066131    demand=    337 instances=        2  athlete
+  Q82955      demand=    332 instances=        9  politician
+  Q4175034    demand=    312 instances=        0  legislator
+  Q7191       demand=    305 instances=        5  Nobel Prize
+  Q482980     demand=    263 instances=        7  author
+  Q35120      demand=    254 instances=        4  entity
+
+RICH-BUT-IGNORED (high instance supply, ~zero query demand):
+  Q42195      demand=      0 instances=   18,258  petroglyph
+  Q2042028    demand=      0 instances=   17,196  ravine
+  Q17018380   demand=      0 instances=   16,699  bight
+  Q7321974    demand=      0 instances=   15,689  cairn
+  Q20541692   demand=      0 instances=   13,727  settlement in Galicia
+  Q459297     demand=      0 instances=   13,576  qanat
+  Q184358     demand=      0 instances=    9,635  reef
+  Q46686      demand=      0 instances=    8,449  reredos
+  Q479053     demand=      0 instances=    7,775  gromada
+  Q26840222   demand=      0 instances=    7,738  Q26840222
+  Q101687     demand=      0 instances=    6,760  altar
+  Q30092776   demand=      0 instances=    6,748  lake water body
+  Q13366104   demand=      0 instances=    5,026  even number
+  Q16887036   demand=      0 instances=    4,822  gap
+  Q28337      demand=      0 instances=    4,451  shoal
+
+scatter -> out/wd_mismatch_2017.png
+predicates: 0 queried of 3668 with triples

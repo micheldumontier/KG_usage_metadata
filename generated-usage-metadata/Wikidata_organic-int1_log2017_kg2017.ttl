@@ -2,7 +2,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <http://www.wikidata.org/entity/Q100047> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 18 .
+    sch:frequency 13 .
 
 <http://www.wikidata.org/entity/Q1002697> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 25 .
@@ -23,7 +23,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q101352> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 90 .
+    sch:frequency 89 .
 
 <http://www.wikidata.org/entity/Q101659> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -35,7 +35,7 @@
     sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q101896> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q101991> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
@@ -59,7 +59,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q1028181> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 72 .
+    sch:frequency 68 .
 
 <http://www.wikidata.org/entity/Q10282> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -104,10 +104,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q104083> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1041205> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1041225> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -146,7 +146,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1049852> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q105> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -269,7 +269,7 @@
     sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q1074> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q1074173> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -278,7 +278,7 @@
     sch:frequency 22 .
 
 <http://www.wikidata.org/entity/Q1075> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 34 .
+    sch:frequency 33 .
 
 <http://www.wikidata.org/entity/Q10751953> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -287,7 +287,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1076124> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q1076486> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -302,7 +302,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1077701> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q1077784> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -377,10 +377,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1093434> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 7 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q1093580> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 51 .
+    sch:frequency 36 .
 
 <http://www.wikidata.org/entity/Q1093829> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -389,7 +389,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1094> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q10943> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -413,7 +413,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q11002> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q11004> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 13 .
@@ -428,7 +428,7 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q11032> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 117 .
+    sch:frequency 115 .
 
 <http://www.wikidata.org/entity/Q11035> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
@@ -482,7 +482,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q11173> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 120 .
+    sch:frequency 117 .
 
 <http://www.wikidata.org/entity/Q11180> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -506,7 +506,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q11223800> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q11229> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -524,7 +524,7 @@
     sch:frequency 92 .
 
 <http://www.wikidata.org/entity/Q11268> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 15 .
+    sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q1127126> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -536,7 +536,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1129066> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q1129474> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -554,7 +554,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q11344> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 257 .
+    sch:frequency 256 .
 
 <http://www.wikidata.org/entity/Q1134686> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
@@ -566,7 +566,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q11367> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q11369> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -587,7 +587,7 @@
     sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q11401> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q1140229> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -599,7 +599,7 @@
     sch:frequency 14 .
 
 <http://www.wikidata.org/entity/Q11411> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q11412> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -614,10 +614,10 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q11424> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1164 .
+    sch:frequency 1159 .
 
 <http://www.wikidata.org/entity/Q11426> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1143070> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -641,7 +641,7 @@
     sch:frequency 52 .
 
 <http://www.wikidata.org/entity/Q11448906> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 23 .
+    sch:frequency 22 .
 
 <http://www.wikidata.org/entity/Q11451> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -650,7 +650,7 @@
     sch:frequency 14 .
 
 <http://www.wikidata.org/entity/Q11466> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q11469> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -677,7 +677,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q1151241> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q11513337> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -704,7 +704,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q11563> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 7 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q1156659> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -743,13 +743,13 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1164529> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q11652> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q11660> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q11691318> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -758,7 +758,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q11696> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1374 .
+    sch:frequency 1245 .
 
 <http://www.wikidata.org/entity/Q11699> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -767,7 +767,7 @@
     sch:frequency 24 .
 
 <http://www.wikidata.org/entity/Q11707> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q1172284> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -806,7 +806,7 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q1185804> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q11861249> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -833,7 +833,7 @@
     sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q1191622> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 19 .
+    sch:frequency 17 .
 
 <http://www.wikidata.org/entity/Q1191753> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -890,7 +890,7 @@
     sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q12078> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 60 .
+    sch:frequency 54 .
 
 <http://www.wikidata.org/entity/Q12097> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 10 .
@@ -923,7 +923,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q12136> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 283 .
+    sch:frequency 219 .
 
 <http://www.wikidata.org/entity/Q12140> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 21 .
@@ -959,7 +959,7 @@
     sch:frequency 12 .
 
 <http://www.wikidata.org/entity/Q122224> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q12225020> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -968,7 +968,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q12280> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 40 .
+    sch:frequency 34 .
 
 <http://www.wikidata.org/entity/Q12284> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 8 .
@@ -977,7 +977,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q123> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 10 .
+    sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q12302> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -998,7 +998,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1234255> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 44 .
+    sch:frequency 37 .
 
 <http://www.wikidata.org/entity/Q1234713> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
@@ -1070,13 +1070,13 @@
     sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q1255921> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q12570> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q125928> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q126> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -1112,7 +1112,7 @@
     sch:frequency 19 .
 
 <http://www.wikidata.org/entity/Q12737077> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 56 .
+    sch:frequency 52 .
 
 <http://www.wikidata.org/entity/Q127448> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -1124,7 +1124,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1278335> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q12796> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -1139,7 +1139,7 @@
     sch:frequency 20 .
 
 <http://www.wikidata.org/entity/Q128570> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q12857432> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -1199,7 +1199,7 @@
     sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q130232> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1302471> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -1232,7 +1232,7 @@
     sch:frequency 58 .
 
 <http://www.wikidata.org/entity/Q1310239> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q131110> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -1262,7 +1262,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q131476> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 20 .
+    sch:frequency 12 .
 
 <http://www.wikidata.org/entity/Q131517> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -1328,10 +1328,10 @@
     sch:frequency 15 .
 
 <http://www.wikidata.org/entity/Q13217683> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 9 .
+    sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q13218630> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 14 .
+    sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q13219447> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
@@ -1418,7 +1418,7 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q133500> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q13357594> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -1463,7 +1463,7 @@
     sch:frequency 94 .
 
 <http://www.wikidata.org/entity/Q13406554> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 23 .
+    sch:frequency 19 .
 
 <http://www.wikidata.org/entity/Q13414953> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -1493,7 +1493,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1344> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 10 .
+    sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q13442814> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 606 .
@@ -1655,7 +1655,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q140> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q1400264> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -1685,7 +1685,7 @@
     sch:frequency 12 .
 
 <http://www.wikidata.org/entity/Q141488> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q1415090> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -1694,7 +1694,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q1420> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 46 .
+    sch:frequency 45 .
 
 <http://www.wikidata.org/entity/Q142031> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -1718,7 +1718,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1426271> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 24 .
+    sch:frequency 12 .
 
 <http://www.wikidata.org/entity/Q14276458> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -1748,7 +1748,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q144> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 147 .
+    sch:frequency 145 .
 
 <http://www.wikidata.org/entity/Q1440300> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -1760,7 +1760,7 @@
     sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q1445650> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q14467526> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 9 .
@@ -1790,13 +1790,13 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q1459186> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q146> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 504 .
+    sch:frequency 499 .
 
 <http://www.wikidata.org/entity/Q1460232> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q14645593> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -1814,7 +1814,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q14683> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 14 .
+    sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q1472> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -1853,10 +1853,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q14819859> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q14839548> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 85 .
+    sch:frequency 79 .
 
 <http://www.wikidata.org/entity/Q1484503> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -1892,13 +1892,13 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q1496967> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 24 .
+    sch:frequency 23 .
 
 <http://www.wikidata.org/entity/Q1497364> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q150> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 72 .
+    sch:frequency 67 .
 
 <http://www.wikidata.org/entity/Q1500350> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -2033,7 +2033,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q15238777> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 63 .
+    sch:frequency 62 .
 
 <http://www.wikidata.org/entity/Q15243209> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -2087,13 +2087,13 @@
     sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q153126> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q15313532> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q15324> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 7 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q153562> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -2138,13 +2138,13 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1546> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q154607> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q154797> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q1549187> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -2186,7 +2186,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q15620943> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 22 .
+    sch:frequency 21 .
 
 <http://www.wikidata.org/entity/Q15623255> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -2213,7 +2213,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q15632617> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 40 .
+    sch:frequency 39 .
 
 <http://www.wikidata.org/entity/Q15634554> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -2309,7 +2309,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q157443> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q15773347> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -2345,7 +2345,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q158657> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q1588> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -2354,7 +2354,7 @@
     sch:frequency 17 .
 
 <http://www.wikidata.org/entity/Q15893266> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 44 .
+    sch:frequency 43 .
 
 <http://www.wikidata.org/entity/Q15895907> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -2390,7 +2390,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q15964890> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q159719> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 18 .
@@ -2420,22 +2420,22 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q15989253> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q15991303> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q160016> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 46 .
+    sch:frequency 45 .
 
 <http://www.wikidata.org/entity/Q160034> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q16010345> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q1601794> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 13 .
+    sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q160342> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -2450,7 +2450,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q16110> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q161161> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -2588,10 +2588,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q16521> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 356 .
+    sch:frequency 355 .
 
 <http://www.wikidata.org/entity/Q165328> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q16533> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 25 .
@@ -2612,7 +2612,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q166118> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 21 .
+    sch:frequency 19 .
 
 <http://www.wikidata.org/entity/Q166142> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 9 .
@@ -2660,7 +2660,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q16707842> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 190 .
+    sch:frequency 166 .
 
 <http://www.wikidata.org/entity/Q167149> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -2723,7 +2723,7 @@
     sch:frequency 23 .
 
 <http://www.wikidata.org/entity/Q16970> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 412 .
+    sch:frequency 411 .
 
 <http://www.wikidata.org/entity/Q169872> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -2750,7 +2750,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q170285> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q170406> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -2792,7 +2792,7 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q1710033> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q171043> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -2837,7 +2837,7 @@
     sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q17197366> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 21 .
+    sch:frequency 19 .
 
 <http://www.wikidata.org/entity/Q17202187> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -2876,7 +2876,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q17334923> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 80 .
+    sch:frequency 71 .
 
 <http://www.wikidata.org/entity/Q1734> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -2894,7 +2894,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q17362920> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 78 .
+    sch:frequency 61 .
 
 <http://www.wikidata.org/entity/Q17370328> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -2951,10 +2951,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q174876> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q17489160> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 7 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q17489659> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 9 .
@@ -3014,10 +3014,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1758037> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q17592486> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q1760141> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -3080,13 +3080,13 @@
     sch:frequency 10 .
 
 <http://www.wikidata.org/entity/Q178> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 9 .
+    sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q1780466> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q178061> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q178079> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -3188,7 +3188,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q180> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 9 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q180160> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -3221,7 +3221,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q180809> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q18089563> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -3242,7 +3242,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q18123741> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 16 .
+    sch:frequency 10 .
 
 <http://www.wikidata.org/entity/Q181247> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -3353,7 +3353,7 @@
     sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q18395344> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q1840161> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -3419,7 +3419,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q185441> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 166 .
+    sch:frequency 148 .
 
 <http://www.wikidata.org/entity/Q1855011> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -3518,7 +3518,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q18616576> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 70 .
+    sch:frequency 69 .
 
 <http://www.wikidata.org/entity/Q18618628> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
@@ -3593,10 +3593,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q188> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 35 .
+    sch:frequency 34 .
 
 <http://www.wikidata.org/entity/Q188094> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 28 .
+    sch:frequency 20 .
 
 <http://www.wikidata.org/entity/Q188304> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -3605,7 +3605,7 @@
     sch:frequency 32 .
 
 <http://www.wikidata.org/entity/Q188473> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q188509> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
@@ -3710,7 +3710,7 @@
     sch:frequency 13 .
 
 <http://www.wikidata.org/entity/Q1900326> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q190107> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -3722,7 +3722,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q190489> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q1907525> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -3770,7 +3770,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q191928> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q1919815> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -3863,7 +3863,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q19367406> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q1937808> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -3872,13 +3872,13 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q193893> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q19389637> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q1939555> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 280 .
+    sch:frequency 266 .
 
 <http://www.wikidata.org/entity/Q193977> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -3920,7 +3920,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q19546> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 62 .
+    sch:frequency 57 .
 
 <http://www.wikidata.org/entity/Q1955280> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -3929,7 +3929,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q19595382> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 22 .
+    sch:frequency 21 .
 
 <http://www.wikidata.org/entity/Q196> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -3965,7 +3965,7 @@
     sch:frequency 23 .
 
 <http://www.wikidata.org/entity/Q1968664> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q1969448> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -3998,7 +3998,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q198> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 30 .
+    sch:frequency 28 .
 
 <http://www.wikidata.org/entity/Q19809> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -4088,7 +4088,7 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q200092> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 48 .
+    sch:frequency 47 .
 
 <http://www.wikidata.org/entity/Q20010800> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 49 .
@@ -4103,13 +4103,13 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q200250> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q200297> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q200334> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q2003535> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -4166,7 +4166,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q20165> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q201658> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 20 .
@@ -4190,16 +4190,16 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q202444> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 52 .
+    sch:frequency 51 .
 
 <http://www.wikidata.org/entity/Q202595> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 16 .
+    sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q202833> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q202866> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q202871> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -4232,7 +4232,7 @@
     sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q204570> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q204577> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -4244,7 +4244,7 @@
     sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q20502> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q205299> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -4331,7 +4331,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q2074737> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 91 .
+    sch:frequency 89 .
 
 <http://www.wikidata.org/entity/Q207621> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -4346,7 +4346,7 @@
     sch:frequency 24 .
 
 <http://www.wikidata.org/entity/Q207712> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q207934> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 14 .
@@ -4376,7 +4376,7 @@
     sch:frequency 43 .
 
 <http://www.wikidata.org/entity/Q2087181> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q208826> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -4406,7 +4406,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q2095> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 211 .
+    sch:frequency 210 .
 
 <http://www.wikidata.org/entity/Q2095549> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -4454,7 +4454,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q21100241> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 14 .
+    sch:frequency 13 .
 
 <http://www.wikidata.org/entity/Q211052> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -4466,7 +4466,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q21111479> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q21114848> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -4520,7 +4520,7 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q212071> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q21224061> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
@@ -4544,7 +4544,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q212878> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q212920> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -4616,10 +4616,10 @@
     sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q215028> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q21503252> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 13 .
+    sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q21503295> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -4640,7 +4640,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q215380> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 152 .
+    sch:frequency 142 .
 
 <http://www.wikidata.org/entity/Q2154459> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -4649,7 +4649,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q215627> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 36 .
+    sch:frequency 34 .
 
 <http://www.wikidata.org/entity/Q21583365> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
@@ -4697,7 +4697,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q217438> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q21745557> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -4745,7 +4745,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q219557> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q21964210> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -4775,7 +4775,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q2215841> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q2221906> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 32 .
@@ -4853,7 +4853,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q22667> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 39 .
+    sch:frequency 35 .
 
 <http://www.wikidata.org/entity/Q22669139> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -4865,7 +4865,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q226730> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q22674925> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -4886,7 +4886,7 @@
     sch:frequency 28 .
 
 <http://www.wikidata.org/entity/Q22699> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q22724> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -4922,13 +4922,13 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q22921164> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q22927616> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 35 .
 
 <http://www.wikidata.org/entity/Q229390> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q2295204> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -5027,7 +5027,7 @@
     sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q23442> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 340 .
+    sch:frequency 327 .
 
 <http://www.wikidata.org/entity/Q23444> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
@@ -5084,7 +5084,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q237794> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q23808> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -5120,7 +5120,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q23905964> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q23906019> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -5129,7 +5129,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q23925393> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 16 .
+    sch:frequency 15 .
 
 <http://www.wikidata.org/entity/Q23925661> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -5141,7 +5141,7 @@
     sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q240126> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q24040733> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -5231,7 +5231,7 @@
     sch:frequency 19 .
 
 <http://www.wikidata.org/entity/Q24517852> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q245188> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 25 .
@@ -5276,7 +5276,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q247073> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 24 .
+    sch:frequency 22 .
 
 <http://www.wikidata.org/entity/Q2472587> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
@@ -5288,7 +5288,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q24771787> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 13 .
+    sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q24784265> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -5312,7 +5312,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q248577> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q24862> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 11 .
@@ -5360,7 +5360,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q25053937> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q2505921> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -5369,7 +5369,7 @@
     sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q2511322> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q2512777> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -5402,7 +5402,7 @@
     sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q25276> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 46 .
+    sch:frequency 35 .
 
 <http://www.wikidata.org/entity/Q25288> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -5450,7 +5450,7 @@
     sch:frequency 38 .
 
 <http://www.wikidata.org/entity/Q2539> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 15 .
+    sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q25400> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -5498,7 +5498,7 @@
     sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q2583015> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 30 .
+    sch:frequency 28 .
 
 <http://www.wikidata.org/entity/Q25917186> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -5630,7 +5630,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q2669> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 9 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q2671> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -5675,7 +5675,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q2695280> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q26986> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -5705,7 +5705,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q270704> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q27108230> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -5720,7 +5720,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q2715623> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q2715909> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -5774,25 +5774,25 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q275792> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q275969> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q27597> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q276> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 10 .
+    sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q2763> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q27631499> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q27643250> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 21 .
+    sch:frequency 17 .
 
 <http://www.wikidata.org/entity/Q27654220> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -5885,7 +5885,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q282> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q282049> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -5912,7 +5912,7 @@
     sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q2835898> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q28362371> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -5963,7 +5963,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q2857578> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q2860456> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 62 .
@@ -5999,7 +5999,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q28803> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 10 .
+    sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q2881060> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -6014,7 +6014,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q28865> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 23 .
+    sch:frequency 15 .
 
 <http://www.wikidata.org/entity/Q28877> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -6068,7 +6068,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q29043227> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q290460> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -6083,7 +6083,7 @@
     sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q2915577> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q2915955> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -6140,13 +6140,13 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q29645880> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q29645886> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q296955> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q29701762> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -6161,7 +6161,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q2977> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 73 .
+    sch:frequency 71 .
 
 <http://www.wikidata.org/entity/Q2979> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -6170,7 +6170,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q29819756> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 10 .
+    sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q29820118> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -6254,7 +6254,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q30241068> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q3024240> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 87 .
@@ -6293,10 +6293,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q3044918> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 273 .
+    sch:frequency 271 .
 
 <http://www.wikidata.org/entity/Q30461> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 37 .
+    sch:frequency 34 .
 
 <http://www.wikidata.org/entity/Q3046146> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -6332,7 +6332,7 @@
     sch:frequency 18 .
 
 <http://www.wikidata.org/entity/Q308292> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 56 .
+    sch:frequency 41 .
 
 <http://www.wikidata.org/entity/Q30849> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -6341,7 +6341,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q309> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 26 .
+    sch:frequency 20 .
 
 <http://www.wikidata.org/entity/Q309314> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 8 .
@@ -6353,7 +6353,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q309901> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q31028314> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -6470,7 +6470,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q319221> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q3192420> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -6566,7 +6566,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q32815> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 9 .
+    sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q3282637> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 39 .
@@ -6575,7 +6575,7 @@
     sch:frequency 24 .
 
 <http://www.wikidata.org/entity/Q32880> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 33 .
+    sch:frequency 32 .
 
 <http://www.wikidata.org/entity/Q3289701> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -6584,7 +6584,7 @@
     sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q329425> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q329439> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -6605,10 +6605,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q330395> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q3305213> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 394 .
+    sch:frequency 393 .
 
 <http://www.wikidata.org/entity/Q3314483> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 27 .
@@ -6620,13 +6620,13 @@
     sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q33198> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q332154> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 10 .
 
 <http://www.wikidata.org/entity/Q33231> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 23 .
+    sch:frequency 22 .
 
 <http://www.wikidata.org/entity/Q3327874> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -6659,7 +6659,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q33506> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 954 .
+    sch:frequency 953 .
 
 <http://www.wikidata.org/entity/Q3356100> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -6674,7 +6674,7 @@
     sch:frequency 15 .
 
 <http://www.wikidata.org/entity/Q336144> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 10 .
+    sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q336181> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -6698,13 +6698,13 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q33741> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q33742> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q33767> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q33829> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -6716,7 +6716,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q33881> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 11 .
+    sch:frequency 10 .
 
 <http://www.wikidata.org/entity/Q3389302> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
@@ -6785,7 +6785,7 @@
     sch:frequency 12 .
 
 <http://www.wikidata.org/entity/Q3456602> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q3456650> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -6812,7 +6812,7 @@
     sch:frequency 10 .
 
 <http://www.wikidata.org/entity/Q34770> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 211 .
+    sch:frequency 209 .
 
 <http://www.wikidata.org/entity/Q3482281> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -6848,7 +6848,7 @@
     sch:frequency 26 .
 
 <http://www.wikidata.org/entity/Q350758> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q3507889> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -6881,10 +6881,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q35509> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 7 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q355304> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 61 .
+    sch:frequency 52 .
 
 <http://www.wikidata.org/entity/Q35535> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -6896,10 +6896,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q35637> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 26 .
+    sch:frequency 23 .
 
 <http://www.wikidata.org/entity/Q35657> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 32 .
+    sch:frequency 30 .
 
 <http://www.wikidata.org/entity/Q3565868> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -6914,7 +6914,7 @@
     sch:frequency 14 .
 
 <http://www.wikidata.org/entity/Q35722> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q35749> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 8 .
@@ -6935,7 +6935,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q35869> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 21 .
+    sch:frequency 19 .
 
 <http://www.wikidata.org/entity/Q35872> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 10 .
@@ -6944,7 +6944,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q361> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 36 .
+    sch:frequency 35 .
 
 <http://www.wikidata.org/entity/Q3610527> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -6953,16 +6953,16 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q36180> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 298 .
+    sch:frequency 297 .
 
 <http://www.wikidata.org/entity/Q362> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 59 .
+    sch:frequency 53 .
 
 <http://www.wikidata.org/entity/Q3621491> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q3624078> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 250 .
+    sch:frequency 249 .
 
 <http://www.wikidata.org/entity/Q362482> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -7007,7 +7007,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q36834> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 80 .
+    sch:frequency 78 .
 
 <http://www.wikidata.org/entity/Q3700011> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 28 .
@@ -7028,7 +7028,7 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q37144> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 27 .
+    sch:frequency 24 .
 
 <http://www.wikidata.org/entity/Q37147> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -7052,13 +7052,13 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q37447> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 42 .
+    sch:frequency 40 .
 
 <http://www.wikidata.org/entity/Q37484> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q3748739> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q375011> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -7067,7 +7067,7 @@
     sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q37525> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q37547> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -7115,7 +7115,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q380775> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q38090> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -7196,10 +7196,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q3917681> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 40 .
+    sch:frequency 38 .
 
 <http://www.wikidata.org/entity/Q3918> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1248 .
+    sch:frequency 1247 .
 
 <http://www.wikidata.org/entity/Q39201> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
@@ -7226,10 +7226,10 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q3947> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 48 .
+    sch:frequency 40 .
 
 <http://www.wikidata.org/entity/Q395> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 7 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q3950> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 8 .
@@ -7259,10 +7259,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q3966183> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 30 .
+    sch:frequency 27 .
 
 <http://www.wikidata.org/entity/Q39715> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 168 .
+    sch:frequency 164 .
 
 <http://www.wikidata.org/entity/Q3976655> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -7304,7 +7304,7 @@
     sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q4022> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 95 .
+    sch:frequency 89 .
 
 <http://www.wikidata.org/entity/Q40231> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 8 .
@@ -7313,7 +7313,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q403> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 37 .
+    sch:frequency 36 .
 
 <http://www.wikidata.org/entity/Q40348> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 25 .
@@ -7328,7 +7328,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q4047513> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q40477> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -7337,10 +7337,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q407595> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q408> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 36 .
+    sch:frequency 34 .
 
 <http://www.wikidata.org/entity/Q40831> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 17 .
@@ -7364,7 +7364,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q41176> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 183 .
+    sch:frequency 178 .
 
 <http://www.wikidata.org/entity/Q41177> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -7415,10 +7415,10 @@
     sch:frequency 103 .
 
 <http://www.wikidata.org/entity/Q4167410> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 317 .
+    sch:frequency 298 .
 
 <http://www.wikidata.org/entity/Q4167836> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 250 .
+    sch:frequency 249 .
 
 <http://www.wikidata.org/entity/Q41710> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 22 .
@@ -7430,7 +7430,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q4175034> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 44 .
+    sch:frequency 41 .
 
 <http://www.wikidata.org/entity/Q417633> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -7442,10 +7442,10 @@
     sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q4198907> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q420> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q4200298> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -7496,7 +7496,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q4233718> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q42388> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -7532,7 +7532,7 @@
     sch:frequency 51 .
 
 <http://www.wikidata.org/entity/Q427626> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 18 .
+    sch:frequency 13 .
 
 <http://www.wikidata.org/entity/Q428> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -7550,7 +7550,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q42884> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q42889> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
@@ -7568,7 +7568,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q430525> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q43060> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -7613,7 +7613,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q43577> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q43619> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -7640,7 +7640,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q44127> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q44148> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 15 .
@@ -7661,7 +7661,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q444677> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q44494> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -7685,7 +7685,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q44782> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 24 .
+    sch:frequency 23 .
 
 <http://www.wikidata.org/entity/Q4485156> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -7697,7 +7697,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q4502142> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q4508> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
@@ -7715,7 +7715,7 @@
     sch:frequency 12 .
 
 <http://www.wikidata.org/entity/Q455315> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q4567002> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -7754,7 +7754,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q462174> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q46261> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -7766,13 +7766,13 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q46384> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q46395> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q464980> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q465299> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -7781,7 +7781,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q466> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q46622> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -7805,7 +7805,7 @@
     sch:frequency 20 .
 
 <http://www.wikidata.org/entity/Q467265> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q468081> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -7850,7 +7850,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q471866> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q47280> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -7892,7 +7892,7 @@
     sch:frequency 26 .
 
 <http://www.wikidata.org/entity/Q476028> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 25 .
+    sch:frequency 24 .
 
 <http://www.wikidata.org/entity/Q47604> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -7967,13 +7967,13 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q482980> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 91 .
+    sch:frequency 90 .
 
 <http://www.wikidata.org/entity/Q482994> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 58 .
 
 <http://www.wikidata.org/entity/Q4830453> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 488 .
+    sch:frequency 477 .
 
 <http://www.wikidata.org/entity/Q483110> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 10 .
@@ -8000,7 +8000,7 @@
     sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q483501> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 76 .
+    sch:frequency 75 .
 
 <http://www.wikidata.org/entity/Q48352> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 29 .
@@ -8012,7 +8012,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q484170> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 276 .
+    sch:frequency 271 .
 
 <http://www.wikidata.org/entity/Q48422> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 9 .
@@ -8057,7 +8057,7 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q486972> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 466 .
+    sch:frequency 465 .
 
 <http://www.wikidata.org/entity/Q488111> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
@@ -8093,7 +8093,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q494348> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q49447> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -8126,16 +8126,16 @@
     sch:frequency 76 .
 
 <http://www.wikidata.org/entity/Q496805> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q496825> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q49757> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 80 .
+    sch:frequency 76 .
 
 <http://www.wikidata.org/entity/Q49762> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q4976993> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 11 .
@@ -8156,7 +8156,7 @@
     sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q5> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6962 .
+    sch:frequency 6872 .
 
 <http://www.wikidata.org/entity/Q50001> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8204,7 +8204,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q506240> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 21 .
+    sch:frequency 20 .
 
 <http://www.wikidata.org/entity/Q506702> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8219,22 +8219,22 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q5090> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q5098> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 14 .
 
 <http://www.wikidata.org/entity/Q5107> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 82 .
+    sch:frequency 81 .
 
 <http://www.wikidata.org/entity/Q5113> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 15 .
+    sch:frequency 14 .
 
 <http://www.wikidata.org/entity/Q5119> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 82 .
+    sch:frequency 80 .
 
 <http://www.wikidata.org/entity/Q5138347> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q5146> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -8243,7 +8243,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q515> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1310 .
+    sch:frequency 1278 .
 
 <http://www.wikidata.org/entity/Q5151> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -8252,7 +8252,7 @@
     sch:frequency 111 .
 
 <http://www.wikidata.org/entity/Q515701> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q5157540> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8264,7 +8264,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q517386> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q5185279> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 18 .
@@ -8273,16 +8273,16 @@
     sch:frequency 19 .
 
 <http://www.wikidata.org/entity/Q52> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 24 .
+    sch:frequency 18 .
 
 <http://www.wikidata.org/entity/Q5200157> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q520549> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q5205753> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q521179> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8297,7 +8297,7 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q5246046> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q5266741> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8327,7 +8327,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q5296> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 11 .
+    sch:frequency 10 .
 
 <http://www.wikidata.org/entity/Q532> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 145 .
@@ -8381,7 +8381,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q544> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q54767> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8390,10 +8390,10 @@
     sch:frequency 14 .
 
 <http://www.wikidata.org/entity/Q54837> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 9 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q548611> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 146 .
+    sch:frequency 136 .
 
 <http://www.wikidata.org/entity/Q54872> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -8405,13 +8405,13 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q55488> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 360 .
+    sch:frequency 350 .
 
 <http://www.wikidata.org/entity/Q556> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q557009> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q557141> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 18 .
@@ -8435,7 +8435,7 @@
     sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q56061> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 102 .
+    sch:frequency 101 .
 
 <http://www.wikidata.org/entity/Q561068> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8456,7 +8456,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q568683> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 49 .
+    sch:frequency 27 .
 
 <http://www.wikidata.org/entity/Q569> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -8480,7 +8480,7 @@
     sch:frequency 16 .
 
 <http://www.wikidata.org/entity/Q571> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 318 .
+    sch:frequency 311 .
 
 <http://www.wikidata.org/entity/Q5710433> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 23 .
@@ -8504,7 +8504,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q573344> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q5736539> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8525,7 +8525,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q577> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 480 .
+    sch:frequency 464 .
 
 <http://www.wikidata.org/entity/Q5773747> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 13 .
@@ -8612,7 +8612,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q595971> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q5961279> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8675,10 +8675,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q61002> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q61061> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q6108942> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8708,7 +8708,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q618> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q618123> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 40 .
@@ -8726,7 +8726,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q620207> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q620471> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8735,13 +8735,13 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q622512> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 10 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q622825> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q622852> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 24 .
+    sch:frequency 23 .
 
 <http://www.wikidata.org/entity/Q623> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -8768,13 +8768,13 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q6256> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 643 .
+    sch:frequency 629 .
 
 <http://www.wikidata.org/entity/Q627302> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q627627> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q628099> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 12 .
@@ -8801,7 +8801,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q634> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 16 .
+    sch:frequency 15 .
 
 <http://www.wikidata.org/entity/Q634099> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
@@ -8813,16 +8813,16 @@
     sch:frequency 34 .
 
 <http://www.wikidata.org/entity/Q6368> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q638> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 50 .
+    sch:frequency 48 .
 
 <http://www.wikidata.org/entity/Q638608> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q639669> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 97 .
+    sch:frequency 96 .
 
 <http://www.wikidata.org/entity/Q640262> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8849,7 +8849,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q643839> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q64418> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8867,7 +8867,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q645928> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q6465> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 88 .
@@ -8876,7 +8876,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q647> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 54 .
+    sch:frequency 53 .
 
 <http://www.wikidata.org/entity/Q6478447> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -8909,13 +8909,13 @@
     sch:frequency 22 .
 
 <http://www.wikidata.org/entity/Q652256> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q653485> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q653916> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q653928> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
@@ -8939,13 +8939,13 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q657> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q6581072> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1509 .
 
 <http://www.wikidata.org/entity/Q6581097> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 292 .
+    sch:frequency 291 .
 
 <http://www.wikidata.org/entity/Q6583019> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -8972,7 +8972,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q66221> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q6625963> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 14 .
@@ -8996,10 +8996,10 @@
     sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q666242> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q6663> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q6674> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -9008,7 +9008,7 @@
     sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q668> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 247 .
+    sch:frequency 236 .
 
 <http://www.wikidata.org/entity/Q669569> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -9044,7 +9044,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q68> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 50 .
+    sch:frequency 44 .
 
 <http://www.wikidata.org/entity/Q680421> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -9140,7 +9140,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q7075> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 155 .
+    sch:frequency 153 .
 
 <http://www.wikidata.org/entity/Q707813> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 19 .
@@ -9185,13 +9185,13 @@
     sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q7187> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 276 .
+    sch:frequency 275 .
 
 <http://www.wikidata.org/entity/Q7188> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q7191> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 72 .
+    sch:frequency 69 .
 
 <http://www.wikidata.org/entity/Q719456> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 17 .
@@ -9206,7 +9206,7 @@
     sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q722> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q722218> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -9233,7 +9233,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q7259682> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q726> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 43 .
@@ -9248,7 +9248,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q7270> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q727028> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -9257,7 +9257,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q7275> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 68 .
+    sch:frequency 67 .
 
 <http://www.wikidata.org/entity/Q7278> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 45 .
@@ -9281,7 +9281,7 @@
     sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q730> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q7302866> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -9296,7 +9296,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q7318> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 7 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q7321258> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -9341,7 +9341,7 @@
     sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q7377> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 14 .
+    sch:frequency 13 .
 
 <http://www.wikidata.org/entity/Q738473> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -9365,7 +9365,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q7401> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q740445> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
@@ -9374,7 +9374,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q7432> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 60 .
+    sch:frequency 58 .
 
 <http://www.wikidata.org/entity/Q743544> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -9389,7 +9389,7 @@
     sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q744099> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 58 .
+    sch:frequency 54 .
 
 <http://www.wikidata.org/entity/Q744913> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
@@ -9404,7 +9404,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q747074> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 59 .
+    sch:frequency 58 .
 
 <http://www.wikidata.org/entity/Q748349> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -9464,7 +9464,7 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q755309> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q7554349> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -9476,7 +9476,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q756> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 17 .
+    sch:frequency 16 .
 
 <http://www.wikidata.org/entity/Q7560> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -9533,7 +9533,7 @@
     sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q766> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 11 .
+    sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q766366> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -9551,7 +9551,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q768717> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q7703797> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -9593,7 +9593,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q7817> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q7819319> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -9623,13 +9623,13 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q7857> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q785745> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q7860> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 13 .
+    sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q786820> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -9653,7 +9653,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q7925> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q7944> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -9668,13 +9668,13 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q7955> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q796194> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q79719> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 7 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q7974142> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -9689,7 +9689,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q79798> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q79913> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 10 .
@@ -9710,7 +9710,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q80113> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q80151> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -9719,7 +9719,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q8054> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 31 .
+    sch:frequency 29 .
 
 <http://www.wikidata.org/entity/Q8060> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -9758,7 +9758,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q81054> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q81096> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 28 .
@@ -9770,7 +9770,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q811534> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 407 .
+    sch:frequency 397 .
 
 <http://www.wikidata.org/entity/Q811704> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -9788,10 +9788,10 @@
     sch:frequency 12 .
 
 <http://www.wikidata.org/entity/Q8137> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q8142> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 49 .
+    sch:frequency 48 .
 
 <http://www.wikidata.org/entity/Q814610> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -9992,7 +9992,7 @@
     sch:frequency 34 .
 
 <http://www.wikidata.org/entity/Q84> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 25 .
+    sch:frequency 22 .
 
 <http://www.wikidata.org/entity/Q840454> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -10031,7 +10031,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q8452> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q8454> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 13 .
@@ -10085,10 +10085,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q849424> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 35 .
+    sch:frequency 34 .
 
 <http://www.wikidata.org/entity/Q8495> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 11 .
+    sch:frequency 10 .
 
 <http://www.wikidata.org/entity/Q849697> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -10097,7 +10097,7 @@
     sch:frequency 7 .
 
 <http://www.wikidata.org/entity/Q8502> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 218 .
+    sch:frequency 217 .
 
 <http://www.wikidata.org/entity/Q8513> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 9 .
@@ -10163,7 +10163,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q862228> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q862597> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 13 .
@@ -10181,13 +10181,13 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q864380> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 24 .
+    sch:frequency 19 .
 
 <http://www.wikidata.org/entity/Q864503> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q864574> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q866153> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -10199,7 +10199,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q870> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 11 .
 
 <http://www.wikidata.org/entity/Q87167> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 52 .
@@ -10292,7 +10292,7 @@
     sch:frequency 9 .
 
 <http://www.wikidata.org/entity/Q89> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 7 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q890055> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -10343,7 +10343,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q903809> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 6 .
 
 <http://www.wikidata.org/entity/Q9045502> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
@@ -10406,13 +10406,13 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q9143> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 70 .
+    sch:frequency 56 .
 
 <http://www.wikidata.org/entity/Q916333> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q916475> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 24 .
+    sch:frequency 23 .
 
 <http://www.wikidata.org/entity/Q9166501> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -10475,7 +10475,7 @@
     sch:frequency 60 .
 
 <http://www.wikidata.org/entity/Q929451> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q929833> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -10508,7 +10508,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q93204> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/entity/Q93267> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
@@ -10544,7 +10544,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q937857> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
+    sch:frequency 124 .
 
 <http://www.wikidata.org/entity/Q9394> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -10592,13 +10592,13 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q955489> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q956165> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q956214> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/entity/Q958314> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -10616,7 +10616,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/entity/Q9659> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q967960> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -10637,10 +10637,10 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/entity/Q976981> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q9773> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q977787> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -10667,7 +10667,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/entity/Q99> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 9 .
+    sch:frequency 8 .
 
 <http://www.wikidata.org/entity/Q998> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -10682,10 +10682,10 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P1001> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 121 .
+    sch:frequency 120 .
 
 <http://www.wikidata.org/prop/direct/P101> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 132 .
+    sch:frequency 129 .
 
 <http://www.wikidata.org/prop/direct/P1012> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -10694,7 +10694,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P102> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 303 .
+    sch:frequency 301 .
 
 <http://www.wikidata.org/prop/direct/P1026> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -10712,10 +10712,10 @@
     sch:frequency 18 .
 
 <http://www.wikidata.org/prop/direct/P1038> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 53 .
+    sch:frequency 51 .
 
 <http://www.wikidata.org/prop/direct/P1039> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P1040> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 13 .
@@ -10724,7 +10724,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P105> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 163 .
+    sch:frequency 145 .
 
 <http://www.wikidata.org/prop/direct/P1050> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 9 .
@@ -10736,13 +10736,13 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P106> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3773 .
+    sch:frequency 3676 .
 
 <http://www.wikidata.org/prop/direct/P1060> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
 
 <http://www.wikidata.org/prop/direct/P1066> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 25 .
+    sch:frequency 24 .
 
 <http://www.wikidata.org/prop/direct/P1071> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 61 .
@@ -10763,16 +10763,16 @@
     sch:frequency 10 .
 
 <http://www.wikidata.org/prop/direct/P108> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 262 .
+    sch:frequency 257 .
 
 <http://www.wikidata.org/prop/direct/P1080> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 34 .
+    sch:frequency 23 .
 
 <http://www.wikidata.org/prop/direct/P110> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 35 .
 
 <http://www.wikidata.org/prop/direct/P112> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 62 .
+    sch:frequency 61 .
 
 <http://www.wikidata.org/prop/direct/P113> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 10 .
@@ -10781,19 +10781,19 @@
     sch:frequency 25 .
 
 <http://www.wikidata.org/prop/direct/P1142> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 70 .
+    sch:frequency 49 .
 
 <http://www.wikidata.org/prop/direct/P115> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 74 .
 
 <http://www.wikidata.org/prop/direct/P1151> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/prop/direct/P118> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 136 .
+    sch:frequency 135 .
 
 <http://www.wikidata.org/prop/direct/P119> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 225 .
+    sch:frequency 212 .
 
 <http://www.wikidata.org/prop/direct/P1192> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -10823,10 +10823,10 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P1269> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 541 .
+    sch:frequency 539 .
 
 <http://www.wikidata.org/prop/direct/P127> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 164 .
+    sch:frequency 147 .
 
 <http://www.wikidata.org/prop/direct/P128> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -10844,10 +10844,10 @@
     sch:frequency 21 .
 
 <http://www.wikidata.org/prop/direct/P1308> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 50 .
+    sch:frequency 47 .
 
 <http://www.wikidata.org/prop/direct/P131> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5598 .
+    sch:frequency 5523 .
 
 <http://www.wikidata.org/prop/direct/P1313> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 120 .
@@ -10871,10 +10871,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P135> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 95 .
+    sch:frequency 94 .
 
 <http://www.wikidata.org/prop/direct/P136> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 678 .
+    sch:frequency 653 .
 
 <http://www.wikidata.org/prop/direct/P1365> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 25 .
@@ -10883,13 +10883,13 @@
     sch:frequency 64 .
 
 <http://www.wikidata.org/prop/direct/P137> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 103 .
+    sch:frequency 102 .
 
 <http://www.wikidata.org/prop/direct/P1376> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 25 .
+    sch:frequency 24 .
 
 <http://www.wikidata.org/prop/direct/P138> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 297 .
+    sch:frequency 296 .
 
 <http://www.wikidata.org/prop/direct/P1387> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -10913,10 +10913,10 @@
     sch:frequency 24 .
 
 <http://www.wikidata.org/prop/direct/P1411> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 127 .
+    sch:frequency 121 .
 
 <http://www.wikidata.org/prop/direct/P1412> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 120 .
+    sch:frequency 116 .
 
 <http://www.wikidata.org/prop/direct/P1416> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 249 .
@@ -10946,13 +10946,13 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P1435> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 678 .
+    sch:frequency 636 .
 
 <http://www.wikidata.org/prop/direct/P144> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 99 .
+    sch:frequency 92 .
 
 <http://www.wikidata.org/prop/direct/P1441> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 35 .
+    sch:frequency 34 .
 
 <http://www.wikidata.org/prop/direct/P1444> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
@@ -10982,7 +10982,7 @@
     sch:frequency 349 .
 
 <http://www.wikidata.org/prop/direct/P150> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 158 .
+    sch:frequency 133 .
 
 <http://www.wikidata.org/prop/direct/P1532> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 8 .
@@ -10991,7 +10991,7 @@
     sch:frequency 15 .
 
 <http://www.wikidata.org/prop/direct/P1535> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/prop/direct/P1536> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -11009,7 +11009,7 @@
     sch:frequency 7 .
 
 <http://www.wikidata.org/prop/direct/P155> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 187 .
+    sch:frequency 186 .
 
 <http://www.wikidata.org/prop/direct/P1552> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 41 .
@@ -11018,7 +11018,7 @@
     sch:frequency 27 .
 
 <http://www.wikidata.org/prop/direct/P156> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 130 .
+    sch:frequency 128 .
 
 <http://www.wikidata.org/prop/direct/P157> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 35 .
@@ -11042,10 +11042,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P16> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 43 .
+    sch:frequency 40 .
 
 <http://www.wikidata.org/prop/direct/P161> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 312 .
+    sch:frequency 288 .
 
 <http://www.wikidata.org/prop/direct/P162> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 52 .
@@ -11062,17 +11062,8 @@
 <http://www.wikidata.org/prop/direct/P1640> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
-<http://www.wikidata.org/prop/direct/P1646> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 10 .
-
-<http://www.wikidata.org/prop/direct/P1647> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 100 .
-
-<http://www.wikidata.org/prop/direct/P1659> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 105 .
-
 <http://www.wikidata.org/prop/direct/P166> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 660 .
+    sch:frequency 651 .
 
 <http://www.wikidata.org/prop/direct/P167> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 14 .
@@ -11080,26 +11071,23 @@
 <http://www.wikidata.org/prop/direct/P1686> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
 
-<http://www.wikidata.org/prop/direct/P1687> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 40 .
-
 <http://www.wikidata.org/prop/direct/P169> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 32 .
 
 <http://www.wikidata.org/prop/direct/P17> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 7803 .
+    sch:frequency 7778 .
 
 <http://www.wikidata.org/prop/direct/P170> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 666 .
+    sch:frequency 631 .
 
 <http://www.wikidata.org/prop/direct/P171> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 388 .
+    sch:frequency 361 .
 
 <http://www.wikidata.org/prop/direct/P172> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 107 .
 
 <http://www.wikidata.org/prop/direct/P175> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 57 .
+    sch:frequency 56 .
 
 <http://www.wikidata.org/prop/direct/P1753> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -11108,7 +11096,7 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/prop/direct/P176> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 73 .
+    sch:frequency 72 .
 
 <http://www.wikidata.org/prop/direct/P177> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -11117,19 +11105,19 @@
     sch:frequency 9 .
 
 <http://www.wikidata.org/prop/direct/P178> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 27 .
+    sch:frequency 26 .
 
 <http://www.wikidata.org/prop/direct/P1789> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P179> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 224 .
+    sch:frequency 220 .
 
 <http://www.wikidata.org/prop/direct/P1792> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
 
 <http://www.wikidata.org/prop/direct/P180> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 265 .
+    sch:frequency 258 .
 
 <http://www.wikidata.org/prop/direct/P1811> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -11138,13 +11126,13 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P1830> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 14 .
+    sch:frequency 13 .
 
 <http://www.wikidata.org/prop/direct/P184> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 9 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/prop/direct/P1840> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/prop/direct/P1853> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 8 .
@@ -11179,11 +11167,14 @@
 <http://www.wikidata.org/prop/direct/P1891> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
 
+<http://www.wikidata.org/prop/direct/P1896> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 4 .
+
 <http://www.wikidata.org/prop/direct/P19> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1902 .
+    sch:frequency 1878 .
 
 <http://www.wikidata.org/prop/direct/P190> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 47 .
+    sch:frequency 44 .
 
 <http://www.wikidata.org/prop/direct/P1906> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
@@ -11195,16 +11186,13 @@
     sch:frequency 11 .
 
 <http://www.wikidata.org/prop/direct/P195> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 272 .
+    sch:frequency 251 .
 
 <http://www.wikidata.org/prop/direct/P1950> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 18 .
 
 <http://www.wikidata.org/prop/direct/P1962> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
-
-<http://www.wikidata.org/prop/direct/P1963> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 41 .
 
 <http://www.wikidata.org/prop/direct/P197> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 27 .
@@ -11249,13 +11237,13 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/prop/direct/P21> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2843 .
+    sch:frequency 2810 .
 
 <http://www.wikidata.org/prop/direct/P2152> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P2175> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 10 .
+    sch:frequency 9 .
 
 <http://www.wikidata.org/prop/direct/P2176> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 9 .
@@ -11264,13 +11252,10 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P22> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 348 .
+    sch:frequency 342 .
 
 <http://www.wikidata.org/prop/direct/P2237> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 9 .
-
-<http://www.wikidata.org/prop/direct/P2271> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
+    sch:frequency 7 .
 
 <http://www.wikidata.org/prop/direct/P2283> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 27 .
@@ -11279,10 +11264,10 @@
     sch:frequency 6 .
 
 <http://www.wikidata.org/prop/direct/P2302> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 15 .
+    sch:frequency 13 .
 
 <http://www.wikidata.org/prop/direct/P2308> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 16 .
+    sch:frequency 13 .
 
 <http://www.wikidata.org/prop/direct/P2318> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -11309,7 +11294,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P2388> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/prop/direct/P2389> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -11330,10 +11315,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P25> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 260 .
+    sch:frequency 245 .
 
 <http://www.wikidata.org/prop/direct/P2502> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
+    sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P2517> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -11341,11 +11326,14 @@
 <http://www.wikidata.org/prop/direct/P2541> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 14 .
 
+<http://www.wikidata.org/prop/direct/P2548> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 291 .
+
 <http://www.wikidata.org/prop/direct/P2578> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 9 .
 
 <http://www.wikidata.org/prop/direct/P26> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1342 .
+    sch:frequency 1338 .
 
 <http://www.wikidata.org/prop/direct/P2614> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -11363,7 +11351,7 @@
     sch:frequency 29 .
 
 <http://www.wikidata.org/prop/direct/P2650> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 4 .
 
 <http://www.wikidata.org/prop/direct/P2668> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -11375,7 +11363,7 @@
     sch:frequency 4 .
 
 <http://www.wikidata.org/prop/direct/P27> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1900 .
+    sch:frequency 1898 .
 
 <http://www.wikidata.org/prop/direct/P2715> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 8 .
@@ -11393,19 +11381,19 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P276> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 790 .
+    sch:frequency 787 .
 
 <http://www.wikidata.org/prop/direct/P277> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 23 .
+    sch:frequency 22 .
 
 <http://www.wikidata.org/prop/direct/P2770> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P2789> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 30 .
+    sch:frequency 19 .
 
 <http://www.wikidata.org/prop/direct/P279> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 14283 .
+    sch:frequency 13765 .
 
 <http://www.wikidata.org/prop/direct/P2813> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -11420,7 +11408,7 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/prop/direct/P2849> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/prop/direct/P2852> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 8 .
@@ -11432,7 +11420,7 @@
     sch:frequency 81 .
 
 <http://www.wikidata.org/prop/direct/P2860> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 647 .
+    sch:frequency 646 .
 
 <http://www.wikidata.org/prop/direct/P2868> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -11449,14 +11437,11 @@
 <http://www.wikidata.org/prop/direct/P2882> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
 
-<http://www.wikidata.org/prop/direct/P2888> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 483 .
-
 <http://www.wikidata.org/prop/direct/P289> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
 
 <http://www.wikidata.org/prop/direct/P291> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 40 .
+    sch:frequency 39 .
 
 <http://www.wikidata.org/prop/direct/P2922> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -11471,7 +11456,7 @@
     sch:frequency 16 .
 
 <http://www.wikidata.org/prop/direct/P2962> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 48 .
+    sch:frequency 46 .
 
 <http://www.wikidata.org/prop/direct/P2974> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 10 .
@@ -11480,16 +11465,16 @@
     sch:frequency 1144 .
 
 <http://www.wikidata.org/prop/direct/P301> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 128 .
+    sch:frequency 127 .
 
 <http://www.wikidata.org/prop/direct/P3018> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
+    sch:frequency 11 .
 
 <http://www.wikidata.org/prop/direct/P3025> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P3033> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/prop/direct/P306> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 18 .
@@ -11501,10 +11486,10 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P31> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 38363 .
+    sch:frequency 34843 .
 
 <http://www.wikidata.org/prop/direct/P3148> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
+    sch:frequency 3 .
 
 <http://www.wikidata.org/prop/direct/P3150> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 23 .
@@ -11552,7 +11537,7 @@
     sch:frequency 7 .
 
 <http://www.wikidata.org/prop/direct/P3373> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 92 .
+    sch:frequency 86 .
 
 <http://www.wikidata.org/prop/direct/P3374> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -11573,10 +11558,10 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P355> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 24 .
+    sch:frequency 22 .
 
 <http://www.wikidata.org/prop/direct/P36> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 374 .
+    sch:frequency 373 .
 
 <http://www.wikidata.org/prop/direct/P360> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 55 .
@@ -11585,7 +11570,7 @@
     sch:frequency 12 .
 
 <http://www.wikidata.org/prop/direct/P361> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2036 .
+    sch:frequency 1942 .
 
 <http://www.wikidata.org/prop/direct/P364> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 104 .
@@ -11594,13 +11579,13 @@
     sch:frequency 7 .
 
 <http://www.wikidata.org/prop/direct/P366> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 44 .
+    sch:frequency 42 .
 
 <http://www.wikidata.org/prop/direct/P369> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P37> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 83 .
+    sch:frequency 82 .
 
 <http://www.wikidata.org/prop/direct/P3716> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 9 .
@@ -11615,19 +11600,25 @@
     sch:frequency 18 .
 
 <http://www.wikidata.org/prop/direct/P3823> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 56 .
+    sch:frequency 55 .
 
 <http://www.wikidata.org/prop/direct/P3828> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 17 .
+
+<http://www.wikidata.org/prop/direct/P3831> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P3876> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 9 .
 
 <http://www.wikidata.org/prop/direct/P39> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2055 .
+    sch:frequency 1898 .
 
 <http://www.wikidata.org/prop/direct/P3912> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
+
+<http://www.wikidata.org/prop/direct/P3921> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P397> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
@@ -11636,19 +11627,19 @@
     sch:frequency 4 .
 
 <http://www.wikidata.org/prop/direct/P40> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 957 .
+    sch:frequency 869 .
 
 <http://www.wikidata.org/prop/direct/P400> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
 
 <http://www.wikidata.org/prop/direct/P4000> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 13 .
+    sch:frequency 12 .
 
 <http://www.wikidata.org/prop/direct/P4002> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 12 .
 
 <http://www.wikidata.org/prop/direct/P403> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 42 .
+    sch:frequency 38 .
 
 <http://www.wikidata.org/prop/direct/P4032> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -11675,7 +11666,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P4099> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
+    sch:frequency 5 .
 
 <http://www.wikidata.org/prop/direct/P410> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
@@ -11714,7 +11705,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/prop/direct/P449> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 55 .
+    sch:frequency 54 .
 
 <http://www.wikidata.org/prop/direct/P450> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -11723,7 +11714,7 @@
     sch:frequency 9 .
 
 <http://www.wikidata.org/prop/direct/P452> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 134 .
+    sch:frequency 132 .
 
 <http://www.wikidata.org/prop/direct/P453> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 11 .
@@ -11738,7 +11729,7 @@
     sch:frequency 77 .
 
 <http://www.wikidata.org/prop/direct/P463> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 359 .
+    sch:frequency 331 .
 
 <http://www.wikidata.org/prop/direct/P466> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
@@ -11768,7 +11759,7 @@
     sch:frequency 453 .
 
 <http://www.wikidata.org/prop/direct/P50> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3004 .
+    sch:frequency 2351 .
 
 <http://www.wikidata.org/prop/direct/P500> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -11795,7 +11786,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P527> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 465 .
+    sch:frequency 451 .
 
 <http://www.wikidata.org/prop/direct/P53> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 69 .
@@ -11804,10 +11795,10 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/prop/direct/P533> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P54> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 319 .
+    sch:frequency 283 .
 
 <http://www.wikidata.org/prop/direct/P541> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 14 .
@@ -11846,7 +11837,7 @@
     sch:frequency 38 .
 
 <http://www.wikidata.org/prop/direct/P6> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 267 .
+    sch:frequency 264 .
 
 <http://www.wikidata.org/prop/direct/P607> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 10 .
@@ -11876,7 +11867,7 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P641> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 311 .
+    sch:frequency 308 .
 
 <http://www.wikidata.org/prop/direct/P642> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 11 .
@@ -11897,13 +11888,13 @@
     sch:frequency 22 .
 
 <http://www.wikidata.org/prop/direct/P664> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 14 .
+    sch:frequency 13 .
 
 <http://www.wikidata.org/prop/direct/P669> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 19 .
 
 <http://www.wikidata.org/prop/direct/P674> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 17 .
+    sch:frequency 16 .
 
 <http://www.wikidata.org/prop/direct/P680> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 9 .
@@ -11921,16 +11912,16 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P69> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1279 .
+    sch:frequency 1278 .
 
 <http://www.wikidata.org/prop/direct/P702> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
 
 <http://www.wikidata.org/prop/direct/P703> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1708 .
+    sch:frequency 1677 .
 
 <http://www.wikidata.org/prop/direct/P706> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 106 .
+    sch:frequency 97 .
 
 <http://www.wikidata.org/prop/direct/P708> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
@@ -11945,13 +11936,13 @@
     sch:frequency 5 .
 
 <http://www.wikidata.org/prop/direct/P734> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 553 .
+    sch:frequency 532 .
 
 <http://www.wikidata.org/prop/direct/P735> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 621 .
+    sch:frequency 612 .
 
 <http://www.wikidata.org/prop/direct/P737> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 44 .
+    sch:frequency 40 .
 
 <http://www.wikidata.org/prop/direct/P740> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 125 .
@@ -11963,7 +11954,7 @@
     sch:frequency 19 .
 
 <http://www.wikidata.org/prop/direct/P749> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 47 .
+    sch:frequency 43 .
 
 <http://www.wikidata.org/prop/direct/P768> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -11978,7 +11969,7 @@
     sch:frequency 1 .
 
 <http://www.wikidata.org/prop/direct/P780> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 41 .
+    sch:frequency 36 .
 
 <http://www.wikidata.org/prop/direct/P789> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 18 .
@@ -11996,16 +11987,16 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P800> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 31 .
+    sch:frequency 29 .
 
 <http://www.wikidata.org/prop/direct/P802> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 18 .
+    sch:frequency 16 .
 
 <http://www.wikidata.org/prop/direct/P805> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P81> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 95 .
+    sch:frequency 90 .
 
 <http://www.wikidata.org/prop/direct/P812> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -12035,19 +12026,19 @@
     sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P84> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 134 .
+    sch:frequency 129 .
 
 <http://www.wikidata.org/prop/direct/P840> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 28 .
 
 <http://www.wikidata.org/prop/direct/P841> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
+    sch:frequency 2 .
 
 <http://www.wikidata.org/prop/direct/P85> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 8 .
 
 <http://www.wikidata.org/prop/direct/P86> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 84 .
+    sch:frequency 83 .
 
 <http://www.wikidata.org/prop/direct/P87> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3 .
@@ -12059,7 +12050,7 @@
     sch:frequency 26 .
 
 <http://www.wikidata.org/prop/direct/P880> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 7 .
 
 <http://www.wikidata.org/prop/direct/P885> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 11 .
@@ -12080,7 +12071,7 @@
     sch:frequency 3 .
 
 <http://www.wikidata.org/prop/direct/P921> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1788 .
+    sch:frequency 1270 .
 
 <http://www.wikidata.org/prop/direct/P923> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -12110,7 +12101,7 @@
     sch:frequency 7 .
 
 <http://www.wikidata.org/prop/direct/P971> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 110 .
+    sch:frequency 76 .
 
 <http://www.wikidata.org/prop/direct/P972> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 11 .

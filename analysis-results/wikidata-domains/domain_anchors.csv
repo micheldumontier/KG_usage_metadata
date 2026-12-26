@@ -1,0 +1,48 @@
+domain,anchor_qid,anchor_label
+Taxon / species,Q16521,taxon
+Taxon / species,Q427626,taxonomic rank
+Taxon / species,Q713623,clade
+Gene / protein / biomedical,Q11173,chemical compound
+Gene / protein / biomedical,Q12136,disease
+Gene / protein / biomedical,Q12140,pharmaceutical drug
+Gene / protein / biomedical,Q417841,protein family
+Gene / protein / biomedical,Q7187,Gene
+Gene / protein / biomedical,Q8054,protein
+Astronomical object,Q6999,astronomical object
+Scholarly / publication,Q11032,newspaper
+Scholarly / publication,Q13442814,scientific article
+Scholarly / publication,Q571,book
+Scholarly / publication,Q591041,scientific publication
+Scholarly / publication,Q732577,publication
+Person (human/occupation),Q12737077,occupation
+Person (human/occupation),Q215627,person
+Person (human/occupation),Q28640,profession
+Person (human/occupation),Q5,human
+Wikimedia maintenance,Q11266439,Wikimedia template
+Wikimedia maintenance,Q15184295,Wikimedia module
+Wikimedia maintenance,Q17442446,Wikimedia internal stuff
+Wikimedia maintenance,Q4167410,Wikimedia disambiguation page
+Wikimedia maintenance,Q4167836,Wikimedia category
+Structure / building,Q41176,building
+Structure / building,Q811430,construction
+Structure / building,Q811979,architectural structure
+Structure / building,Q83620,thoroughfare
+Creative work,Q11424,film
+Creative work,Q17537576,creative work
+Creative work,Q2188189,musical work
+Creative work,Q3305213,painting
+Creative work,Q386724,work
+Creative work,Q482994,album
+Creative work,Q7889,video game
+Organization / company,Q3918,university
+Organization / company,Q43229,organization
+Organization / company,Q4830453,business enterprise
+Organization / company,Q783794,company
+Event,Q1190554,event
+Event,Q1656682,event
+Geographic feature,Q2221906,geographical point
+Geographic feature,Q27096213,geographic entity
+Geographic feature,Q271669,landform
+Geographic feature,Q486972,human settlement
+Geographic feature,Q56061,administrative territorial entity
+Geographic feature,Q618123,geographical object

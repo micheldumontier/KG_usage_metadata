@@ -1,7 +1,7 @@
 # Wikidata KG-content supply baselines
 
 Content-only baselines (instances/class, triples/predicate) used by the supply-vs-demand
-mismatch (Figure 5, `analysis-results/wikidata-mismatch/`) and the utility-ranking KG-supply
+class size vs. class usage analysis (`fig:mismatch`, `analysis-results/wikidata-mismatch/`) and the utility-ranking KG-supply
 comparator (Tables 18–20, `analysis-results/wikidata-utility/`).
 
 Run: `python3 KG-Usage-analysis/wd_supply.py <year>` (reads the Wikidata dump from stdin)

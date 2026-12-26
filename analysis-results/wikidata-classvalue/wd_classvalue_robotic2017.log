@@ -1,4 +1,3 @@
-nohup: ignoring input
 [robotic2017] unique=8,234,089; parsing class/value positions...
   --- restricted to KG-schema types (the paper's 'used types' metric) ---
   used types (referenced & in KG type set): 58,689
@@ -12,6 +11,7 @@ nohup: ignoring input
   demand-weighted (all referenced entities): class-position refs=7,163,987  value-position refs=22,439,227 (24.2% of references are class-position)
   demand-weighted (KG-schema types only):    class-position refs=6,270,444  value-position refs=3,918,504 (61.5% of type-item references are class-position)
   wrote out/wd_classvalue_demand_robotic2017.json
+  wrote out/wd_classpos_robotic2017_used.csv
   top class-position (genuine class demand):
      Q5 demand=1,624,055 instances=3,562,978
      Q15642541 demand=1,064,556 instances=3,233

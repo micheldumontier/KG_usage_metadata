@@ -1,0 +1,45 @@
+=== Wikidata predicate adoption ===
+predicates: 2017=931  2018=991  newly introduced=68
+highest 2017 property P4151; candidates with a higher identifier: 56
+
+[robotic-int7 log2018_kg2018] 933 distinct predicates queried
+  new predicates (introduced 2017->2018): 68
+  ... of which queried at all in 2018: 48 (70.6%)
+  new predicates in top-10 most-queried: 0
+  new predicates in top-50 most-queried: 0
+  new predicates in top-100 most-queried: 0
+  best-ranked new predicate: P4614 at rank 204/933 (count 19, shared by 11 predicates)
+  median rank-percentile of queried new predicates: 83.8% (100% = least queried)
+
+[robotic-int7 log2018_kg2018, higher-identifier subset] 933 distinct predicates queried
+  new predicates (introduced 2017->2018): 56
+  ... of which queried at all in 2018: 38 (67.9%)
+  new predicates in top-10 most-queried: 0
+  new predicates in top-50 most-queried: 0
+  new predicates in top-100 most-queried: 0
+  best-ranked new predicate: P4614 at rank 204/933 (count 19, shared by 11 predicates)
+  median rank-percentile of queried new predicates: 83.8% (100% = least queried)
+
+[organic-int7 log2018_kg2018] 546 distinct predicates queried
+  new predicates (introduced 2017->2018): 68
+  ... of which queried at all in 2018: 21 (30.9%)
+  new predicates in top-10 most-queried: 0
+  new predicates in top-50 most-queried: 0
+  new predicates in top-100 most-queried: 0
+  best-ranked new predicate: P4552 at rank 154/546 (count 42, shared by 4 predicates)
+  median rank-percentile of queried new predicates: 64.3% (100% = least queried)
+
+[organic-int7 log2018_kg2018, higher-identifier subset] 546 distinct predicates queried
+  new predicates (introduced 2017->2018): 56
+  ... of which queried at all in 2018: 16 (28.6%)
+  new predicates in top-10 most-queried: 0
+  new predicates in top-50 most-queried: 0
+  new predicates in top-100 most-queried: 0
+  best-ranked new predicate: P4552 at rank 154/546 (count 42, shared by 4 predicates)
+  median rank-percentile of queried new predicates: 64.3% (100% = least queried)
+
+=== Bio2RDF Release-3 vocabulary adoption (2019 log) ===
+predicates: R2=628  R3=1,744  added in R3=1,357
+  R3-added predicates queried in 2019: 122 of 1357 (9.0%)
+  best rank of an R3-added predicate: 3/424
+  R3-added predicates in top-20 used: 3

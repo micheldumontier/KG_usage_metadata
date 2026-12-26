@@ -8,7 +8,15 @@ pv=importlib.util.module_from_spec(spec); spec.loader.exec_module(pv)
 NODE=os.path.expanduser("~/.local/bin/node"); CVW=os.path.expanduser("~/.local/sparqljs-worker/classvalue_worker.js")
 SUP="generated-usage-metadata/wikidata-supply"
 WD="data/logs/wikidata"
+def first(*names):
+    """First of several possible file names that exists (int1_... locally, date-named on the server)."""
+    for n in names:
+        if os.path.exists(f"{WD}/{n}"): return f"{WD}/{n}"
+    return f"{WD}/{names[0]}"
+# organic2017 = organic-full (all seven intervals); organic_int1 = interval 1 only, the same
+# period as robotic2017, for organic-vs-robotic comparisons.
 SRC={"organic2017":(sorted(glob.glob(f"{WD}/*organic*.tsv.gz")),None),
+     "organic_int1":([first("int1_2017_organic.tsv.gz","2017-06-12_2017-07-09_organic.tsv.gz")],None),
      "robotic2017":([f"{WD}/int1_2017_all.tsv.gz"],"robotic")}
 def wclean(q): return pv.normalize_ws(pv.HTTP_TAIL.sub('',urllib.parse.unquote_plus(q)))
 def parallel(prepped,nw=14):

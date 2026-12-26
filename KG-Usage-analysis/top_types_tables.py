@@ -1,5 +1,5 @@
 """Top-10 frequent schema types per log (Tables tab:top10bio / tab:top10wd) and the top-50
-type overlaps between paired logs (Section 4.8.3, "24% to 46%").
+type overlaps between paired logs (Section 4.8.3).
 
 Counts are the unique-query counts of the released per-element files; ranking within a
 single log is unaffected by time normalization, so no durations are needed here.
@@ -16,11 +16,11 @@ LOGS = {
  "B": "Bio2RDF log2019kg2024_combined_schema_elements.csv",
  "C": "Bio2RDF robotic log2019_kg2024_combined_schema_elements.csv",
  "D": "Bio2RDF organic log2019KG2024_combined_schema_elements.csv",
- "E": "Wikidata log2017kg2017_combined_schema_elements.csv",
- "F": "Wikidata log2017kg2018_combined_schema_elements.csv",
- "G": "Wikidata robotic log2017_kg2017_combined_schema_elements.csv",
- "H": "Wikidata organic-int1 log2018_kg2018_combined_schema_elements.csv",  # int1 vs KG2017 (Table 4 row); filename is historical
- "L": "Wikidata robotic log2018_kg2018_combined_schema_elements.csv",
+ "E": "Wikidata organic-full log2017_kg2017_combined_schema_elements.csv",
+ "F": "Wikidata organic-full log2017_kg2018_combined_schema_elements.csv",
+ "G": "Wikidata robotic-int1 log2017_kg2017_combined_schema_elements.csv",
+ "H": "Wikidata organic-int1 log2017_kg2017_combined_schema_elements.csv",
+ "L": "Wikidata robotic-int7 log2018_kg2018_combined_schema_elements.csv",
  "M": "Wikidata organic-int7 log2018_kg2018_combined_schema_elements.csv",
 }
 VOC = re.compile(r'_vocabulary:(.+)$'); QID = re.compile(r'/entity/(Q\d+)$')
@@ -35,6 +35,8 @@ LABEL = {}
 for line in open(os.path.join(G, "wikidata-schema", "qid_labels_en.tsv"), encoding="utf-8"):
     if "\t" in line:
         q, l = line.rstrip("\n").split("\t", 1); LABEL[q] = l
+# Types in the top-10 tables that are missing from the 2017 label file (current English label).
+LABEL.setdefault("Q19887878", "Wikimedia infobox template")
 
 def is_type(e):
     if VOC.search(e): return KIND.get(e) == "type"
@@ -74,5 +76,9 @@ lines = []
 for a, b, lab in PAIRS:
     sa, sb = {e for e, _ in top(a, 50)}, {e for e, _ in top(b, 50)}
     lines.append(f"{lab:46s} common {len(sa & sb):2d}/50 = {100 * len(sa & sb) / len(sa):.0f}%")
+# Count ranges inside and outside the top 50 (method section's example, organic-int1 2017 log)
+allt = top("H", 10**9); c = [n for _, n in allt]
+lines.append(f"\nWikidata organic-int1 log2017_kg2017: {len(c):,} used types; top 50 counts {c[0]:,} to {c[49]:,}; "
+             f"ranks 51 to {len(c):,} counts {c[50]:,} to {c[-1]:,}")
 open(f"{OUT}/top50_overlap.txt", "w", encoding="utf-8").write("\n".join(lines) + "\n")
 print("\n".join(lines))

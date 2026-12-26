@@ -5,20 +5,24 @@ Downstream analyses that consume the usage metadata and schema data in
 its own README with the script(s) to run, inputs, and outputs.
 
 - `rarefaction/` — Table 6, Figure 4
+- `frequency-distribution/` — frequency-distribution figure (`fig:l6`)
 - `concentration/` — Tables 7, 13
 - `bio2rdf-2013-organic/` — Table 8, 2013-era Bio2RDF (see also
   `generated-usage-metadata/bio2rdf-schema-release2/` for the version-matched robustness check)
-- `wikidata-classvalue/` — Table 10 (class-position vs. value-position)
-- `wikidata-subproperty/` — §4.7.2 check on the subproperties of `P279` (parent taxon, `P171`)
+- `wikidata-classvalue/` — class-position vs. value-position (`tab:classvalue`)
+- `wikidata-class-validation/` — validity of the extracted Wikidata classes (§4.7.2)
+- `wikidata-subproperty/` — check on the subproperties of `P279` (parent taxon, `P171`; `sec:subproperty`)
 - `usage-patterns/` — Tables 14–16 (statistical tests, top-10 frequent types) and the top-50 overlaps
-- `wikidata-mismatch/` — Figure 5, domain content–demand table
-- `dbpedia-schema/` — Table 12 (DBpedia generality comparison)
-- `wikidata-closure/` — P279-closure bound (Discussion limitations)
+- `wikidata-mismatch/` — class size vs. class usage figure (`fig:mismatch`)
+- `wikidata-domains/` — instances and class usage per domain (`tab:domains`)
+- `dbpedia-schema/` — DBpedia class position vs. value position (`tab:generality`) and class size vs. class usage
+- `wikidata-closure/` — explicit vs. P279-closure class usage (`sec:Explicit_result`)
 - `wikidata-utility/` — Tables 18–20 (utility ranking)
+- `adoption/` — adoption of newly introduced predicates (`sec:adoption`)
 
 ## Not regenerable on every machine
 
-`adoption_dynamics.py`, `wd_temporal.py`, `wd_decontaminate.py`, and `template_linkage.py` (all
+`wd_temporal.py`, `wd_decontaminate.py`, and `template_linkage.py` (all
 in `KG-Usage-analysis/`, no dedicated result folder here) need Wikidata log intervals or the
 Bio2RDF 2019 log beyond what's kept locally by default — see `REPRODUCIBILITY.md` for the full
 input-data list and sources.

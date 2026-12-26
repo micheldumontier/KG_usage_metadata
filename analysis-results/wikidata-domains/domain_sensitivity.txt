@@ -1,0 +1,109 @@
+Wikidata 2017 domain shares (%): instances / organic usage / robotic usage
+usage files: analysis-results/wikidata-domains/wd_classpos_organic_int1_used.csv , analysis-results/wikidata-domains/wd_classpos_robotic2017_used.csv
+classes classified: 71,753; ties between domains: 529
+
+== nearest anchor, ties split (wd_domains.py)
+  domain                          inst%   org%   rob%
+  Taxon / species                   7.6    1.0    0.0
+  Gene / protein / biomedical       4.9    2.5    0.7
+  Astronomical object               0.5    0.5    0.1
+  Scholarly / publication          17.8    3.2    7.4
+  Person (human/occupation)        12.0   21.5    6.8
+  Wikimedia maintenance            21.9    3.0    1.4
+  Structure / building              4.8    7.0    7.6
+  Creative work                     7.0   13.8   26.9
+  Organization / company            2.9   11.0   14.4
+  Event                             1.3    3.0    3.0
+  Geographic feature               17.1   22.9   27.4
+  Other / unclassified              2.2   10.8    4.1
+
+== nearest anchor, without Q386724
+  domain                          inst%   org%   rob%
+  Taxon / species                   7.6    1.0    0.0
+  Gene / protein / biomedical       4.9    2.5    0.7
+  Astronomical object               0.5    0.5    0.1
+  Scholarly / publication          17.9    3.2    7.4
+  Person (human/occupation)        12.0   21.5    6.8
+  Wikimedia maintenance            21.9    3.0    1.4
+  Structure / building              4.8    7.0    7.6
+  Creative work                     4.9    8.6   25.8
+  Organization / company            2.9   11.0   14.4
+  Event                             1.4    3.3    3.1
+  Geographic feature               17.1   22.9   27.4
+  Other / unclassified              4.0   15.6    5.1
+
+== nearest anchor, ties to first domain in list
+  domain                          inst%   org%   rob%
+  Taxon / species                   7.6    1.0    0.0
+  Gene / protein / biomedical       4.9    2.5    0.7
+  Astronomical object               0.5    0.5    0.1
+  Scholarly / publication          17.8    3.2    7.4
+  Person (human/occupation)        12.0   21.5    6.8
+  Wikimedia maintenance            21.9    3.0    1.4
+  Structure / building              5.0    7.1    7.8
+  Creative work                     7.0   13.7   26.9
+  Organization / company            2.9   11.3   15.0
+  Event                             1.2    3.0    3.0
+  Geographic feature               17.0   22.4   26.6
+  Other / unclassified              2.2   10.8    4.1
+
+== nearest anchor, ties to last domain in list
+  domain                          inst%   org%   rob%
+  Taxon / species                   7.6    1.0    0.0
+  Gene / protein / biomedical       4.9    2.5    0.7
+  Astronomical object               0.5    0.5    0.1
+  Scholarly / publication          17.8    3.2    7.4
+  Person (human/occupation)        12.0   21.5    6.8
+  Wikimedia maintenance            21.9    3.0    1.4
+  Structure / building              4.7    6.8    7.4
+  Creative work                     6.9   13.8   26.9
+  Organization / company            2.9   10.6   13.7
+  Event                             1.3    3.0    3.0
+  Geographic feature               17.2   23.4   28.3
+  Other / unclassified              2.2   10.8    4.1
+
+== priority rule (earlier method, for comparison)
+  domain                          inst%   org%   rob%
+  Taxon / species                   7.6    1.0    0.0
+  Gene / protein / biomedical       4.9    2.5    0.7
+  Astronomical object               0.5    0.5    0.1
+  Scholarly / publication          19.1    3.4   17.2
+  Person (human/occupation)        12.0   21.6    6.8
+  Wikimedia maintenance            21.9    3.0    1.4
+  Structure / building              5.4    7.6    7.9
+  Creative work                     5.8   13.9   17.2
+  Organization / company            3.3   16.2   16.2
+  Event                             1.2    2.9    3.0
+  Geographic feature               16.0   16.7   25.4
+  Other / unclassified              2.2   10.8    4.1
+
+== leave-one-out: each of the 47 anchors removed in turn (nearest, ties split)
+  largest change in share (percentage points) caused by removing a single anchor
+  domain                           inst         by    org         by    rob         by
+  Taxon / species                  -7.6     Q16521   -0.9     Q16521   -0.0     Q16521
+  Gene / protein / biomedical      -2.4      Q7187   -1.1      Q7187   -0.5     Q12136
+  Astronomical object              -0.5      Q6999   -0.5      Q6999   -0.1      Q6999
+  Scholarly / publication         -16.2  Q13442814   -1.6  Q13442814   -1.4     Q11032
+  Person (human/occupation)        -0.1  Q12737077   -1.1  Q12737077   -0.6    Q215627
+  Wikimedia maintenance            -4.1   Q4167410   -0.8   Q4167410   -1.4   Q4167410
+  Structure / building             -1.2     Q83620   -0.5     Q83620   -0.2     Q41176
+  Creative work                   +16.2  Q13442814   -5.2    Q386724   +1.4   Q4167410
+  Organization / company           -2.1     Q43229   -5.4     Q43229   -7.4     Q43229
+  Event                            -0.4   Q1190554   -2.1   Q1190554   -2.0   Q1190554
+  Geographic feature               +1.2     Q83620   +2.5     Q43229   +2.0     Q43229
+  Other / unclassified             +7.6     Q16521   +4.8    Q386724   +5.2     Q43229
+
+  anchors whose removal changes any share by more than 1 point:
+    Q11032 (newspaper): Scholarly / publication rob -1.4; Organization / company rob +1.4
+    Q1190554 (event): Event org -2.1; Event rob -2.0; Other / unclassified org +2.0; Other / unclassified rob +2.0
+    Q12737077 (occupation): Person (human/occupation) org -1.1; Event org +1.1
+    Q13442814 (scientific article): Scholarly / publication inst -16.2; Scholarly / publication org -1.6; Creative work inst +16.2; Creative work org +1.6
+    Q16521 (taxon): Taxon / species inst -7.6; Other / unclassified inst +7.6
+    Q17442446 (Wikimedia internal stuff): Wikimedia maintenance inst -1.2; Creative work inst +1.2
+    Q386724 (work): Creative work inst -2.1; Creative work org -5.2; Creative work rob -1.1; Other / unclassified inst +1.8; Other / unclassified org +4.8
+    Q4167410 (Wikimedia disambiguation page): Wikimedia maintenance inst -4.1; Wikimedia maintenance rob -1.4; Creative work inst +4.1; Creative work rob +1.4
+    Q43229 (organization): Organization / company inst -2.1; Organization / company org -5.4; Organization / company rob -7.4; Geographic feature org +2.5; Geographic feature rob +2.0; Other / unclassified inst +1.1; Other / unclassified org +2.4; Other / unclassified rob +5.2
+    Q618123 (geographical object): Organization / company org +1.4; Geographic feature org -1.4
+    Q7187 (Gene): Gene / protein / biomedical inst -2.4; Gene / protein / biomedical org -1.1; Other / unclassified inst +2.4; Other / unclassified org +1.1
+    Q732577 (publication): Scholarly / publication inst -1.0; Scholarly / publication rob -1.4; Creative work rob +1.4
+    Q83620 (thoroughfare): Structure / building inst -1.2; Geographic feature inst +1.2

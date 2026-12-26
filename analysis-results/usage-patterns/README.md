@@ -15,5 +15,5 @@ python KG-Usage-analysis/stat_tests.py
 
 **Output.**
 - `top10_bio2rdf.tex`, `top10_wikidata.tex`: table rows of Tables 15 and 16
-- `top50_overlap.txt`: top-50 overlaps (24% to 46%)
-- `stat_tests.txt`: n, Shapiro–Wilk p, Wilcoxon W and p, Spearman ρ and p per compared pair
+- `top50_overlap.txt`: top-50 overlaps between paired logs, and the count ranges inside and outside the top 50 (method section example)
+- `stat_tests.txt`: n, Shapiro–Wilk p, Wilcoxon W and p, Spearman ρ and p per compared pair, and the ten elements with the largest rank changes

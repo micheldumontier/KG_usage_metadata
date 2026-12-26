@@ -1,17 +1,19 @@
-# Concentration of usage + singleton sensitivity (Tables 7 and 13)
+# Concentration of usage and singletons (concentration table, singletons table)
 
-Table 13: Gini coefficient, Pielou evenness, top-10% share, and P80 of the used-element
-usage-frequency vectors (both within-used-elements and over the full schema universe). Table 7:
-what fraction of used elements are singletons (used exactly once), and coverage with/without
-them. Note: Table 7 sits in §sec:rarefaction in the manuscript text, not §4.9, despite being
-grouped here.
+Purpose:
+- Concentration table: Gini coefficient, Pielou evenness, top-10 share, and P80 of the used-element
+  usage-frequency vectors, both among used elements and over the full schema (unused elements as zeros).
+- Singletons table (`tab:singletons`): number and share of used elements referenced in exactly one
+  unique query, and schema coverage with and without them.
 
-Run: `python3 KG-Usage-analysis/concentration_metrics.py` (Table 13),
-`python3 KG-Usage-analysis/bio2rdf_recompute_conformant.py` (Table 7's Bio2RDF rows)
+Run (from the repository root):
+```
+python KG-Usage-analysis/concentration_metrics.py
+python KG-Usage-analysis/singletons.py > analysis-results/concentration/table_singletons.txt
+```
 
 Input: `generated-usage-metadata/*_combined_schema_elements.csv`
 
-Output: `table12_concentration.txt` (console output, reproduces Table 13),
-`concentration_metrics.csv` (same data, machine-readable). Table 7's Wikidata rows have no
-dedicated script — they're a direct count of `TotalCount == 1` rows in the central
-combined_schema_elements files.
+Output:
+- `table12_concentration.txt`, `concentration_metrics.csv`: concentration table
+- `table_singletons.txt`: singletons table

@@ -1,5 +1,6 @@
 """Does ignoring the subproperties of wdt:P279 (subclass of) affect the Wikidata results?
-Reviewer 2 comment 2.1(iv); reported in manuscript Section 4.7.2 (final paragraph).
+Reviewer 2 comment 2.1(iv); reported in the last paragraph of the manuscript's class/value section
+(label sec:subproperty, inside sec:valuepos).
 
 Step 1 (dump): scan the 2017 dump for properties declared `wdt:P1647 wd:P279` (subproperty
   of subclass of) and collect the objects of wdt:P171 (parent taxon), the only one found.

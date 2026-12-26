@@ -2,7 +2,15 @@
 (2017 usage) and the supply ranking are fixed 'models'; uncertainty lives in the TEST demand
 sample (2018 distinct queries). We resample the distinct test queries with replacement (B=2000)
 and recompute coverage@k for each ranking, reporting 2.5/50/97.5 percentiles and the gap CI.
-Coverage@k = (reference-weighted) fraction of test class-type references whose type is in top-k."""
+Coverage@k = (reference-weighted) fraction of test class-type references whose type is in top-k.
+
+Both rankings use the same candidate list as wd_utility_ranking.py (review round 4, comment 13):
+the 103,355 classes of the 2017 schema (types_2017.txt), ordered by 2017 usage or by instance
+count, ties broken by QID. The point estimates therefore equal tab:utility.
+
+Run from the repository root (needs the three 2017 TRAIN logs and the 2018 int7 TEST log):
+  python KG-Usage-analysis/wd_utility_ci.py | tee analysis-results/wikidata-utility/wd_utility_ci.log
+Output: analysis-results/wikidata-utility/wd_utility_ci.csv"""
 import csv, gzip, sys, json, os, subprocess, tempfile, urllib.parse, importlib.util, bisect
 import numpy as np
 csv.field_size_limit(min(sys.maxsize, 2**31 - 1))  # Windows 32-bit C long overflow guard
@@ -48,15 +56,17 @@ trainsets=typesets(TRAIN)
 train={}
 for ts in trainsets:
     for t in ts: train[t]=train.get(t,0)+1
-usage_rank={t:i for i,(t,_) in enumerate(sorted(train.items(),key=lambda x:-x[1]))}
 supply={}
 for r in csv.DictReader(open("generated-usage-metadata/wikidata-supply/instances_per_class_2017.csv")):
     try: supply[r["class"]]=int(r["instances"])
     except: pass
-supply_rank={t:i for i,(t,_) in enumerate(sorted(supply.items(),key=lambda x:-x[1]))}
+SCHEMA=[l.strip() for l in open("generated-usage-metadata/wikidata-schema/types_2017.txt") if l.strip()]
+usage_rank={t:i for i,t in enumerate(sorted(SCHEMA,key=lambda k:(-train.get(k,0),k)))}
+supply_rank={t:i for i,t in enumerate(sorted(SCHEMA,key=lambda k:(-supply.get(k,0),k)))}
 
 testsets=typesets(TEST)
-print(f"test distinct queries with >=1 type: {len(testsets):,}",flush=True)
+print(f"test valid distinct queries: {len(testsets):,} "
+      f"({sum(1 for t in testsets if t):,} with >=1 type)",flush=True)
 # per-query: tot_i, and coverage contribution c_i(k) for each ranking and k
 INF=10**9
 def contrib(sets, rank):
@@ -69,6 +79,9 @@ def contrib(sets, rank):
 tot,Cu=contrib(testsets,usage_rank)
 _,Cs=contrib(testsets,supply_rank)
 N=len(testsets); rng=np.random.default_rng(20260612)
+print("point estimates (all test queries, should equal tab:utility):")
+for j,k in enumerate(KS):
+    print(f"  k={k:>4}: usage {100*Cu[:,j].sum()/tot.sum():.1f}%  supply {100*Cs[:,j].sum()/tot.sum():.1f}%")
 def boot(C):
     out=np.zeros((B,len(KS)))
     for b in range(B):
@@ -81,10 +94,10 @@ print(f"\n{'k':>5} | {'usage  (95% CI)':>26} | {'supply (95% CI)':>26} | {'gap (
 for j,k in enumerate(KS):
     u=pct(Bu,j); s=pct(Bs,j); g=np.percentile(Bu[:,j]-Bs[:,j],[2.5,50,97.5])
     print(f"{k:>5} | {u[1]:6.1f} [{u[0]:5.1f},{u[2]:5.1f}] | {s[1]:6.1f} [{s[0]:5.1f},{s[2]:5.1f}] | {g[1]:5.1f} [{g[0]:4.1f},{g[2]:4.1f}]")
-os.makedirs("out",exist_ok=True)
-with open("out/wd_utility_ci.csv","w",newline='') as f:
+OUTD="analysis-results/wikidata-utility"; os.makedirs(OUTD,exist_ok=True)
+with open(f"{OUTD}/wd_utility_ci.csv","w",newline='') as f:
     w=csv.writer(f); w.writerow(["k","usage_med","usage_lo","usage_hi","supply_med","supply_lo","supply_hi","gap_med","gap_lo","gap_hi"])
     for j,k in enumerate(KS):
         u=pct(Bu,j);s=pct(Bs,j);g=np.percentile(Bu[:,j]-Bs[:,j],[2.5,50,97.5])
         w.writerow([k,*[f"{x:.2f}" for x in (u[1],u[0],u[2],s[1],s[0],s[2],g[1],g[0],g[2])]])
-print("\nwrote out/wd_utility_ci.csv")
+print(f"\nwrote {OUTD}/wd_utility_ci.csv")

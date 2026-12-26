@@ -8,11 +8,17 @@ predicates, and (c) how many members of the most-popular core are new.
 
 Bio2RDF: Release 3 (mid-2014) added datasets/vocabulary over Release 2. We ask
 how much of the Release-3-added predicate vocabulary is queried, and its rank,
-in the 2019 log."""
+in the 2019 log.
+
+Input:  generated-usage-metadata/wikidata-schema/preds_{2017,2018}.txt,
+        generated-usage-metadata/Wikidata {robotic,organic}-int7 log2018_kg2018_combined_schema_elements.csv,
+        generated-usage-metadata/bio2rdf-schema-release{2,3}/, Bio2RDF log2019kg2024 file
+Output: console (saved as analysis-results/adoption/adoption_dynamics.txt)
+Run from the repository root: python KG-Usage-analysis/adoption_dynamics.py"""
 import csv, sys, os, re
 csv.field_size_limit(min(sys.maxsize, 2**31 - 1))  # Windows 32-bit C long overflow guard
 WDS = "generated-usage-metadata/wikidata-schema"
-PID = re.compile(r'^wdt:(P\d+)$')
+PID = re.compile(r'^(?:wdt:|http://www\.wikidata\.org/prop/direct/)(P\d+)$')
 
 def load_set(path): return set(open(path).read().split())
 
@@ -30,7 +36,8 @@ def rank_report(label, used_counts, new_set):
     """Rank all queried predicates by frequency; report where new ones land."""
     ranked = sorted(used_counts.items(), key=lambda x: -x[1])
     n = len(ranked)
-    rank_of = {p: i+1 for i, (p, _) in enumerate(ranked)}
+    # tied predicates share the highest rank of their group (1 + number with a higher count)
+    rank_of = {p: 1 + sum(1 for _, c2 in ranked if c2 > c) for p, c in ranked}
     new_queried = [p for p in new_set if p in used_counts]
     print(f"\n[{label}] {n:,} distinct predicates queried")
     print(f"  new predicates (introduced 2017->2018): {len(new_set):,}")
@@ -44,9 +51,10 @@ def rank_report(label, used_counts, new_set):
         ranks = sorted(rank_of[p] for p in new_queried)
         pct = [100*rank_of[p]/n for p in new_queried]
         med = sorted(pct)[len(pct)//2]
-        best_p, best_c = ranked[min(rank_of[p] for p in new_queried)-1]
+        best_p = min(new_queried, key=lambda p: (rank_of[p], p)); best_c = used_counts[best_p]
+        ties = sum(1 for _, c in ranked if c == best_c)
         print(f"  best-ranked new predicate: {best_p} at rank {min(ranks)}/{n} "
-              f"(count {best_c:,})")
+              f"(count {best_c:,}, shared by {ties} predicates)")
         print(f"  median rank-percentile of queried new predicates: {med:.1f}% "
               f"(100% = least queried)")
 
@@ -54,11 +62,16 @@ def wikidata():
     p17, p18 = load_set(f"{WDS}/preds_2017.txt"), load_set(f"{WDS}/preds_2018.txt")
     new = p18 - p17
     print(f"=== Wikidata predicate adoption ===")
+    maxp17 = max(int(p[1:]) for p in p17)
+    newer = {p for p in new if int(p[1:]) > maxp17}   # created after the 2017 dump (sequential IDs)
     print(f"predicates: 2017={len(p17):,}  2018={len(p18):,}  newly introduced={len(new):,}")
-    for lab, path in [("robotic-2018", "out/wd_robotic2018_used.csv"),
-                      ("organic-2018", "out/wd_organic2018_used.csv")]:
-        if os.path.exists(path):
-            rank_report(lab, load_pred_counts(path), new)
+    print(f"highest 2017 property P{maxp17}; candidates with a higher identifier: {len(newer)}")
+    G = "generated-usage-metadata"
+    for lab, path in [("robotic-int7 log2018_kg2018", f"{G}/Wikidata robotic-int7 log2018_kg2018_combined_schema_elements.csv"),
+                      ("organic-int7 log2018_kg2018", f"{G}/Wikidata organic-int7 log2018_kg2018_combined_schema_elements.csv")]:
+        counts = load_pred_counts(path)
+        rank_report(lab, counts, new)
+        rank_report(lab + ", higher-identifier subset", counts, newer)
 
 def bio2rdf():
     print(f"\n=== Bio2RDF Release-3 vocabulary adoption (2019 log) ===")

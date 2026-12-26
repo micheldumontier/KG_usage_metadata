@@ -18,14 +18,14 @@ G = "generated-usage-metadata"
 TSE_BIO_26, TSE_BIO_17 = 541, 395           # 2019/2013 Bio2RDF reference sets (canonical, Resource-excluded)
 TSE_WD_2017, TSE_WD_2018 = 104286, 98436    # types+preds per dump
 DATASETS = [
-    ("Bio2RDF All-2013",      f"{G}/Bio2RDF log2013kg2024_combined_schema_elements.csv",       TSE_BIO_17),
-    ("Bio2RDF All-2019",      f"{G}/Bio2RDF log2019kg2024_combined_schema_elements.csv",        TSE_BIO_26),
-    ("Bio2RDF robotic-2019",  f"{G}/Bio2RDF robotic log2019_kg2024_combined_schema_elements.csv", TSE_BIO_26),
-    ("Bio2RDF organic-2019",  f"{G}/Bio2RDF organic log2019KG2024_combined_schema_elements.csv", TSE_BIO_26),
-    ("Wikidata robotic-2017", f"{G}/Wikidata robotic log2017_kg2017_combined_schema_elements.csv", TSE_WD_2017),
-    ("Wikidata robotic-2018", f"{G}/Wikidata robotic log2018_kg2018_combined_schema_elements.csv", TSE_WD_2018),
-    ("Wikidata organic-2017", f"{G}/Wikidata log2017kg2017_combined_schema_elements.csv",        TSE_WD_2017),
-    ("Wikidata organic-2018", f"{G}/Wikidata log2017kg2018_combined_schema_elements.csv",        TSE_WD_2018),
+    ("Bio2RDF All log2013_kg2024",      f"{G}/Bio2RDF log2013kg2024_combined_schema_elements.csv",       TSE_BIO_17),
+    ("Bio2RDF All log2019_kg2024",      f"{G}/Bio2RDF log2019kg2024_combined_schema_elements.csv",        TSE_BIO_26),
+    ("Bio2RDF robotic log2019_kg2024",  f"{G}/Bio2RDF robotic log2019_kg2024_combined_schema_elements.csv", TSE_BIO_26),
+    ("Bio2RDF organic log2019_kg2024",  f"{G}/Bio2RDF organic log2019KG2024_combined_schema_elements.csv", TSE_BIO_26),
+    ("Wikidata robotic-int1 log2017_kg2017", f"{G}/Wikidata robotic-int1 log2017_kg2017_combined_schema_elements.csv", TSE_WD_2017),
+    ("Wikidata robotic-int7 log2018_kg2018", f"{G}/Wikidata robotic-int7 log2018_kg2018_combined_schema_elements.csv", TSE_WD_2018),
+    ("Wikidata organic-full log2017_kg2017", f"{G}/Wikidata organic-full log2017_kg2017_combined_schema_elements.csv",        TSE_WD_2017),
+    ("Wikidata organic-full log2017_kg2018", f"{G}/Wikidata organic-full log2017_kg2018_combined_schema_elements.csv",        TSE_WD_2018),
 ]
 
 def load_counts(path):
@@ -85,10 +85,10 @@ def main():
         for r in rows:
             w.writerow([r[0], r[1], r[2], r[3], f"{r[4]:.3f}", f"{r[5]:.3f}", f"{r[6]:.3f}",
                         f"{r[7]:.4f}", f"{r[8]:.3f}", f"{r[9]:.3f}"])
-    print(f"{'dataset':24} {'N_used':>7} {'TSE':>8} {'Gini':>6} {'J':>6} {'top10':>6} {'P80':>7} "
+    print(f"{'dataset':38} {'N_used':>7} {'TSE':>8} {'Gini':>6} {'J':>6} {'top10':>6} {'P80':>7} "
           f"{'Gini*':>6} {'J*':>6}   (* = full schema universe, incl. unused)")
     for label, n, tse, tot, g, j, t10, p, gf, jf in rows:
-        print(f"{label:24} {n:>7,} {tse:>8,} {g:>6.3f} {j:>6.3f} {t10:>6.3f} {100*p:>6.2f}% "
+        print(f"{label:38} {n:>7,} {tse:>8,} {g:>6.3f} {j:>6.3f} {t10:>6.3f} {100*p:>6.2f}% "
               f"{gf:>6.3f} {jf:>6.3f}")
     print("\n% LaTeX rows: dataset & N & Gini & J & top10\\% & P80\\% & Gini(full)")
     for label, n, tse, tot, g, j, t10, p, gf, jf in rows:

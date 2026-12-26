@@ -1,6 +1,6 @@
 # Wikidata: subproperties of `P279` (subclass of)
 
-**Purpose.** Checks whether identifying Wikidata classes through `wdt:P31`/`wdt:P279` only, without following the declared subproperties of `P279`, affects the results. Feeds the final paragraph of §4.7.2 (Validity of the extracted classes) and the reply to Reviewer 2, comment 2.1(iv).
+**Purpose.** Checks whether identifying Wikidata classes through `wdt:P31`/`wdt:P279` only, without following the declared subproperties of `P279`, affects the results. Feeds the last paragraph of the class/value section (`sec:subproperty`, inside `sec:valuepos`) and the reply to Reviewer 2, comment 2.1(iv).
 
 **Run.**
 ```

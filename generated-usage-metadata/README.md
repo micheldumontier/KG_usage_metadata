@@ -7,8 +7,22 @@ live in `analysis-results/`, not here. Superseded/unused material lives in `arch
 ## Central files (root-level `*_combined_schema_elements.csv` + `.ttl`)
 
 One row per referenced schema element (`Schema Element,TotalCount`), one file per
-log/KG-version pair (e.g. `Bio2RDF organic log2019KG2024_combined_schema_elements.csv`). The
-matching `.ttl` files are an RDF serialization of the same counts (produced by `csv-2-rdf.ipynb`).
+log/KG-version pair (e.g. `Bio2RDF organic log2019KG2024_combined_schema_elements.csv`).
+`TotalCount` is the number of unique queries that reference the element. The matching `.ttl`
+files are an RDF serialization of the same counts (produced by `csv-2-rdf.ipynb`).
+
+The six Wikidata files are named after the paper's datasets (`Wikidata <source>-<interval>
+log<year>_kg<year>`) and come from `KG-Usage-analysis/wd_coverage.py` (its
+`out/wd_<source>_used.csv`, with `wd:`/`wdt:` prefixes expanded to full IRIs):
+
+| File | `wd_coverage.py` mode |
+|---|---|
+| `Wikidata organic-full log2017_kg2017` | `allorganic2017` |
+| `Wikidata organic-full log2017_kg2018` | `allorganic2017` (counted against the 2018 schema) |
+| `Wikidata organic-int1 log2017_kg2017` | `organic2017` |
+| `Wikidata organic-int7 log2018_kg2018` | `organic2018` |
+| `Wikidata robotic-int1 log2017_kg2017` | `robotic2017` |
+| `Wikidata robotic-int7 log2018_kg2018` | `robotic2018` |
 
 ## Schema totals (Table 2)
 

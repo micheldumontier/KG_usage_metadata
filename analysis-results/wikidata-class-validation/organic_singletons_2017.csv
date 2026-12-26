@@ -1,0 +1,2024 @@
+class,label,support_from,has_p279_parent,metaclass_p31,p31
+Q1001011,Quercus velutina,instance,0,0,Q16521
+Q1010155,Ghat,instance,1,0,
+Q101362,Homo erectus,subclass,0,0,Q23038290
+Q101373,Homo habilis,instance,0,0,Q23038290
+Q101929,immunology,subclass,1,0,Q930752
+Q1020491,buffalo's milk-cheese,subclass,1,0,
+Q102231,rose,instance,0,0,Q506
+Q102500,chemical symbol,instance,1,0,
+Q1026962,digital humanities,instance,0,0,Q2465832
+Q10282,Pamplona,subclass,0,0,Q2074737 Q515
+Q1029430,child protection,subclass,0,0,Q7188
+Q103459,livestock,subclass,1,0,
+Q1038158,homiletics,instance,1,0,
+Q10384,geriatrics,subclass,0,0,Q930752
+Q1041205,Museum,instance,0,0,Q928830
+Q1041225,social network game,instance,1,0,
+Q104319,Seventh-day Adventist Church,instance,0,0,Q13414953 Q879146
+Q104541,aerosol,instance,0,0,
+Q1045481,filming location,instance,1,0,
+Q1048390,Aten asteroid,subclass,1,0,
+Q10513445,GPL-3.0,instance,0,0,Q7603
+Q10513450,GPL-2.0,instance,0,0,Q7603
+Q10513452,"GNU General Public License, version 1",instance,0,0,Q7603
+Q1052,rainbow,subclass,1,0,Q17042140
+Q105269,Grandmaster,instance,0,0,Q618779
+Q1053399,Ecolabel,instance,1,0,
+Q105434,hypochondriasis,subclass,1,0,Q12136
+Q1054799,President of Poland,subclass,1,0,Q294414 Q895526
+Q105513,bebop,subclass,1,0,Q188451
+Q105650,urology,subclass,0,0,Q930752
+Q1057174,silver,subclass,1,0,Q310948
+Q10571983,,instance,0,0,
+Q1058325,marine pollution,subclass,1,0,
+Q1060855,Victoria's Secret Fashion Show,instance,0,0,Q1153401
+Q1062083,billionaire,instance,1,0,
+Q1062332,frequent-flyer program,instance,1,0,
+Q10623719,height,subclass,0,0,Q208826
+Q1062396,cocoa solids,subclass,1,0,Q27643250
+Q10655178,Member of the Riksdag,subclass,1,0,Q4164871
+Q1067935,Laval University,subclass,0,0,Q3918
+Q10693,periodic table,subclass,1,0,Q24249534
+Q1069369,Hazardous waste,subclass,1,0,Q1132455 Q45701
+Q1070016,Persian name,instance,0,0,
+Q10713132,warning label,subclass,1,0,
+Q107184,cupric sulfate anhydrous,subclass,0,0,Q11173 Q189567
+Q1072091,Western Tatras,subclass,0,0,Q46831
+Q1072190,chicken nugget,subclass,0,0,Q27994917
+Q1073579,anti-submarine warfare,instance,1,0,
+Q1074173,question answering,instance,1,0,Q4485156 Q7397
+Q107429,peroxide,subclass,1,0,
+Q1074821,Young Earth creationism,instance,0,0,
+Q1075138,clothing sizes,subclass,1,0,
+Q1076664,matronymic,instance,1,0,
+Q1076693,Personally identifiable information,subclass,0,0,Q151885
+Q1077209,Wellness (medicine),instance,0,0,Q16832612
+Q10819807,Andrej Babiš,subclass,0,0,Q5
+Q10842936,rally driver,instance,1,0,Q28640
+Q1086618,civic list,instance,1,0,Q13406463
+Q10866633,speed skater,subclass,1,0,Q12737077
+Q10871684,electronic health record,instance,0,0,Q3751111
+Q10916362,dizziness,subclass,1,0,Q169872
+Q1094707,Clafoutis,instance,0,0,
+Q10956917,casting,subclass,0,0,
+Q10988133,cow milk,subclass,1,0,
+Q11006,Glycine max,subclass,0,0,Q16521
+Q110176,circumscribed circle,subclass,1,0,
+Q1106,xenon,subclass,1,0,Q11344 Q11432
+Q1109562,Collier's Encyclopedia,instance,0,0,
+Q11127777,administrative regency of Indonesia,instance,1,0,
+Q1113289,Sport touring motorcycle,instance,1,0,
+Q11146,Maastricht Treaty,instance,0,0,Q131569
+Q1115162,Venue,instance,0,0,
+Q11165,inorganic chemistry,subclass,1,0,
+Q11184,Julian calendar,instance,0,0,Q210953
+Q11188,world population,subclass,1,0,Q33829
+Q11190742,brown sugar,subclass,1,0,
+Q11196560,Date of Birth,instance,0,0,Q4167410
+Q1121,actinium,subclass,1,0,Q11344
+Q11223800,IBM 3790,subclass,1,0,
+Q1123431,Ordre de la Libération,subclass,1,0,Q193622
+Q1123613,Schuko,subclass,1,0,
+Q1124833,free-ranging dog,subclass,1,0,
+Q1125239,,subclass,1,0,Q43229
+Q1126331,Epizootic,instance,0,0,Q9190427
+Q11279677,Special Self-governing Province of South Korea,instance,1,0,
+Q1130252,director of sports,subclass,1,0,Q28640
+Q11303721,golfer,subclass,1,0,Q12737077 Q28640
+Q1131303,loam,subclass,1,0,Q1069 Q10926413 Q1620838 Q863583
+Q11313106,Sports Event,instance,0,0,Q4830453
+Q1131635,Pain scale,instance,1,0,
+Q1132127,hip hop,subclass,0,0,Q13584036 Q264965
+Q1132962,MS 760 Paris,subclass,1,0,Q15056995
+Q1134348,volumetric flow rate,subclass,1,0,Q107715
+Q1135306,Trusts and estates,subclass,1,0,
+Q1136352,naval architecture,subclass,1,0,
+Q1137429,List of vacuum tube computers,instance,0,0,Q13406463
+Q1137554,NP-hard,instance,1,0,Q908207
+Q1140333,fingerstyle guitar,subclass,0,0,
+Q11411,backgammon,subclass,1,0,
+Q11418,weak interaction,subclass,0,0,Q104934
+Q1142282,cryptographic file system,instance,1,0,Q174989
+Q1143132,roguelike,instance,1,0,Q659563
+Q1143267,Humanitarian intervention,instance,0,0,
+Q1143358,shortstop,instance,0,0,Q1151733
+Q114409,Turtle,subclass,1,0,Q235557
+Q1144339,Pixie,subclass,1,0,
+Q114466,mixed martial arts,subclass,1,0,Q31629
+Q11452,general relativity,subclass,0,0,Q3239681 Q4162444
+Q1146195,custom car,subclass,0,0,
+Q1146335,teen film,subclass,1,0,Q201658
+Q1146354,fashion photography,subclass,1,0,Q3100808
+Q1147337,sit-in,instance,1,0,
+Q1148722,holocaust,subclass,1,0,
+Q1148872,impressionist,subclass,1,0,Q2207288 Q28640
+Q1151241,German-speaking Europe,instance,0,0,
+Q1152150,DC Universe,subclass,0,0,Q559618
+Q1153171,decompression illness,instance,1,0,
+Q1154336,rock climbing,instance,1,0,
+Q1154971,over-the-counter drug,instance,1,0,Q26715005
+Q1155605,upper class,subclass,1,0,
+Q1155838,correspondent,subclass,1,0,Q28640
+Q1156766,Japanese American,instance,1,0,Q41710
+Q11570991,,instance,1,0,
+Q11573,metre,instance,0,0,Q1978718 Q223662
+Q11575,Zea mays,subclass,0,0,Q16521 Q213907
+Q11627066,West Nile fever,subclass,1,0,Q12136
+Q11642516,,instance,0,0,
+Q1165204,MongoDB,instance,0,0,Q1235236 Q176165 Q341 Q82231
+Q11682254,dirty war,instance,1,0,
+Q1168287,interventio,instance,1,0,
+Q11696,President of the United States of America,subclass,1,0,Q294414 Q895526
+Q11699,Vice President of the United States,subclass,1,0,Q294414
+Q117191,Cree,instance,1,0,Q41710
+Q1173,Burgundy,subclass,0,0,Q22670030
+Q11764,Iron Age,subclass,0,0,Q15401633
+Q11774156,memoirist,subclass,1,0,Q12737077
+Q1185804,affective computing,subclass,0,0,
+Q1189777,shaving soap,subclass,1,0,
+Q1190910,facial makeup,instance,1,0,
+Q1191504,star,subclass,1,0,
+Q11921506,grandson,subclass,1,0,Q171318
+Q1194369,first ascent,instance,1,0,
+Q1194379,volcanic belt,instance,1,0,
+Q11946202,butterfly,instance,1,0,Q502895
+Q12013238,ophthalmologist,subclass,1,0,Q28640
+Q12014207,trekking,subclass,1,0,
+Q12051488,populated place in Ukraine,subclass,1,0,Q486972
+Q12058044,,instance,0,0,
+Q1207969,diabetology,instance,0,0,Q930752
+Q12090,cholera,subclass,1,0,Q12136
+Q1209831,Floating island,subclass,0,0,
+Q12106,Triticum,instance,0,0,Q16521
+Q1210980,sponge,subclass,1,0,
+Q1211297,pickled cucumber,subclass,1,0,Q746549
+Q121221,budgerigar,instance,0,0,Q16521
+Q12125,common cold,subclass,1,0,Q12136
+Q1215,straight edge,subclass,1,0,Q13584036 Q264965
+Q121572,Literal,instance,0,0,Q40056
+Q12199,acquired immunodeficiency syndrome,subclass,1,0,Q12136
+Q122100,Continuation War,instance,0,0,Q198
+Q122166,Roman equestrian order,subclass,1,0,Q657326
+Q12223,Kurdish people,subclass,0,0,Q41710
+Q12225,Murcia,instance,0,0,Q2074737 Q515
+Q1226651,wafer,subclass,1,0,
+Q12301128,subsidized housing,instance,0,0,
+Q12313595,collaborative real-time editor,instance,1,0,Q4485156
+Q12337,corkscrew,subclass,1,0,
+Q123414,stress,subclass,1,0,
+Q123509,extinction,subclass,1,0,
+Q1235185,Imperial cult of ancient Rome,instance,1,0,Q1307214
+Q1235196,documentation science,subclass,1,0,
+Q12406482,humorist,subclass,1,0,Q28640
+Q1240821,Spike and Suzy,subclass,0,0,Q14406742
+Q124100,bodybuilding,subclass,1,0,Q31629
+Q1243246,,instance,0,0,
+Q12433056,vigilarium,instance,1,0,Q2065736 Q947103
+Q124441,washing machine,instance,1,0,
+Q124604,portal hypertension,subclass,1,0,Q12136
+Q12562,Protestant Reformation,subclass,0,0,Q2337967
+Q1257361,alternative currency,subclass,1,0,
+Q1262630,,instance,1,0,
+Q1266,darmstadtium,subclass,1,0,Q11344
+Q1267017,Brief reactive psychosis,instance,1,0,Q170082
+Q12716860,methanol poisoning,instance,1,0,
+Q127216,Bald Eagle,instance,0,0,Q16521
+Q1273217,email address,subclass,1,0,
+Q1278294,List of municipalities of Portugal,instance,0,0,Q13406463
+Q1278383,Government of Croatia,instance,1,0,Q35798
+Q128001,tapir,instance,0,0,Q16521
+Q1290616,epidemic typhus,subclass,1,0,Q12136
+Q1292103,connectome,instance,1,0,
+Q1294557,Makam,instance,0,0,
+Q12961474,anarchist,instance,1,0,Q12737077
+Q130135,Atlas Mountains,instance,0,0,Q46831
+Q1304193,vertex,subclass,1,0,
+Q1304270,combination therapy,subclass,0,0,Q179661
+Q1307,oganesson,subclass,1,0,Q11344
+Q1307492,embedded database,instance,1,0,
+Q130948,Plasmodium,instance,0,0,Q16521
+Q13100823,quality of life,subclass,0,0,
+Q1311896,German railway signalling,instance,1,0,
+Q1312,spring,subclass,1,0,Q24384
+Q131201,sustainable development,subclass,0,0,
+Q131303,Hello world program,instance,1,0,
+Q1314,autumn,instance,1,0,Q24384
+Q1314879,Processor,subclass,0,0,Q4167410
+Q13158,Fragaria ×ananassa,instance,0,0,Q16521
+Q13167641,Bruchidae,subclass,0,0,Q16521
+Q131683,embryology,subclass,0,0,Q2465832
+Q131748,culinary mustard,subclass,1,0,
+Q131749,anorexia nervosa,subclass,1,0,Q12136
+Q131774,adolescence,subclass,1,0,Q185836 Q26705556
+Q1318558,,instance,0,0,
+Q13196750,left,subclass,0,0,Q14565197 Q18340392
+Q1321523,criticality accident,instance,1,0,
+Q13217555,background,subclass,1,0,
+Q13217683,United States Senator,subclass,1,0,Q4164871
+Q13219587,figure skater,subclass,1,0,Q28640
+Q13219637,cellist,instance,1,0,Q28640
+Q13222088,pomegranate,instance,1,0,
+Q132265,Theravada,subclass,0,0,Q13414953
+Q1323565,Transformers,subclass,0,0,Q196600
+Q13253,chocolate milk,subclass,1,0,
+Q1325447,non-fiction novel,subclass,1,0,Q223393
+Q13258,Synesthezia,subclass,0,0,Q20202269
+Q13261,hot chocolate,instance,1,0,
+Q1327461,machine-readable dictionary,subclass,1,0,
+Q132783,Hermitage Museum,subclass,0,0,Q207694 Q28737012
+Q132814,evaporation,subclass,1,0,Q185357
+Q132987,anthropomorphism,instance,0,0,Q673661
+Q133087,gout,subclass,1,0,Q12136
+Q133139,electromagnetic spectrum,subclass,1,0,Q4925178
+Q133153,ISO 3166–2:2013: Codes for the representation of names of countries and their subdivisions—Part 2: Country subdivision code,subclass,0,0,Q15087423
+Q1331972,Domestic robot,instance,1,0,
+Q13357594,obsolete taxon,instance,0,0,Q8269924
+Q1335818,supranational organisation,instance,1,0,Q1307214
+Q1338119,Freiherr,instance,0,0,Q355567
+Q133862,BitTorrent,instance,1,0,Q15836568
+Q1339474,maternal death,subclass,1,0,Q1931388
+Q134,bishop,instance,1,0,
+Q13403037,Period of appanages,instance,1,0,
+Q13409536,pantomime,instance,1,0,Q15850590
+Q134121,Namur,subclass,0,0,Q15273785 Q493522 Q515
+Q1341445,,instance,0,0,
+Q134152,pain de mie,subclass,1,0,Q2095
+Q13416354,mineralogist,subclass,1,0,Q28640
+Q134172,Solanaceae,instance,0,0,Q16521
+Q13423964,names of Japan,instance,0,0,
+Q134293,dharma,instance,0,0,Q23847174
+Q134479,Croatia national football team,instance,0,0,Q6979593
+Q1348085,Human interface device,subclass,1,0,Q734470
+Q135,pawn,instance,1,0,
+Q135005,phishing,subclass,0,0,Q4071928
+Q1350181,shire of Scotland,subclass,1,0,
+Q1350189,egyptologist,subclass,1,0,Q2468727 Q28640
+Q13554450,dairy industry,subclass,1,0,Q268592
+Q13561328,surfer,subclass,1,0,Q12737077
+Q1358,Arachnida,instance,0,0,Q16521
+Q13582652,civil engineer,subclass,1,0,Q28640
+Q1359006,garlic bread,subclass,1,0,Q7802
+Q1361583,Goof,instance,0,0,
+Q136208,ZIP code,instance,1,0,Q37447
+Q1362364,maiden flight,instance,1,0,
+Q1363,Tripura,instance,0,0,Q13390680
+Q13638192,obstetrician,subclass,1,0,Q28640
+Q1366544,beached whale,instance,0,0,
+Q1368409,breeder,subclass,1,0,Q28640
+Q1371378,ethnologist,subclass,1,0,Q28640
+Q1375,Dungeons & Dragons,subclass,0,0,Q1643932
+Q13878858,,subclass,1,0,
+Q1391175,university of applied sciences and arts library,instance,1,0,
+Q13925462,settlement of the Americas,subclass,0,0,
+Q1392674,sriracha sauce,instance,1,0,
+Q1393324,Rai Open,instance,1,0,
+Q1394988,Satellite camera,instance,1,0,Q1183543
+Q1395034,new product development,subclass,0,0,Q151885
+Q13968659,District courts of Russia,instance,0,0,
+Q1397,Ohio,instance,0,0,Q35657
+Q1400612,art forgery,subclass,1,0,
+Q14018439,Man and the Biosphere Programme,instance,0,0,
+Q1402078,Warsaw Uprising,subclass,0,0,Q1323212
+Q1404066,cat coat,instance,0,0,
+Q1406985,,instance,1,0,
+Q14076,condom,subclass,1,0,
+Q1412364,Unité d'Habitation Building Style,instance,1,0,
+Q1415090,film score composer,subclass,1,0,Q4220920
+Q1416414,cabal,instance,1,0,
+Q1418791,drug discovery,subclass,0,0,
+Q1425557,vampire literature,subclass,1,0,Q223393
+Q1426,Roger Federer,subclass,0,0,Q5
+Q1426058,corporate communication,subclass,1,0,
+Q1428637,spoken word,subclass,1,0,
+Q1431327,Pub rock,subclass,0,0,Q188451
+Q14320759,São Paulo Challenger de Tênis,instance,1,0,
+Q1432810,clothes line,instance,1,0,
+Q14328596,cabbage,subclass,1,0,Q502895
+Q14335540,Template:Infobox fictional planet,subclass,0,0,Q19887878
+Q1433693,Whip,subclass,0,0,
+Q14352329,Sipho Otte & Perez-Gelabert (2009) non Mörch (1852),instance,0,0,Q1390 Q17276484
+Q1438124,Framework Programmes for Research and Technological Development,subclass,0,0,
+Q1442756,AEGON GB Pro–Series Bath,instance,1,0,
+Q1447266,Envigado,instance,0,0,Q2555896
+Q145167,follicetum,instance,1,0,Q28149961
+Q14524467,,instance,0,0,
+Q1454940,Military volunteer,subclass,1,0,
+Q14554991,Alliaceae,instance,0,0,Q1040689 Q16521
+Q14561,Wayland,instance,0,0,Q15077416
+Q14565199,right,subclass,0,0,Q14565197
+Q14579,Linux kernel,instance,1,0,Q506883 Q9135 Q9662
+Q1460232,virulence,subclass,0,0,
+Q146078,accusative case,subclass,0,0,Q128234
+Q146233,genitive case,instance,0,0,Q128234
+Q146368,Polyvinyl chloride,subclass,0,0,Q81163
+Q146555,Solanum,subclass,0,0,Q16521
+Q1469686,perpetual war,instance,1,0,
+Q1472016,General medical examination,instance,0,0,Q1355298
+Q1472271,pastorale,instance,1,0,Q188451
+Q1474116,top-level category,instance,0,0,Q1366302
+Q1477760,charging station,instance,0,0,
+Q1478408,association football national coach,instance,1,0,Q28640
+Q14817959,transcription factor TFIID complex,subclass,1,0,Q5058355
+Q14818020,"DNA damage response, signal transduction by p53 class mediator resulting in cell cycle arrest",instance,1,0,Q2996394
+Q1482145,Helpline,instance,0,0,Q4390239
+Q1482312,synchronized skating,subclass,1,0,
+Q1484503,herding,instance,1,0,
+Q14850694,Member of National Assembly of South Korea,subclass,1,0,Q4164871
+Q14859561,sensory perception of light stimulus,subclass,1,0,Q2996394
+Q1487455,graphical user interface builder,instance,1,0,Q28530532
+Q14886050,terrorist,subclass,1,0,
+Q14905642,acute inflammatory response to antigenic stimulus,subclass,1,0,Q2996394
+Q1494322,legal services,instance,1,0,
+Q14944328,example,instance,0,0,Q151885
+Q1497658,memory sport,instance,1,0,Q31629
+Q1501585,Iranian architecture,subclass,0,0,Q13406463
+Q1502787,Iconclass,subclass,0,0,Q5962346
+Q1503302,geographic object,subclass,1,0,Q21550639
+Q15069684,WCT Finals,instance,0,0,
+Q1509910,list of culinary herbs and spices,instance,1,0,Q13406463
+Q151,Wiktionary,subclass,0,0,Q14827288 Q15633582 Q23622
+Q15117302,volleyball player,subclass,1,0,Q28640
+Q15117395,track cyclist,subclass,1,0,Q28640
+Q1513879,Natural language generation,subclass,1,0,
+Q1515058,island arc,instance,1,0,
+Q1515757,jump blues,subclass,0,0,Q188451
+Q1517186,history of Czechoslovakia,instance,0,0,Q17524420
+Q1517781,shrimp,instance,1,0,Q502895
+Q151860,Siege of Leningrad,instance,0,0,Q188055
+Q1519864,sung poetry,instance,1,0,Q188451
+Q152088,french fries,subclass,1,0,Q18679117 Q81799
+Q15267437,cast,subclass,0,0,
+Q152951,lieutenant general,subclass,1,0,Q56019
+Q153,ethanol,instance,1,0,Q11173 Q12140 Q21009055 Q27949287
+Q153071,Polka,instance,1,0,Q188451
+Q153126,part,subclass,0,0,Q327496
+Q153307,MiG-19,subclass,1,0,Q15056993
+Q1536423,Tower crane,subclass,1,0,
+Q153697,coffee bean,subclass,1,0,
+Q1538791,Gotham Awards,instance,1,0,
+Q1542314,sightseeing,instance,0,0,
+Q1542861,indoor rower,subclass,0,0,Q768186
+Q1543615,gratis,subclass,0,0,Q151885
+Q1544011,Pathé,instance,0,0,Q1762059 Q20679540 Q375336
+Q1544612,World Cup,instance,1,0,
+Q1545022,aftershave,subclass,1,0,
+Q1545323,Mr. Blue Sky,instance,0,0,Q134556
+Q154607,Warsaw Ghetto,instance,0,0,Q152018 Q2583015
+Q1548030,bell pepper,subclass,1,0,Q2095
+Q154882,Legionnaires' disease,subclass,1,0,Q12136
+Q1549382,asymptomatic carrier,subclass,1,0,Q2057971
+Q154958,Nickelodeon,subclass,0,0,Q1254874
+Q155223,National Basketball Association,instance,0,0,Q15986354
+Q15548044,application launcher,subclass,1,0,Q28530532 Q4485156
+Q15548082,industrial software,subclass,1,0,Q28530532
+Q15563228,system administration,subclass,1,0,
+Q15580,Northern Catalonia,instance,0,0,Q82794
+Q1558681,interval training,subclass,0,0,
+Q155925,saliva,instance,1,0,
+Q15629245,lizard,instance,1,0,Q502895
+Q15631401,Fellow of the Royal Society,instance,0,0,Q9200127
+Q156332,Urticaceae,instance,0,0,Q16521
+Q156354,Coffea,subclass,0,0,Q16521
+Q15654425,electronic toy,subclass,1,0,
+Q156669,Ebenaceae,instance,0,0,Q16521
+Q156705,INSEE code,subclass,0,0,Q6545185
+Q1567371,HD media player,subclass,0,0,
+Q1569495,lecturer,subclass,1,0,Q12737077 Q28640
+Q15695,Salamanca,instance,0,0,Q2074737 Q515
+Q157033,Goethe-Institut,instance,0,0,Q5193377
+Q157069,Campanula,subclass,0,0,Q16521
+Q15709480,computational biologist,subclass,1,0,Q28640
+Q157115,Primulaceae,instance,0,0,Q16521
+Q157139,Baltic Germans,subclass,0,0,Q41710
+Q157214,Araucaria,instance,0,0,Q16521
+Q1572204,,instance,1,0,
+Q15727645,transit camp,instance,1,0,
+Q1575,Internet Explorer,instance,0,0,Q218616 Q498267 Q6368
+Q1575637,Hankel matrix,subclass,1,0,
+Q1576430,Bandwidth,subclass,0,0,
+Q15787,HIV,subclass,0,0,Q16521
+Q158075,Gutenberg Bible,instance,0,0,Q216665 Q3331189
+Q1585015,UK hard house,subclass,1,0,Q188451
+Q15852766,publication,instance,1,0,
+Q15855449,stage magician,subclass,1,0,Q28640
+Q158607,marine art,subclass,1,0,Q16743958 Q3100808
+Q1587903,human science,subclass,1,0,
+Q1587937,Horchata,instance,0,0,
+Q158797,military engineering,instance,1,0,
+Q1588,Louisiana,instance,0,0,Q35657
+Q15895907,administrative territorial entity of the Achaemenid Empire,subclass,1,0,
+Q15905320,Talking Tom and Friends,subclass,0,0,Q196600
+Q159273,Arequipa,instance,0,0,Q1549591 Q486972 Q5119
+Q159304,Turrón,instance,1,0,
+Q159385,geopolitics,subclass,0,0,
+Q15958642,political writer,subclass,1,0,Q28640
+Q15964890,member of the House of Commons of Canada,subclass,1,0,Q4164871
+Q15976092,artificial intelligence researcher,subclass,1,0,Q28640
+Q159766,Dutch East India Company,subclass,0,0,Q162157 Q4830453
+Q15981151,jazz musician,subclass,1,0,Q28640
+Q15991187,grammarian,subclass,1,0,Q28640
+Q160,Cetacea,subclass,0,0,Q16521
+Q160082,Man Booker Prize,subclass,0,0,Q378427
+Q16012028,legal scholar,subclass,1,0,Q15987302
+Q160169,dacha,instance,1,0,
+Q16023726,,instance,0,0,
+Q16029547,biathlete,subclass,1,0,Q28640
+Q160525,pretzel,subclass,1,0,Q1807598
+Q16058933,video game addiction,instance,1,0,
+Q160590,utilitarianism,subclass,0,0,Q17737 Q9465
+Q16061881,"Dutch general election, 2017",subclass,0,0,Q14509381
+Q160826,Sweden national football team,instance,0,0,Q6979593
+Q160894,Spaniards,subclass,0,0,Q231002 Q41710
+Q16114456,Q,instance,0,0,Q154015
+Q161157,password,subclass,1,0,
+Q161254,angular momentum,subclass,1,0,Q621476 Q643669
+Q161426,Oryza sativa,instance,0,0,Q16521
+Q161437,ophthalmology,subclass,0,0,Q930752
+Q1617,Urdu,subclass,1,0,Q34770
+Q161733,criminology,subclass,1,0,Q1047113
+Q1617747,High Court of Justice,instance,0,0,Q2577005
+Q16181672,special autonomous city in South Korea,instance,1,0,
+Q161936,Death,instance,0,0,Q207174
+Q162032,List,instance,0,0,Q4167410
+Q162324,International Style,subclass,1,0,Q32880
+Q1625990,Website builder,instance,1,0,
+Q16266743,,subclass,1,0,
+Q1628520,Saṃskāra,instance,1,0,
+Q1629605,legionary,subclass,1,0,
+Q16323594,Fyen Rundt,instance,1,0,Q15091377
+Q16323932,cosmetologist,subclass,0,0,Q28640
+Q16346,speech synthesis,instance,1,0,
+Q163534,Austria national football team,instance,0,0,Q6979593
+Q163547,Republic of Ireland national football team,instance,0,0,Q6979593
+Q163700,Legion of Honour,subclass,0,0,Q11796413 Q193622
+Q1637030,food science,subclass,0,0,Q28797
+Q163775,medieval music,instance,1,0,
+Q1639239,hatter,subclass,1,0,Q28640
+Q163943,Druze,subclass,0,0,Q11197007 Q41710
+Q164,square,subclass,1,0,
+Q1640995,polar exploration,instance,1,0,
+Q1641413,Job scheduler,instance,1,0,
+Q164160,twilight,subclass,0,0,
+Q16419151,surnames in Iceland,instance,1,0,
+Q164236,war correspondent,subclass,1,0,Q28640
+Q164509,omnivore,subclass,1,0,
+Q164597,left-wing,subclass,0,0,Q28819924
+Q164654,vaginal intercourse,subclass,1,0,
+Q1647099,Sindar,subclass,1,0,Q17412916
+Q1649,Oklahoma,instance,0,0,Q35657
+Q16502,world,subclass,1,0,Q151885
+Q16509192,Layer (general),instance,0,0,Q151885
+Q16513015,order,subclass,1,0,
+Q165141,Swiss national football team,instance,0,0,Q6979593
+Q1651704,logical disjunction,subclass,0,0,Q211790 Q942353
+Q1652093,date,subclass,1,0,
+Q16534385,budokan,instance,1,0,
+Q1654545,Open Prévadiès Saint–Brieuc,instance,1,0,
+Q165498,Schrödinger equation,subclass,1,0,
+Q16556694,member of the Lok Sabha,subclass,1,0,Q4164871
+Q165580,Anabaptist,subclass,0,0,Q879146
+Q16562419,political entity,subclass,1,0,
+Q1658784,illegal prime,instance,1,0,
+Q165947,hunger,subclass,0,0,Q309252
+Q166005,xenophobia,instance,0,0,Q175854
+Q166196,Poland national football team,instance,0,0,Q6979593
+Q16641,American Samoa,subclass,0,0,Q1048835 Q783733
+Q16659581,tin mine,instance,1,0,
+Q1666934,International Standard Industrial Classification,subclass,0,0,Q2976602
+Q16669556,short loss of consciousness and muscle strength,subclass,1,0,
+Q166776,Belgium national football team,instance,0,0,Q6979593
+Q1668020,Internet fraud,subclass,1,0,
+Q1668313,Knowledge commons,subclass,0,0,
+Q16688760,,instance,0,0,
+Q1672817,Government of Ireland,instance,1,0,Q7188
+Q16742203,planetary scientist,subclass,1,0,Q28640
+Q16744266,member of the National Assembly of South Africa,subclass,1,0,Q4164871
+Q167633,clog,subclass,1,0,
+Q16773055,object aggregation,subclass,1,0,
+Q168397,Romania national football team,instance,0,0,Q6979593
+Q16861595,Town Municipal Council,instance,1,0,
+Q1693153,UCI Women's Road World Rankings,instance,0,0,
+Q16938807,backwards,subclass,0,0,Q14565197
+Q16945583,Surf Life Saving Club,instance,0,0,
+Q16980934,Fish and chip shop,instance,1,0,
+Q169955,Katepano,subclass,0,0,Q4164871
+Q1699802,Triodion,instance,0,0,
+Q17005145,Runaway train,instance,1,0,
+Q17012,Guadeloupe,instance,0,0,Q202216 Q36784
+Q170168,Reichsmarschall,subclass,1,0,Q56019
+Q17023954,Portrait of Dr. Gachet,subclass,0,0,Q15727816
+Q170403,Ukraine national football team,instance,0,0,Q6979593
+Q17047615,Monument of National Importance,instance,1,0,
+Q170519,virtual reality,subclass,0,0,
+Q170538,virginity,instance,0,0,Q11424100
+Q170561,Hungary national football team,instance,0,0,Q6979593
+Q17067486,Gemeinde,instance,1,0,
+Q17074273,Viral cardiomyopathy,subclass,1,0,Q12136
+Q17079481,scholarly method,subclass,0,0,
+Q17081746,Regional Indicator Symbol,subclass,0,0,
+Q1708232,medallist,subclass,1,0,Q2207288
+Q17089653,Feminist art movement,instance,0,0,Q968159
+Q170907,biological weapon,instance,1,0,
+Q171076,biogas,subclass,1,0,
+Q171171,dermatology,subclass,0,0,Q930752
+Q17122854,green,subclass,0,0,Q23786
+Q17125263,YouTuber,instance,1,0,Q12737077
+Q17138180,Edge (general),instance,1,0,
+Q17152858,semiconductor package,subclass,1,0,
+Q17170,Trilobita,instance,0,0,Q23038290
+Q172067,hentai,subclass,1,0,
+Q17240258,Administrative,instance,1,0,
+Q172742,Nintendo Entertainment System,subclass,0,0,Q8076
+Q1727928,level,subclass,1,0,
+Q1729125,Carditis,subclass,1,0,
+Q1730207,,instance,0,0,
+Q17306849,Baked milk,subclass,1,0,
+Q173242,woodcut technique,subclass,1,0,Q11177771
+Q1734562,Dealer,subclass,0,0,
+Q173756,Apocynaceae,instance,0,0,Q16521
+Q173782,Art Deco,subclass,0,0,Q968159
+Q17378201,corporal,subclass,1,0,Q56019
+Q1737943,stretcher bars,subclass,0,0,Q3300034
+Q173853,quaternion,subclass,1,0,Q1231309 Q125977 Q1999917 Q2835957 Q744960 Q806066
+Q174512,Slovakia national football team,instance,0,0,Q6979593
+Q1748406,roller hockey,instance,1,0,Q877517
+Q17486376,sport shooter,subclass,1,0,Q28640 Q47728
+Q174876,breastfeeding,subclass,1,0,Q1914636
+Q175026,object,subclass,0,0,Q575882
+Q175111,hanging,subclass,1,0,Q15169167 Q1931388
+Q1751685,Solution set,subclass,0,0,Q246672 Q536351
+Q1751819,RDF Schema,instance,0,0,Q1941921
+Q1752350,summary execution,subclass,1,0,
+Q175240,vizier,subclass,0,0,Q4164871
+Q175249,hoplite,subclass,1,0,Q16335296
+Q1754817,grain milk,subclass,1,0,
+Q17586656,Wikidata:Property proposal,subclass,0,0,Q14204246 Q21281405
+Q17592486,member of the Parliament of Finland,subclass,1,0,Q4164871
+Q1763371,shotgun shell,instance,1,0,
+Q176503,femur,instance,1,0,Q265868
+Q17651228,kidney infection,subclass,1,0,
+Q1765681,Virginia Slims of Pennsylvania,instance,1,0,
+Q1766027,Tennis Napoli Cup,instance,1,0,Q13219666
+Q1769698,elections in Norway,subclass,1,0,
+Q177166,king cake,subclass,1,0,Q2095
+Q177254,hyperopia,subclass,1,0,Q12136
+Q1773840,provenance,subclass,0,0,
+Q1777448,hardcore pornography,instance,1,0,
+Q1777803,coalgebra,subclass,1,0,
+Q177836,potassium nitrate,instance,0,0,Q107968 Q11173 Q182168
+Q178079,meritocracy,subclass,1,0,Q19944802
+Q1781198,agronomist,subclass,1,0,Q28640
+Q178143,ketchup,subclass,1,0,Q178359
+Q178194,cystic fibrosis,subclass,1,0,Q12136
+Q1782082,demonic possession,subclass,1,0,
+Q178249,Pteridophyta,instance,0,0,Q16521
+Q1782584,cultural industry,subclass,0,0,Q268592
+Q178473,Hero of the Soviet Union,subclass,1,0,Q18328097 Q3320743 Q5742644
+Q178521,cowboy,subclass,1,0,Q28640
+Q178671,Theosophy,subclass,0,0,Q131505
+Q178816,barista,subclass,1,0,Q28640
+Q1788216,Desktop virtualization,instance,0,0,
+Q1788995,,subclass,0,0,
+Q179098,parapsychology,subclass,0,0,Q483677
+Q179111,Social Democratic Party of Austria,subclass,0,0,Q7278
+Q179161,Russian literature,subclass,1,0,
+Q179232,interior design,subclass,1,0,Q969040
+Q179465,Polyphony,subclass,0,0,Q20202269
+Q1796670,private law corporation,subclass,1,0,
+Q179671,nation state,instance,1,0,Q2325086
+Q1796966,grandstand,instance,1,0,
+Q179731,sodium bicarbonate,subclass,0,0,Q11173 Q12140
+Q179959,Strigops habroptilus,instance,0,0,Q16521
+Q180072,Billboard Hot 100,subclass,0,0,Q373899
+Q18067639,member of the Chamber of Deputies of Chile,subclass,1,0,Q4164871
+Q180825,FIFA World Rankings,instance,0,0,Q2558591
+Q180857,Wales national football team,instance,0,0,Q6979593
+Q181136,DL-glutamic acid,instance,1,0,Q11173 Q898745
+Q18115751,Fernando,instance,0,0,Q12308941
+Q181291,Death Eater,subclass,1,0,Q4335750
+Q181365,dot product,subclass,1,0,
+Q18175789,fall of regime,instance,1,0,
+Q181784,human trafficking,subclass,1,0,
+Q1820061,leotard,subclass,1,0,
+Q1822655,Worldbuilding,subclass,0,0,
+Q182339,Turkish delight,subclass,1,0,Q477248
+Q1823479,lighting designer,subclass,1,0,Q28640
+Q1824509,Spanish missions in California,instance,0,0,Q1564373 Q16970
+Q1827102,religious war,instance,1,0,
+Q183011,arginine vasopressin,subclass,0,0,Q12140 Q679692
+Q18327335,Member of the Abgeordnetenhaus of Berlin,subclass,1,0,Q4164871
+Q183318,dictator,subclass,0,0,Q4164871
+Q18338317,vegetarian,subclass,1,0,
+Q18340294,,instance,1,0,
+Q183504,indie rock,subclass,1,0,Q188451
+Q18356450,Unidentified decedent,instance,0,0,
+Q18358548,Vegetation type,instance,0,0,
+Q183599,halva,instance,1,0,Q477248 Q5159627
+Q18362,theoretical physics,subclass,1,0,
+Q18363639,monument of local significance,instance,1,0,
+Q18384454,King of France,subclass,1,0,Q5737899
+Q183945,record producer,instance,1,0,Q28640
+Q18412581,,instance,0,0,
+Q184190,reinforced concrete,subclass,1,0,
+Q184373,sodium nitrate,instance,0,0,Q11173
+Q184573,Phaeophyceae,instance,0,0,Q16521
+Q1846,holmium,subclass,1,0,Q11344
+Q184630,potassium chloride,subclass,0,0,Q11173 Q12140
+Q184711,twin town,instance,1,0,
+Q184752,text-based user interface,subclass,1,0,
+Q1849126,local government area of Victoria,instance,1,0,Q13406463
+Q185038,Loxodonta,instance,0,0,Q16521
+Q18510612,Member of the Swiss National Council,subclass,1,0,Q4164871
+Q18510613,Member of the Swiss Council of States,subclass,1,0,Q4164871
+Q185196,midwife,subclass,1,0,Q28640
+Q185385,ring-tailed lemur,instance,0,0,Q16521
+Q18544772,,instance,0,0,
+Q18544777,,instance,0,0,
+Q18545066,stand-up comedian,subclass,1,0,Q28640
+Q18553582,endocervical adenocarcinoma,subclass,1,0,Q12136
+Q18553609,autoimmune disease of musculoskeletal system,subclass,1,0,Q12136
+Q18553850,epididymis cancer,subclass,1,0,Q12136
+Q18555351,prostate rhabdomyosarcoma,subclass,1,0,Q12136
+Q18555353,bile duct rhabdomyosarcoma,subclass,1,0,Q12136
+Q18556025,anal canal adenocarcinoma,subclass,1,0,Q12136
+Q18556906,adenosquamous bile duct carcinoma,subclass,1,0,Q12136
+Q18556967,adrenal neuroblastoma,subclass,1,0,Q12136
+Q18557198,gastric cardia carcinoma,subclass,1,0,Q12136
+Q18557308,adrenal cortex cancer,subclass,1,0,Q12136
+Q18558478,member of the Chamber of Deputies of the Italian Republic,subclass,1,0,Q4164871
+Q185727,amateur service,instance,0,0,Q1474334 Q47728
+Q185796,NTSC,subclass,0,0,Q1144899
+Q18599,short-term memory,subclass,1,0,Q2996394
+Q186131,terrain,instance,0,0,
+Q186262,Albania national football team,instance,0,0,Q6979593
+Q186363,Gothic Revival architecture,subclass,1,0,Q32880
+Q18646132,,instance,1,0,
+Q186471,Ultimate Fighting Championship,instance,0,0,Q24040733 Q4830453
+Q186472,folk rock,subclass,1,0,Q188451
+Q18647521,reflexive property,instance,1,0,
+Q1865281,whale,instance,1,0,Q502895
+Q18694248,municipality councillor in Finland,subclass,1,0,Q4164871
+Q18714088,Member of the Catalan Parliament,subclass,1,0,Q4164871
+Q187359,diaper,subclass,1,0,
+Q187560,Scheme,subclass,0,0,Q12772052 Q28922885 Q28922887 Q3839507 Q9143
+Q1875610,,instance,1,0,
+Q188112,National Museum,instance,0,0,Q17431399
+Q18813,New Testament,instance,0,0,Q179461
+Q18814623,autobiographer,subclass,1,0,Q12737077
+Q188444,differential geometry,subclass,0,0,Q1936384
+Q188450,electropop,subclass,1,0,Q188451
+Q188462,canon law,subclass,1,0,Q1756157
+Q188468,Ancient Olympic Games,instance,1,0,
+Q188518,horoscope,subclass,0,0,Q34362
+Q188612,Pest County,instance,0,0,Q188604
+Q188675,signature,subclass,1,0,
+Q188711,Sahabah,instance,1,0,
+Q188840,medicinal plant,instance,1,0,Q11190 Q502895
+Q188863,exile,instance,1,0,
+Q18887908,member of the House of Representatives of the Netherlands,subclass,1,0,Q4164871
+Q189045,Britpop,subclass,1,0,Q188451
+Q18912794,Member of the Australian House of Representatives,subclass,1,0,Q4164871
+Q189177,3D computer graphics,instance,1,0,
+Q189198,Iceland national football team,instance,0,0,Q6979593
+Q1892535,space flight simulator game,subclass,1,0,Q659563
+Q18926536,City of Onkaparinga ATP Challenger,instance,1,0,Q13219666
+Q189280,democratic socialism,subclass,1,0,Q14934048
+Q189414,graphic tablet,instance,1,0,
+Q18952,Polychaeta,instance,0,0,Q16521
+Q18952564,Member of the House of Lords,subclass,1,0,Q4164871
+Q18960,Porifera,subclass,0,0,Q16521
+Q18967642,joint disorder,subclass,1,0,
+Q18973,Georgian people,subclass,0,0,Q41710
+Q189746,Islamism,subclass,0,0,Q130989 Q14934048
+Q189774,Biennial plant,subclass,0,0,
+Q1899943,entertainer,subclass,1,0,Q28640
+Q19000422,Togaviridae infectious disease,subclass,1,0,
+Q1900271,Morris dance,subclass,1,0,
+Q19007285,Member of the Tasmanian House of Assembly,subclass,1,0,Q4164871
+Q190120,water vapor,subclass,1,0,Q11430
+Q190156,carotene,instance,1,0,Q27643250
+Q190227,sodium carbonate,subclass,0,0,Q11173
+Q19046104,,instance,1,0,Q483394
+Q190489,evergreen plant,subclass,0,0,
+Q190593,Online Computer Library Center,instance,0,0,Q4539
+Q1906857,mechanical engineer,subclass,1,0,Q28640
+Q190940,stigmata,instance,1,0,
+Q190978,Northern Ireland national football team,instance,0,0,Q6979593
+Q191034,Port wine,subclass,1,0,Q722338
+Q1911677,Brass Era car,instance,0,0,Q17524420
+Q1913301,produce,subclass,1,0,
+Q1914017,knowledge worker,subclass,1,0,
+Q191551,easyJet,instance,0,0,Q46970
+Q19159,Tetrapoda,instance,0,0,Q16521
+Q191633,mangaka,instance,1,0,Q28640
+Q191831,ammonium sulfate,subclass,0,0,Q11173
+Q191928,polysemy,instance,0,0,
+Q1920065,quilting,subclass,1,0,
+Q1920566,answer,subclass,1,0,
+Q1920785,Human resources,instance,0,0,
+Q192093,Anatomical Therapeutic Chemical Classification System,instance,0,0,Q732744
+Q19211082,Orthodox Theological Encyclopedia,instance,0,0,Q206208
+Q192202,Cricket World Cup,instance,0,0,Q500834
+Q1925963,graphic artist,instance,1,0,Q28640
+Q19269361,Member of the Sejm of the Republic of Poland,instance,1,0,Q4164871
+Q192779,Tu-16,subclass,1,0,Q15056993
+Q192881,tragicomedy,instance,1,0,Q15850590 Q223393
+Q192892,Ayran,instance,1,0,Q40050
+Q19305384,member of the Senate of the Netherlands,subclass,1,0,Q4164871
+Q193054,potassium sulfate,instance,0,0,Q11173
+Q193083,Nomenclature of Territorial Units for Statistics,instance,0,0,Q1346408 Q24249534
+Q19344246,pasteurized milk,subclass,1,0,
+Q193472,trunk,subclass,1,0,
+Q193563,Bibliothèque nationale de France,subclass,0,0,Q22806
+Q19360355,Member of the Hamburg Parliament,subclass,1,0,Q4164871
+Q193714,Mandatory Palestine,instance,0,0,Q426759
+Q1937189,organizational communication,subclass,1,0,
+Q1937808,Shipping,instance,0,0,Q11414579
+Q193885,infinitesimal,subclass,1,0,
+Q1938952,whole grain,subclass,1,0,
+Q19396147,controversial invention,instance,1,0,
+Q19413,Pelecanus,instance,0,0,Q16521
+Q194383,16 mm film,subclass,1,0,
+Q1947652,Mythicomyiidae,instance,0,0,Q16521
+Q1953422,The Muppets,instance,0,0,Q196600
+Q19542123,vice-chancellor,subclass,1,0,Q4164871
+Q19595175,amateur wrestler,subclass,1,0,Q28640
+Q1960551,Russian Biographical Dictionary,instance,0,0,Q5292
+Q1964955,Andrew,subclass,0,0,Q82799
+Q196627,New Year's Day,subclass,0,0,Q1197685 Q2558684 Q34812
+Q196672,rib,instance,1,0,Q265868 Q928150
+Q1969455,Street sign,subclass,1,0,
+Q19720149,,instance,1,0,
+Q19803234,Member of the Chamber of Deputies of the Parliament of the Czech Republic,subclass,1,0,Q4164871
+Q19803504,G.,instance,0,0,Q19803443 Q202444
+Q1982207,superocean,subclass,1,0,
+Q19841312,locomotive manufacturing,instance,1,0,Q187939 Q268592 Q3565868
+Q19847180,shades of green,instance,1,0,
+Q19847189,shades of pink,instance,1,0,
+Q19847194,shades of orange,instance,1,0,
+Q19868531,formal ontology concept,instance,1,0,
+Q19934355,commutative monoid,subclass,1,0,
+Q19934710,air force officer,subclass,1,0,Q28640
+Q199427,Great White Pelican,instance,0,0,Q16521
+Q19961106,town mayor,subclass,1,0,Q4164871
+Q19966097,Oil and fat industry,subclass,1,0,Q268592
+Q199683,list of states with limited recognition,instance,0,0,Q13406463
+Q199804,chronic obstructive pulmonary disease,subclass,1,0,Q12136
+Q1999993,Open peer review,instance,1,0,
+Q20019127,European handball game,instance,1,0,
+Q2003535,JOIN,subclass,0,0,
+Q2003810,Secretary-General of a Dutch Ministry,instance,0,0,Q4164871
+Q2006045,business oligarch,subclass,1,0,Q12737077
+Q20065418,member of the State Senate of Vermont,subclass,1,0,Q4164871
+Q2006622,Tour d'Indonesia,instance,1,0,
+Q20071150,,subclass,1,0,
+Q200801,topic,instance,1,0,
+Q20085892,fictional serial killer,instance,0,0,Q17305127
+Q201330,goalkeeper,subclass,1,0,Q4611891
+Q201350,history of Sweden,instance,0,0,Q17544377
+Q201363,biceps brachii,subclass,1,0,
+Q201559,privateer,subclass,1,0,Q28640
+Q2015628,Open Space,subclass,1,0,
+Q20160207,recent deaths,instance,0,0,Q13406463
+Q20165,Nissan,subclass,0,0,Q1480166 Q4830453
+Q201717,helix,subclass,1,0,
+Q20182357,,subclass,0,0,
+Q20182662,Poprad-Tatry ATP Challenger Tour,instance,1,0,Q13219666
+Q201948,sniper,subclass,1,0,Q28640
+Q202142,locative case,subclass,0,0,Q128234
+Q202241,Hexaprotodon liberiensis,instance,0,0,Q16521
+Q2026760,victimless crime,instance,1,0,
+Q202930,reggaeton,subclass,1,0,Q188451
+Q2029941,organizer,subclass,0,0,Q28640
+Q203209,conceptual art,instance,1,0,Q968159
+Q2035651,Veiligheidsregio,instance,1,0,
+Q203597,Nintendo 3DS,subclass,0,0,Q941818
+Q20378,alternative metal,subclass,1,0,Q188451
+Q20442589,LGBT-related film,subclass,0,0,Q201658
+Q2045208,Internet celebrity,subclass,1,0,
+Q205047,Iraqi Kurdistan,instance,0,0,Q82794
+Q20528428,federative entity of Mexico,subclass,1,0,
+Q206159,psychedelic rock,subclass,1,0,Q188451
+Q20629223,Human,instance,0,0,Q11424
+Q20630238,Ferry,instance,0,0,Q12308941
+Q20631656,release,subclass,1,0,Q28530564
+Q2066674,mill museum,instance,1,0,
+Q20669622,music journalist,subclass,1,0,Q28640
+Q206814,civil aviation,subclass,1,0,
+Q206913,sexual selection,instance,0,0,
+Q207302,Magic: The Gathering,instance,0,0,Q734698
+Q20730210,bakery industry,subclass,1,0,Q268592
+Q207315,cremation,subclass,0,0,Q2245405
+Q20739125,Pornographic Entertainment Company,instance,1,0,
+Q2075708,oak wood,instance,1,0,Q1493054
+Q20760546,Member of the National Assembly of Pakistan,subclass,1,0,Q4164871
+Q207651,executioner,subclass,0,0,Q28640
+Q207849,acrylic paint,subclass,1,0,Q3300034
+Q208028,Gadidae,instance,0,0,Q16521
+Q208233,Emperor of Japan,subclass,1,0,Q4164871 Q5737899
+Q20858633,alcoholic beverage industry,subclass,1,0,
+Q2088390,spelling,subclass,0,0,
+Q20897929,zinc mine,instance,1,0,
+Q20909618,sunken city,instance,1,0,
+Q2091008,Master of Arts,subclass,1,0,Q189533
+Q209137,post-rock,subclass,1,0,Q188451
+Q2092064,factor VIII deficiency,subclass,1,0,Q12136
+Q209372,transport layer,instance,0,0,Q1200992
+Q20956728,slaveholder,instance,1,0,Q187588
+Q209709,H&K USP,instance,1,0,Q15142889
+Q20977775,air transport infrastructure,subclass,1,0,
+Q20982366,Symptoms,instance,0,0,Q4167410
+Q20983788,Free Operating System,instance,1,0,
+Q209934,Pulse-code modulation,subclass,0,0,Q758871
+Q2102385,,subclass,0,0,
+Q21040127,,instance,0,0,Q13406554
+Q21096945,award winner,subclass,1,0,Q151885
+Q211052,East Slavs,subclass,1,0,Q41710
+Q211058,circuit breaker,subclass,1,0,
+Q2111,speed of light,subclass,0,0,Q15222637 Q173227 Q4493384
+Q21111439,viral release from host cell,subclass,1,0,Q2996394
+Q211155,200 metres,instance,1,0,Q2312410
+Q211573,garage rock,subclass,1,0,Q188451
+Q2116408,,instance,1,0,
+Q211781,free jazz,subclass,1,0,Q188451
+Q212413,point guard,instance,0,0,Q1148974
+Q212542,inheritance,subclass,0,0,Q151885
+Q21287602,monument in Fornminnesregistret,instance,1,0,
+Q213,Czech Republic,subclass,0,0,Q123480 Q160016 Q185441 Q3624078 Q6256
+Q2136103,superfamily,instance,0,0,Q427626
+Q2138424,regional airport,instance,1,0,
+Q213970,AWK,subclass,0,0,Q18343316 Q28919945 Q9143
+Q21402571,removal from source of exposure,subclass,1,0,
+Q2140646,Stadtbahn,instance,1,0,
+Q2140665,charging station,subclass,1,0,
+Q2140711,Dancing mania,instance,0,0,
+Q2141565,situation,instance,0,0,Q2712963
+Q2141836,chemical burn,subclass,1,0,Q169872
+Q214341,University of Amsterdam,subclass,0,0,Q3918
+Q214377,ell,subclass,0,0,Q16782623 Q21684377 Q2534228 Q28608087
+Q214469,cloud forest,instance,0,0,Q9444
+Q214769,magnesium oxide,subclass,0,0,Q11173 Q12140
+Q215028,peer review,subclass,1,0,
+Q21503252,instance of,subclass,0,0,Q21510495
+Q21512362,jihadist,subclass,1,0,Q28640
+Q21532102,exception items,instance,1,0,
+Q215548,jester,subclass,1,0,Q16335296
+Q215675,quantum entanglement,instance,0,0,Q1293220
+Q21596859,cat eye diseases,instance,1,0,
+Q21597574,fictional hotel,instance,1,0,
+Q216121,antihydrogen,subclass,1,0,Q9121
+Q2164576,snow cornice,instance,0,0,
+Q2164820,milk chocolate,subclass,1,0,
+Q216685,orthopedics,subclass,0,0,Q930752
+Q216918,silver chloride,instance,0,0,Q11173
+Q217016,Czech First League,subclass,1,0,Q15991303
+Q217446,lollipop,subclass,1,0,
+Q217525,cheddar,subclass,1,0,
+Q217597,electro,subclass,1,0,Q188451
+Q2180411,portrait painter,instance,1,0,Q28640
+Q21821348,year of birth,subclass,1,0,
+Q218295,President of Russia,subclass,1,0,Q4164871
+Q2186484,,subclass,1,0,
+Q219557,cult film,instance,1,0,
+Q21964210,Christmas food,instance,1,0,
+Q220644,service oriented architecture,instance,1,0,
+Q22082217,national redoubt,instance,1,0,
+Q2216236,rooster,instance,1,0,
+Q222344,cinematographer,subclass,1,0,Q4220920
+Q222595,British Army,instance,0,0,Q37726
+Q222764,Renault Mégane,subclass,0,0,Q3231690
+Q22282936,cholesterol biosynthetic process via desmosterol,instance,1,0,Q2996394
+Q223044,Testudines,instance,0,0,Q16521
+Q223200,euroscepticism,subclass,0,0,Q14934048 Q2738074
+Q223750,ancient Roman architecture,instance,1,0,Q1047113 Q32880
+Q223770,B movie,subclass,1,0,Q201658
+Q223807,nail polish,instance,1,0,
+Q223867,brain death,subclass,1,0,
+Q223936,Kingdom of Italy,instance,0,0,Q26879763 Q3024240
+Q22424,Punjab State,subclass,0,0,Q13390680
+Q224615,Test,instance,0,0,Q4167410
+Q224700,comedy horror,subclass,1,0,Q201658
+Q224749,Page,instance,0,0,Q4167410
+Q2248352,Doctor of Science,subclass,1,0,Q849697
+Q2252262,rapper,instance,1,0,Q28640
+Q2257409,political alliance,instance,1,0,
+Q2258160,Southwest Pama–Nyungan languages,subclass,0,0,
+Q2261792,Scientific Reports,instance,0,0,Q5633421
+Q2265866,brutal death metal,subclass,1,0,Q188451
+Q2266789,,instance,0,0,
+Q2267081,Side channel attack,instance,1,0,
+Q22675021,lifetime,instance,0,0,
+Q2269,Industrial Revolution,instance,0,0,Q6428674
+Q2269249,semiprime ring,subclass,1,0,Q205464
+Q2275045,musée de France,instance,1,0,
+Q227704,API,instance,0,0,Q4167410
+Q227936,tribe,instance,0,0,Q427626
+Q2285982,ferrous metallurgy,instance,0,0,Q268592
+Q2291862,FIFA Ballon d'Or,instance,0,0,Q15229207
+Q22923081,king of Franks,subclass,1,0,Q355567 Q5737899
+Q2292320,sexploitation film,subclass,1,0,Q201658
+Q2295204,habit,instance,0,0,
+Q2296856,,subclass,0,0,Q184932
+Q22976182,television journalist,subclass,1,0,Q28640
+Q23003,Community Identification Number,instance,0,0,Q16928212
+Q2301591,fan film,instance,1,0,
+Q23036198,hostage-rescue mission,instance,1,0,
+Q23058567,online video,instance,1,0,
+Q2313592,autocatalytic set,instance,0,0,
+Q2327385,overseas territory,instance,1,0,
+Q2330559,Standing stone,instance,0,0,
+Q2332751,avant-garde music,subclass,0,0,Q188451
+Q234110,Europeana,subclass,0,0,Q212805
+Q234138,Japanese cuisine,instance,0,0,Q1968435
+Q235007,cardiac surgery,subclass,0,0,Q930752
+Q2350126,vocal coach,subclass,1,0,Q28640
+Q235155,white people,instance,1,0,Q3254959
+Q235157,rasul,instance,1,0,Q12737077
+Q2358629,Clinical nutrition,subclass,1,0,
+Q23664,vacuum flask,instance,1,0,
+Q23698381,information object,subclass,1,0,
+Q23700345,professional services industry,subclass,1,0,Q268592
+Q23702026,liberal party,subclass,1,0,
+Q237350,extinct,instance,1,0,Q82673
+Q23767,calcium carbonate,subclass,0,0,Q11173 Q12140 Q27766119 Q902638
+Q2378505,promoter,subclass,1,0,Q28640
+Q237893,film editing,subclass,1,0,
+Q23795293,Altenkirchen Ladies Open,instance,1,0,Q13219666
+Q23817612,Blowing,subclass,0,0,Q11177771
+Q23835475,helper,subclass,0,0,
+Q23893363,,subclass,1,0,
+Q2389350,,instance,0,0,Q15416 Q1656682
+Q2394336,interactive art,subclass,0,0,Q1792379 Q968159
+Q23956340,beginning of existence,subclass,1,0,
+Q23958946,individual,subclass,1,0,
+Q2397106,tauopathy,subclass,1,0,Q12136
+Q2398806,effusion,subclass,1,0,
+Q240191,Ort,instance,0,0,Q4167410
+Q24027474,third-order metaclass,instance,1,0,Q24027515
+Q24027515,fourth-order metaclass,instance,1,0,Q24027526
+Q24027526,fixed order metaclass of higher order,instance,1,1,Q23958852
+Q2410764,Northern California Open,instance,1,0,
+Q242256,Closed-circuit television,instance,0,0,
+Q243237,taxidermy,subclass,0,0,
+Q2438541,manner of death,instance,1,0,
+Q24514938,property usage tracking category,instance,1,0,
+Q245204,antagonist,subclass,1,0,Q636497
+Q245462,cyclic group,instance,1,0,
+Q24565968,fictional shrimp,instance,1,0,Q33027691
+Q24571879,by name,instance,0,0,Q24571886
+Q24575110,start time,subclass,1,0,Q1199948
+Q246,Volkswagen,instance,0,0,Q17412622
+Q246400,Restaurant,instance,0,0,Q41298
+Q24699540,Australian Hard Court Tennis Championships,instance,1,0,Q13219666
+Q24700892,post town,instance,1,0,
+Q24722697,Pentafunctional AroM protein,subclass,0,0,Q417841
+Q24723594,GAF domain,subclass,1,0,Q898273
+Q24723678,"Mitochondrial outer membrane translocase complex, subunit Tom70",subclass,0,0,Q417841
+Q24723907,EF-hand domain,subclass,1,0,Q898273
+Q24724509,Agropine synthesis reductase,subclass,1,0,Q417841
+Q24740327,Fibronectin type III,subclass,1,0,Q898273
+Q24745059,"Sulphite reductase, ferredoxin dependent",subclass,0,0,Q417841
+Q24768625,"Transport-associated OB, type 1",subclass,1,0,Q898273
+Q24771014,Alcohol dehydrogenase-related,subclass,1,0,Q417841
+Q24775071,Photoactive yellow-protein,subclass,0,0,Q417841
+Q24775229,"NHPM bacteriocin system ABC transporter, peptidase/ATP-binding protein",subclass,0,0,Q417841
+Q24775594,"NHPM bacteriocin system ABC transporter, ATP-binding protein",subclass,0,0,Q417841
+Q24777164,"Serine proteases, trypsin domain",subclass,1,0,Q898273
+Q24779650,Chemotaxis glutamate methyltransferase,subclass,0,0,Q417841
+Q24780310,Bifunctional ribulose 5-phosphate reductase/CDP-ribitol pyrophosphorylase,subclass,0,0,Q417841
+Q24780686,"Follistatin-like, N-terminal",subclass,0,0,Q898273
+Q24785223,"Photosystem P840 reaction-centre, cytochrome c-551",subclass,0,0,Q417841
+Q2479493,Eclectic architecture,subclass,1,0,Q32880
+Q2484680,James Bond,subclass,0,0,Q24856
+Q24853940,Flood barrier,instance,1,0,
+Q2487799,mycologist,subclass,1,0,Q28640
+Q2487961,divisional general,subclass,1,0,Q56019
+Q24886171,,instance,1,0,
+Q24887337,IT Department as a Service,subclass,0,0,
+Q249,wireless,instance,1,0,
+Q2490358,choreographer,subclass,1,0,Q28640
+Q2494144,Currency Symbols,instance,0,0,Q3512806
+Q24962704,Digital agency,instance,0,0,
+Q2502557,Meruliaceae,instance,0,0,Q16521
+Q25031326,Category:Female art dealers,instance,0,0,Q4167836
+Q25053937,neural machine translation,instance,1,0,
+Q2509220,tumor of the hematopoietic and lymphoid tissues,subclass,1,0,
+Q2513477,,subclass,1,0,
+Q251395,Red Army,instance,0,0,Q772547
+Q25167,Bokmål,subclass,1,0,Q1149626 Q14860523 Q34770 Q399495
+Q25235,hour,subclass,1,0,Q1790144
+Q25245,2016,subclass,0,0,Q19828 Q217036 Q577
+Q25265,Felidae,subclass,0,0,Q16521
+Q25271,International Space Station,instance,0,0,Q25956 Q26540
+Q25292,Phoenix dactylifera,instance,0,0,Q16521
+Q25308,Orchidaceae,instance,0,0,Q16521
+Q25336,marsupial,subclass,0,0,Q16521
+Q25341,Passeriformes,subclass,0,0,Q16521
+Q25343,square metre,subclass,0,0,Q1371562 Q208469
+Q2535546,Rationalism,subclass,0,0,Q32880
+Q25409,Košice,instance,0,0,Q515
+Q254917,oldest people,subclass,0,0,
+Q2552072,histologist,instance,1,0,Q28640
+Q2558761,SpangaS,subclass,1,0,Q5398426
+Q25588649,water,subclass,1,0,
+Q25593218,dark,subclass,1,0,
+Q256,Turkish,subclass,1,0,Q171263 Q34770
+Q2566598,religious,subclass,1,0,Q28640
+Q25670,Digital Object Identifier,subclass,0,0,Q36646373
+Q2575049,Indian martial arts,instance,0,0,
+Q2576499,nutritionist,subclass,1,0,Q28640
+Q25814,seed plants,instance,0,0,Q713623
+Q25826840,Wikimedia infobox template showing only data from Wikidata,instance,1,0,
+Q25839930,written or drawn work,instance,1,0,
+Q25882,Greylag Goose,instance,0,0,Q16521
+Q259642,quark,instance,1,0,Q185217
+Q25995,Caryophyllaceae,instance,0,0,Q16521
+Q2609670,corporate law,subclass,1,0,
+Q26161215,Lenticularis,subclass,0,0,
+Q26208895,Visegrad 4 Bicycle Race - GP Hungary,instance,0,0,Q15091377
+Q2621143,animals in space,subclass,1,0,
+Q26214795,men's coxless pair,subclass,1,0,Q1744559 Q22936940
+Q26214796,men's coxed pair,subclass,1,0,Q1744559 Q22936940
+Q26214797,men's coxless four,subclass,1,0,Q1744559 Q22936940
+Q26214798,men's coxed four,subclass,1,0,Q1744559 Q22936940
+Q262244,Pure Land Buddhism,subclass,1,0,Q9174
+Q26234727,0-4-0T,subclass,1,0,Q672593
+Q2632776,gluten-free diet,subclass,1,0,
+Q26403005,username,instance,1,0,
+Q2640827,gynaecologist,subclass,1,0,Q28640
+Q2642826,Realism,subclass,0,0,Q3326867
+Q264554,carbonated water,instance,1,0,Q147538
+Q26678,BMW,instance,0,0,Q786820
+Q267245,Portugal national football team,instance,0,0,Q6979593
+Q26831164,iPhone 7,subclass,0,0,Q22645 Q2766
+Q26856888,,subclass,1,0,
+Q26944924,regional museum,instance,1,0,
+Q26971668,Italian national heritage,subclass,1,0,
+Q26987260,Mountain,instance,0,0,Q3895768
+Q2700922,clockmaker,subclass,1,0,Q28640
+Q27032254,art archive,instance,1,0,
+Q270389,news presenter,subclass,1,0,Q28640
+Q270704,Třebíč,subclass,0,0,Q15978299 Q5153359
+Q27096213,geographic entity,subclass,1,0,
+Q27116296,local public entity,subclass,1,0,
+Q271555,biryani,instance,1,0,Q18679149 Q21976260 Q27994917 Q28100368 Q746549
+Q2715623,social network,subclass,1,0,Q211606
+Q27230968,Limited Company,instance,1,0,Q1269299
+Q272502,bagel,subclass,1,0,Q2095
+Q273108,condottiero,subclass,1,0,Q28640
+Q2732142,statistician,subclass,1,0,Q28640
+Q273283,beggar,subclass,0,0,Q12737077
+Q2735683,open,subclass,0,0,Q1744559 Q22936940
+Q273631,École pratique des hautes études,subclass,0,0,Q1542938 Q2385804
+Q274502,degree of freedom,subclass,0,0,
+Q2746731,parody music,subclass,1,0,Q188451
+Q27495502,federal district,instance,1,0,
+Q2751264,,subclass,1,0,
+Q27532437,suffrage activist,subclass,1,0,
+Q275459,acute radiation syndrome,instance,1,0,
+Q275650,chutney,subclass,0,0,
+Q27597,Fiat,subclass,0,0,Q17412622 Q4830453
+Q276389,pantyhose,subclass,1,0,
+Q27642463,,instance,0,0,
+Q276572,insect wing,instance,1,0,Q4936952
+Q27834780,,instance,1,0,
+Q27881073,fake news website,instance,1,0,
+Q27889272,floor,subclass,0,0,
+Q27994918,lamb dish,instance,1,0,
+Q27994922,meat dishes,subclass,1,0,
+Q28007056,supervising animator,subclass,1,0,Q4164871
+Q2805600,Steviol glycoside,instance,0,0,Q11173 Q134856 Q192639
+Q28064622,transport accident,instance,1,0,
+Q2808660,Workflow management system,instance,0,0,Q4485156
+Q28122896,,subclass,1,0,
+Q28122926,character animator,subclass,1,0,Q4220920
+Q2813,Coca-Cola,subclass,0,0,Q134041 Q167270
+Q28154707,genetic animal disease,subclass,1,0,
+Q28156115,potash mine,instance,1,0,
+Q2815948,landscape architect,subclass,1,0,Q28640
+Q28194859,Aviation House,subclass,0,0,
+Q282739,Pan-Africanism,subclass,0,0,Q1428239
+Q28403896,Nightclub act,instance,0,0,
+Q28464929,swinging,subclass,1,0,
+Q28530079,observable universe (class),instance,0,0,
+Q28555351,,instance,1,0,
+Q28598,cultural anthropology,instance,1,0,
+Q2861470,emergency medicine,subclass,1,0,
+Q286203,AAMI Classic,instance,1,0,Q13219666
+Q2867431,unincorporated association,instance,1,0,Q1269299
+Q28776412,book collector,subclass,1,0,Q12737077
+Q288266,magnesium sulfate anhydrous,subclass,0,0,Q11173 Q12140
+Q28834983,tennis club,instance,1,0,
+Q28854771,neural network,subclass,1,0,
+Q28865,Python,subclass,0,0,Q1268980 Q12772052 Q187432 Q1993334 Q21562092 Q3839507 Q899523 Q9143
+Q28872805,Classica da Arrábida,instance,1,0,
+Q2887889,higher education in the United States,subclass,0,0,
+Q288909,Urdu poetry,subclass,1,0,Q223393
+Q289037,koto,instance,1,0,
+Q28911163,notable number,instance,1,0,
+Q28953942,boundary change,subclass,1,0,
+Q28955231,automatic assertion,instance,1,0,
+Q28972120,fashion trend,subclass,1,0,
+Q29009,American airborne landings in Normandy,instance,0,0,Q178561
+Q2901875,manufactured good,subclass,1,0,
+Q29045219,special city of South Korea,instance,1,0,
+Q29051769,exercise,subclass,1,0,
+Q2916569,foraging,subclass,1,0,
+Q2920615,Anthropogenic hazard,instance,1,0,
+Q29385660,reciter,subclass,0,0,Q28640
+Q29401,Assamese,subclass,1,0,Q34770
+Q2940408,word square,instance,1,0,
+Q294126,land surveyor,subclass,1,0,Q28640
+Q29443,pound cake,subclass,1,0,
+Q29468,Republican Party,instance,0,0,Q7278
+Q29610130,Fairy,instance,1,0,Q430551
+Q2962070,production designer,subclass,1,0,Q4220920
+Q29642990,fashion exhibition,instance,1,0,
+Q296859,,subclass,0,0,
+Q2975633,coming-of-age story,subclass,1,0,Q201658 Q223393 Q6630149
+Q2979024,HTTP client,instance,0,0,
+Q29825322,cannon cartridge,instance,1,0,
+Q2993807,Natural Sciences and Engineering Research Council,subclass,0,0,Q327333
+Q2994439,conservateur des bibliothèques,subclass,1,0,Q28640
+Q2995529,food grain,instance,1,0,
+Q29960,Even,subclass,1,0,Q34770
+Q29960888,equipment,subclass,1,0,
+Q299791,ATP Sao Paulo,instance,1,0,
+Q29996,electric current intensity,subclass,0,0,Q181175 Q3386703
+Q299963,Wembley Championships,instance,1,0,Q13219666
+Q300027,Zagreb Indoors,instance,1,0,
+Q3002545,,instance,0,0,
+Q300294,AZS UWM Olsztyn,subclass,0,0,Q847017
+Q300867,Make,subclass,0,0,Q18343316 Q187432 Q2727468 Q9143
+Q30111082,political event,subclass,1,0,
+Q3012659,queen of hearts,instance,0,0,Q3419242 Q47883 Q505744
+Q30127246,urban population,subclass,1,0,
+Q302,Jesus Christ,instance,0,0,Q15995642 Q178885 Q18563360 Q20643955 Q4271324
+Q30227593,one-year-period overlapping two calendar years,instance,1,0,
+Q30232,Agile software development,instance,1,0,
+Q30242234,freedom fighter,subclass,0,0,Q12737077
+Q3025161,series,instance,0,0,Q427626
+Q3026037,Platonic dialogues,instance,1,0,
+Q3030571,Haptic technology,subclass,0,0,Q11016
+Q30310495,Land Registry Office,instance,0,0,
+Q30339659,motorsports competitor,subclass,1,0,Q28640
+Q3039938,right-handed,subclass,0,0,Q10927834
+Q3053337,employer,instance,1,0,
+Q3063098,Summer Esperanto Study,instance,0,0,Q15726688
+Q30642,natural language processing,subclass,1,0,
+Q306610,n-sphere,instance,1,0,
+Q306661,Memcached,subclass,0,0,Q2429814
+Q308194,daughter,subclass,1,0,Q171318
+Q3083746,ATP China International Tennis Challenge,instance,1,0,
+Q308841,snail,subclass,1,0,Q502895
+Q3091606,Supreme Soviet,instance,1,0,
+Q309166,autonomous oblast of Russia,instance,1,0,
+Q30917,Federal Council,subclass,0,0,Q1006644 Q22950320 Q294414 Q4164871
+Q309252,physical fitness,instance,1,0,
+Q309823,open science,instance,1,0,
+Q309949,k-d tree,subclass,1,0,Q175263
+Q31121203,synonymy,subclass,1,0,Q130998
+Q311773,Sonderkommando,instance,1,0,
+Q31208391,property,subclass,1,0,
+Q3125508,hacking tool,instance,1,0,
+Q31398920,group of graphs,subclass,1,0,
+Q314003,Stolpersteine,subclass,1,0,Q21076217 Q575759
+Q314354,Gulf house,instance,1,0,Q131596
+Q3144914,hematologist,subclass,1,0,Q28640
+Q314700,Joachim,subclass,0,0,Q5
+Q31499762,Working Draft,instance,0,0,Q31499211
+Q3151887,Institut d'Administration des Entreprises,instance,0,0,Q4671277
+Q3153559,music interpreter,subclass,1,0,Q28640
+Q31561041,morse,instance,1,0,
+Q317027,Federal Chancellery,instance,0,0,Q314024
+Q3176558,positive real number,subclass,1,0,
+Q3177118,Mormons,subclass,0,0,Q2061186
+Q3180462,sound editor,subclass,1,0,Q28640
+Q3181749,Arab Caliphate,instance,1,0,
+Q31862308,penguin,subclass,0,0,Q502895 Q978
+Q318668,zooarchaeology,subclass,0,0,Q4785472
+Q31884224,,instance,0,0,
+Q31920535,sinking,instance,1,0,
+Q3192420,Network Information Center,instance,1,0,
+Q31945,Arabian Peninsula,subclass,0,0,Q34763
+Q3196867,debt,subclass,1,0,
+Q319913,convex function,subclass,1,0,
+Q3200265,patty,subclass,1,0,
+Q32164125,Fortified Manor House,instance,1,0,
+Q3238275,Homo sapiens sapiens,instance,0,0,Q16521
+Q3245975,finished good,subclass,1,0,
+Q3246315,head coach,subclass,1,0,Q28640
+Q324634,mammography,subclass,1,0,
+Q3257809,purple,subclass,1,0,Q1075
+Q326426,string,subclass,1,0,Q19659292
+Q3264451,cardiologist,subclass,1,0,Q28640
+Q327132,Soviet space dog,instance,1,0,
+Q327538,age of consent,instance,1,0,
+Q32753852,value node,subclass,1,0,
+Q327948,President of Israel,subclass,1,0,Q4164871
+Q3280971,Love Live!,subclass,0,0,Q11086742 Q21191019 Q7058673 Q8274
+Q3281402,vector-borne disease,subclass,1,0,
+Q32855624,Fanconi anemia group F protein,subclass,0,0,Q417841
+Q3286043,glamour model,subclass,1,0,Q28640
+Q3288900,Page,instance,0,0,Q751708
+Q32914898,portable,subclass,0,0,Q1724915
+Q32945370,turtle,subclass,0,0,Q502895 Q978
+Q329741,officer candidate,subclass,1,0,Q56019
+Q329759,Mudéjar,subclass,1,0,Q32880
+Q33010,Aymaran languages,subclass,1,0,Q25295
+Q330204,paramedic,instance,1,0,Q349843
+Q3303463,food truck,instance,0,0,
+Q330679,cantor,subclass,0,0,Q28640
+Q3329,Belgorod Oblast,subclass,0,0,Q835714
+Q333515,National Trust,instance,0,0,Q4986492
+Q33374019,burn,subclass,1,0,
+Q334384,supervised learning,subclass,1,0,Q8366
+Q33452970,historic heritage of Brazil,subclass,1,0,
+Q334667,storyboard,subclass,1,0,
+Q334743,Cenote,instance,0,0,
+Q33491,Haitian Creole,subclass,1,0,Q33289 Q33742 Q34770
+Q3349922,Toulouse goose,instance,0,0,
+Q3354732,Roman art,subclass,1,0,
+Q337084,drag queen,instance,1,0,Q2207288
+Q337547,religion in ancient Rome,subclass,1,0,
+Q337907,woodcarving,instance,0,0,Q1914636
+Q33823,Nepali,subclass,1,0,Q34770
+Q3384,Brassica rapa,subclass,0,0,Q16521
+Q338450,tango,instance,1,0,
+Q3386847,venom,instance,1,0,
+Q33976,Sardinian,subclass,1,0,Q34770 Q61566
+Q3397950,popina,instance,1,0,
+Q34007,Anacardium occidentale,instance,0,0,Q16521
+Q34010,Haskell,subclass,0,0,Q1993334 Q28920201 Q28922882 Q28923018 Q573952
+Q34014,Swazi,subclass,1,0,Q34770
+Q34027,latitude,subclass,1,0,Q22664
+Q3403879,weight gain,instance,1,0,
+Q341045,mindfulness,instance,1,0,
+Q3411001,Instant mashed potatoes,instance,1,0,
+Q341364,acid house,subclass,1,0,Q188451
+Q34236,FreeBSD,instance,0,0,Q1130645 Q14656 Q9135
+Q344,future,subclass,1,0,
+Q3445354,United States Senior Military College,instance,1,0,Q917182
+Q3455067,fad diet,instance,1,0,
+Q3456650,blog network,instance,1,0,
+Q3467704,aquatic locomotion,subclass,1,0,
+Q348303,crowd funding,instance,1,0,
+Q348914,,instance,0,0,Q4167410
+Q3493900,outdoor sports,subclass,1,0,
+Q34990,Torah,instance,0,0,Q179461
+Q3499072,chef,subclass,1,0,Q28640 Q4164871
+Q3511068,Digital currency exchanger,instance,0,0,
+Q35148,predicate logic,subclass,0,0,Q8078
+Q3516239,growth rate,subclass,0,0,Q9378373
+Q35203813,111 akademia award,subclass,0,0,Q378427
+Q35323,Arab,subclass,0,0,Q41710
+Q3534966,WTA New York,instance,1,0,
+Q353673,bride,subclass,0,0,
+Q3540243,trolley park,instance,1,0,
+Q35409,family,instance,0,0,Q427626
+Q355242,showman,subclass,0,0,Q28640
+Q3560951,neurotropic virus,subclass,1,0,
+Q35630981,solid glue,instance,0,0,Q1552509
+Q356710,population density,subclass,1,0,
+Q3569290,Windows 8.1,instance,1,0,Q9135
+Q35722,Gothic,subclass,1,0,Q34770
+Q3579035,travel writer,subclass,1,0,Q28640
+Q359351,Rebbe,instance,1,0,Q3320743
+Q359495,Product recall,instance,1,0,
+Q35963,Cape Verdean Creole,subclass,1,0,Q33289
+Q3603490,Aberto de Bahia,instance,1,0,
+Q36097,The Trial,subclass,0,0,Q20225034 Q571
+Q361047,Transatlantic communications cable,instance,0,0,Q506572
+Q3616,Tehran,subclass,0,0,Q1637706 Q5119 Q515
+Q361785,Journal,instance,0,0,Q4167410
+Q362,World War II,instance,0,0,Q103495
+Q3630699,game designer,subclass,1,0,Q28640
+Q3631433,,instance,1,0,
+Q36330215,Wikimedia location map template,instance,1,0,
+Q3633540,hair care,instance,1,0,
+Q3637701,Bella Cup,instance,1,0,
+Q365132,knickerbockers,subclass,1,0,
+Q366017,,instance,0,0,
+Q36669,daylight saving time,subclass,1,0,
+Q367225,pea soup,subclass,1,0,Q18679117 Q219239
+Q36732,kingdom,instance,0,0,Q427626
+Q367664,data modeling,subclass,1,0,
+Q36791168,heterogeneous group of objects,subclass,1,0,
+Q369377,total order,subclass,1,0,
+Q3694569,running,subclass,1,0,Q31629
+Q369594,household goods,subclass,0,0,Q2184715
+Q370,Wikiversity,subclass,0,0,Q14827288 Q15633582
+Q37002670,,instance,1,0,
+Q37110,pharaoh,subclass,1,0,Q355567
+Q371576,Parliament of Croatia,subclass,0,0,Q140247
+Q37159,milkshake,instance,1,0,
+Q371781,Memorial Day,instance,0,0,Q1934708
+Q372103,electronic body music,subclass,1,0,Q188451
+Q37212,Lemuriformes,subclass,0,0,Q16521
+Q372765,credit rating,subclass,0,0,Q1738991
+Q372949,bipedalism,subclass,1,0,
+Q373,Wikivoyage,subclass,1,0,Q35127
+Q3736439,duck,instance,1,0,Q502895
+Q374832,thallium poisoning,instance,1,0,
+Q3748739,Macaroon,instance,0,0,
+Q3764998,Quarters,instance,0,0,Q11410
+Q3766177,videographer,subclass,1,0,Q2207288
+Q376693,herma,instance,1,0,Q18783400
+Q3772465,Spanish wine regions,instance,0,0,
+Q3780304,member of the general council,subclass,1,0,Q4164871
+Q378408,initial,instance,1,0,
+Q37937,sweet potato,subclass,0,0,Q16521
+Q3805025,Türk Telecom İzmir Cup,instance,1,0,
+Q38066,existentialism,subclass,0,0,Q2915955 Q3326717
+Q380677,Thermoplastic,subclass,1,0,
+Q380775,antibiotic resistance,subclass,0,0,
+Q380967,lipase,subclass,1,0,
+Q381136,shareholder,subclass,1,0,
+Q38130,League of Nations,instance,0,0,Q245065
+Q381350,semolina,subclass,0,0,Q1436715 Q186817
+Q381353,woman of letters,subclass,1,0,Q28640
+Q38166,modern art,subclass,1,0,Q32880
+Q3816772,natural language user interface,subclass,1,0,
+Q3821070,La Popolarissima,instance,0,0,
+Q382441,marine mammal,subclass,1,0,
+Q382735,journal,subclass,0,0,
+Q3827699,Launceston Tennis International,instance,1,0,Q13219666
+Q382887,official,subclass,1,0,Q28640
+Q382995,legal science,subclass,0,0,Q11862829
+Q3831793,,instance,0,0,Q3596224
+Q384580,Hand truck,subclass,1,0,
+Q385967,African diaspora,subclass,0,0,Q133004
+Q386147,point of sale,instance,1,0,
+Q386272,Feynman diagram,subclass,0,0,Q959962
+Q38645,watermelon,instance,1,0,Q1364
+Q38686,Golden Retriever,instance,1,0,Q39367
+Q3877594,Nobile,instance,0,0,Q355505 Q355567
+Q38783,Pembroke Welsh Corgi,instance,0,0,Q39367
+Q388,Linux,subclass,1,0,Q28933706
+Q3882927,Lorraine Open 88,instance,1,0,
+Q389705,Railway post office,subclass,1,0,
+Q38994,Human Development Index,instance,0,0,Q1738991
+Q3906301,Plantation Community Open,instance,1,0,
+Q39162,open source,instance,0,0,Q49773 Q5891 Q638608
+Q39167,Laika,subclass,0,0,Q38672
+Q3922505,music producer,subclass,1,0,Q28640
+Q392302,Gospel of Matthew,instance,0,0,Q34274
+Q39231,Mount Fuji,subclass,0,0,Q11515690 Q11571545 Q1330974 Q169358 Q8502
+Q392892,Pinfire cartridge,instance,0,0,
+Q39427,Surrealism,subclass,0,0,Q968159
+Q3959117,Shanghai Challenger,instance,1,0,
+Q3965271,subclass,subclass,1,0,
+Q39689,alchemy,subclass,0,0,
+Q398,Bahrain,subclass,0,0,Q112099 Q160016 Q3624078 Q6256
+Q3985275,Tetra Pak Tennis Cup,instance,1,0,
+Q3988,Real-time computing,instance,0,0,
+Q4009406,sprinter,subclass,1,0,Q28640
+Q4010515,vector,subclass,1,0,
+Q4027534,sucrose,subclass,0,0,Q11173 Q173600
+Q403,Serbia,subclass,0,0,Q123480 Q160016 Q3624078 Q6256 Q7270
+Q4047513,Knesset member,subclass,1,0,Q4164871
+Q4048867,Project:Bots,instance,0,0,Q14204246
+Q4055869,Aviation incident,subclass,1,0,
+Q4067597,Combination company,instance,0,0,
+Q4073936,,instance,0,0,
+Q408,Australia,subclass,0,0,Q160016 Q202686 Q223832 Q3624078 Q6256
+Q4086271,Bible Encyclopedia of Archimandrite Nicephorus,instance,0,0,Q975413
+Q40924,urine,subclass,1,0,Q1383944
+Q4096935,,instance,0,0,Q350783
+Q410083,Polyethylene glycol,instance,0,0,Q11173 Q12140 Q902638
+Q41064,Psalms,instance,1,0,Q179461
+Q4108399,permanent way,subclass,1,0,
+Q4110598,video blogger,subclass,1,0,Q28640
+Q4115189,Wikidata Sandbox,subclass,0,0,
+Q4117474,Hemiasterellidae,instance,0,0,Q16521
+Q41187,Sony,instance,0,0,Q4830453
+Q4122049,zwieback,subclass,1,0,Q2095
+Q413559,Sodium aluminium sulfate,subclass,0,0,Q11173
+Q41493,ancient history,subclass,0,0,Q186081
+Q4164507,art critic,subclass,1,0,Q28640
+Q4178674,Theatrical adaptation,instance,0,0,
+Q41923,yodeling,subclass,0,0,Q188451 Q27939
+Q41958,foodservice,instance,0,0,
+Q41960,red panda,instance,0,0,Q16521
+Q41984,International Atomic Energy Agency,instance,0,0,Q43229
+Q420330,persistent identifier,instance,1,0,
+Q4205432,ichthyologist,subclass,1,0,Q28640
+Q420545,Novotel,instance,0,0,Q4830453
+Q420860,Polonia,instance,0,0,Q4167410
+Q4212557,Jesus Sutras,subclass,0,0,Q179461
+Q4215834,United States Secretary of the Treasury,subclass,1,0,Q4164871
+Q422074,stock company,instance,1,0,Q1269299
+Q42262,European Space Agency,instance,0,0,Q17505024 Q245065
+Q42267,Spain national football team,instance,0,0,Q6979593
+Q4231584,tank design,instance,0,0,
+Q424200,Snake venom,instance,1,0,
+Q42478,Perl,subclass,0,0,Q9143
+Q424857,ōaza,instance,1,0,
+Q42537,flag of the United States of America,instance,0,0,Q186516
+Q42569,Lama glama,instance,0,0,Q16521
+Q4263842,literary critic,instance,1,0,Q28640
+Q426449,Interventional radiology,subclass,0,0,
+Q42740,Han Chinese,instance,0,0,Q41710
+Q42861,kite,subclass,1,0,Q11436
+Q42934,Cubism,subclass,0,0,Q32880 Q968159
+Q429659,shellac,subclass,1,0,Q3300034 Q902638
+Q42989,topology,subclass,1,0,Q1936384
+Q4303335,program,subclass,1,0,
+Q43173,Inquisition,instance,0,0,
+Q4319062,enlisted military personnel,subclass,1,0,
+Q43283,neural network,subclass,1,0,
+Q43290,Talmud,instance,0,0,Q179461
+Q43380,CBS,instance,0,0,Q1616075
+Q4339756,L'Open Emeraude Solaire de Saint-Malo,instance,1,0,Q13219666
+Q435017,emeritus bishop,subclass,1,0,Q216353
+Q4354683,land transport,subclass,1,0,Q334166 Q8148
+Q4370258,plastic film,subclass,0,0,Q11474 Q214609
+Q43806,Invertebrata,subclass,0,0,Q2612572
+Q44012,Trois‐Rivières,subclass,0,0,Q27676416
+Q44044,N-Triples,subclass,0,0,Q235557
+Q440611,URL,instance,0,0,Q4167410
+Q4413231,,instance,0,0,
+Q4429470,Social estates in the Russian Empire,subclass,0,0,
+Q4432,USB flash drive,subclass,1,0,
+Q44356,tsar,instance,1,0,Q4164871
+Q444116,collaboration in France,subclass,1,0,
+Q44448,Fabaceae,instance,0,0,Q16521
+Q44687,Schutzstaffel,instance,0,0,Q207320
+Q44703,ornithology,subclass,0,0,Q2465832
+Q44727,chickenpox,subclass,1,0,Q12136
+Q4482,film criticism,instance,1,0,
+Q4505975,Digital comic,subclass,1,0,
+Q4536530,langage,subclass,1,0,Q1969448
+Q454,peace,instance,1,0,
+Q45767,competition,subclass,1,0,
+Q45803,dowry,subclass,1,0,
+Q458651,Blue Flag beach,subclass,0,0,Q14660 Q618779 Q908620
+Q4589610,,instance,0,0,
+Q462189,Premier of the Soviet Union,subclass,0,0,Q4164871
+Q4626,Kölsch,instance,1,0,
+Q46344,quantum,subclass,1,0,
+Q46383,sushi,instance,1,0,Q11559422 Q21976260 Q746549
+Q464129,Mariachi,subclass,0,0,Q188451
+Q4654925,Wikimedia:Community Portal,instance,0,0,Q14204246
+Q465501,stunt performer,subclass,1,0,Q4220920
+Q4663261,Wikipedia:Stub,subclass,0,0,Q14204246
+Q466981,recursive acronym,instance,1,0,
+Q46721,vampire,subclass,1,0,Q2607197
+Q467265,savant syndrome,subclass,0,0,Q179630
+Q468455,death by burning,subclass,0,0,Q15169167 Q1931388
+Q47131,Ku Klux Klan,instance,0,0,Q17127659 Q7210356
+Q4713253,Alcohol and cancer,subclass,1,0,
+Q471866,miso soup,subclass,1,0,
+Q472342,scientometrics,subclass,0,0,
+Q473858,Memory of the World,subclass,1,0,
+Q473984,President of Pakistan,subclass,1,0,Q4164871
+Q4752565,ancestral home,subclass,1,0,
+Q475279,Kartika,subclass,1,0,
+Q47604,MS-DOS,subclass,0,0,Q170434 Q9135
+Q47629,German cuisine,subclass,0,0,Q1968435
+Q476310,gerrymandering,instance,0,0,
+Q47762,England national football team,instance,0,0,Q6979593
+Q47790,tetanus,subclass,1,0,Q12136
+Q478788,Cryovolcano,instance,1,0,
+Q4788547,Area bombardment,instance,1,0,
+Q480220,Military Counterintelligence Service,instance,0,0,Q176799
+Q48103,torque,subclass,0,0,Q2672914
+Q482461,Samsung Galaxy Tab,subclass,1,0,Q19723444
+Q482810,special city,subclass,0,0,Q15617994
+Q48292,Arles,subclass,0,0,Q484170 Q515
+Q4829849,Awards,instance,0,0,Q4167410
+Q48318,urea,instance,0,0,Q11173
+Q48362,Mahayana,subclass,0,0,Q15489667 Q17362054
+Q483856,Turkey national football team,instance,0,0,Q6979593
+Q483868,Czech Republic national football team,instance,0,0,Q6979593
+Q484105,autonomy,subclass,0,0,Q151885
+Q484344,progressive metal,subclass,1,0,Q188451
+Q484464,Koreans,subclass,0,0,Q41710
+Q4845080,wearable technology,subclass,0,0,
+Q4845479,grand couturier,instance,1,0,Q28640
+Q485150,Romanians,subclass,0,0,Q41710
+Q48522,word-sense disambiguation,instance,1,0,
+Q4855428,Bangladeshi,subclass,0,0,Q41710
+Q485997,Supercopa de España,instance,0,0,Q34262807
+Q486365,anarcho-punk,subclass,1,0,Q188451
+Q486415,symphonic metal,subclass,1,0,Q188451
+Q4876601,bear attack,instance,1,0,
+Q487914,pop punk,instance,0,0,Q188451
+Q48806,Space Shuttle,instance,1,0,
+Q488111,pornographic actor,subclass,1,0,Q28640
+Q4887441,benefit corporation,instance,1,0,Q1269299
+Q4891328,Beretta 418,subclass,1,0,
+Q4895105,Interim,subclass,1,0,
+Q4911899,billing,subclass,0,0,Q1969448
+Q492420,Getxo,instance,0,0,Q2074737
+Q49330,Médecins Sans Frontières,subclass,0,0,Q43229
+Q49391,Allium,instance,0,0,Q16521
+Q494291,folksonomy,instance,1,0,
+Q494785,List of given names,subclass,0,0,Q13406463
+Q495092,data transfer rate,subclass,1,0,Q107715
+Q495276,Royal Tombs of the Joseon Dynasty,instance,1,0,
+Q49542,Russians,instance,0,0,Q41710
+Q4958918,Brazilian space program,instance,1,0,
+Q496380,icicle,subclass,1,0,
+Q49653,ARD,instance,0,0,Q43229
+Q4972119,Broadcast station,instance,0,0,Q4167410
+Q497240,master of ceremonies,subclass,1,0,Q28640
+Q497263,Repentance,subclass,0,0,Q1914636
+Q49762,Christian Democratic Union,instance,0,0,Q2101512 Q2257409 Q7278
+Q499327,masculine gender,subclass,0,0,Q162378
+Q50001,Italians,subclass,0,0,Q2472587 Q41710
+Q500062,magnitude (earthquake),instance,1,0,
+Q500415,BarCamp,instance,0,0,
+Q5013230,Canadian National Railway U-1-f,instance,1,0,Q19832486
+Q502261,silence,subclass,1,0,
+Q503728,High Alemannic German,subclass,1,0,Q33384
+Q504027,LIDAR,subclass,1,0,
+Q505619,insanity,subclass,0,0,Q2626870
+Q5065114,certificate policy,instance,0,0,
+Q506616,drowning,subclass,1,0,
+Q506702,film crew,instance,1,0,
+Q509075,OpenVPN,instance,0,0,Q170963 Q341
+Q509122,avoidant personality disorder,instance,1,0,Q12136
+Q5135690,cloud atlas,instance,1,0,
+Q5137,Gujarati,subclass,1,0,Q34770
+Q5153,Template:Portal,instance,0,0,Q11266439
+Q515701,linked data,subclass,1,0,
+Q5157540,computer file management,subclass,1,0,
+Q5159121,Concussion grading systems,instance,1,0,
+Q51619,Venerable,instance,1,0,Q15978856 Q15978876 Q3562482
+Q51621,canonization,instance,0,0,
+Q5163951,constituency of Belize,instance,1,0,
+Q5166227,Convention Hall,instance,0,0,Q1378975
+Q5174,Eumetazoa,instance,0,0,Q16521
+Q5183433,Created By,instance,0,0,Q571
+Q5189500,real-valued function,subclass,1,0,
+Q519076,real estate broker,instance,1,0,Q28640
+Q5193357,Cultural festival,instance,0,0,
+Q52,Wikipedia,subclass,1,0,Q1063801 Q1293664 Q14827288 Q15633582 Q615699
+Q5203615,dioxygen,instance,1,0,Q2512777
+Q52120,glaciology,subclass,0,0,Q11862829
+Q523058,Prikaz,instance,1,0,
+Q523224,steamed rice,subclass,1,0,Q746549
+Q5246046,academic publishing,subclass,1,0,
+Q524766,Pseudohyperaldosteronism,subclass,1,0,
+Q5255892,democratic republic,instance,1,0,
+Q5259439,dental surgery,subclass,1,0,
+Q5264406,designation,subclass,1,0,
+Q5265045,dessert bar,subclass,1,0,
+Q5276395,gamer,subclass,1,0,Q12737077
+Q5282744,dissection puzzle,instance,1,0,
+Q5284418,obstetrics,subclass,0,0,Q930752
+Q528588,constraint programming,subclass,1,0,
+Q5290017,Dome lounge,subclass,0,0,
+Q530936,Spanish Golden Age,instance,0,0,Q37853
+Q5310,LaTeX,instance,1,0,Q19595415 Q29364197 Q37045 Q54277
+Q5319,Borax,subclass,1,0,Q11173
+Q53268,Toyota,subclass,0,0,Q4830453 Q786820
+Q53473,Scrophulariaceae,instance,0,0,Q16521
+Q53475,Acanthaceae,instance,0,0,Q16521
+Q53476,Lamiaceae,instance,0,0,Q16521
+Q537250,federal city,instance,1,0,
+Q5379515,enriched category,subclass,1,0,
+Q539702,angiopathy,subclass,1,0,
+Q542946,Hyperdontia,instance,1,0,
+Q543287,Null,instance,0,0,Q1196827
+Q544,Solar System,subclass,0,0,Q206717
+Q5440522,federal detention center,instance,1,0,
+Q5446967,field agent,subclass,1,0,Q28640
+Q5465533,Food theme park,instance,0,0,
+Q5474587,Founder,instance,0,0,Q4167410
+Q548320,friar,subclass,1,0,Q28640
+Q54872,Resource Description Framework,instance,0,0,Q192161 Q267136
+Q549563,mulch,subclass,1,0,
+Q5500964,freely redistributable software,subclass,1,0,
+Q5504247,Friends meeting house,instance,1,0,
+Q550774,Squid,subclass,0,0,Q28100918
+Q5514972,GWR 4575 Class,instance,1,0,Q19832486
+Q55187,hairdresser,subclass,1,0,Q28640
+Q551875,neuroimaging,subclass,1,0,
+Q556046,Secondary ion mass spectrometry,subclass,0,0,
+Q557009,Pena-Shokeir syndrome,subclass,1,0,Q1502331 Q179630
+Q557099,Honolulu Challenger,instance,1,0,
+Q557880,investor,subclass,1,0,Q28640
+Q55808,seabird,subclass,1,0,
+Q558339,Dihedral group,instance,0,0,
+Q559476,Torneo Internacional AGT,instance,1,0,
+Q5608878,dry stone,instance,0,0,Q811906
+Q5621231,Template:Infobox software,subclass,0,0,Q19887878
+Q5624766,Category:Populated places,instance,0,0,Q4167836
+Q5625028,Template:Infobox company,instance,1,0,Q19887878
+Q569,beryllium,subclass,1,0,Q11344 Q21073023 Q21074597
+Q569864,Cardiac asthma,subclass,1,0,
+Q570607,inertial navigation system,subclass,1,0,Q28816538
+Q5720,Valencian Country,instance,0,0,Q10742 Q2736168
+Q57223,Stollen,subclass,1,0,
+Q5727902,circa,subclass,0,0,Q1969448 Q19798642
+Q575890,Antihypertensive drug,subclass,0,0,Q12140
+Q577697,virtual globe,instance,1,0,
+Q5798,Top 14,instance,0,0,Q15991290
+Q582687,Antipyretic,subclass,1,0,
+Q586250,prison film,subclass,1,0,Q201658
+Q58635,Punjabi,subclass,1,0,Q34770
+Q5880,vagina,subclass,0,0,Q4936952
+Q589612,myxoma,subclass,1,0,
+Q59170,strudel,subclass,1,0,Q2095
+Q592330,dream pop,subclass,1,0,Q188451
+Q5925,Orange County,instance,0,0,Q13212489
+Q593675,Gouda,subclass,1,0,
+Q59677,transphobia,instance,0,0,Q175854
+Q5973946,letrero,instance,0,0,
+Q597452,Challenger ATP de Salinas Diario Expreso,instance,1,0,
+Q5975031,free software copyleft license,instance,1,0,
+Q598884,Hilton Hotels & Resorts,instance,0,0,Q4830453
+Q6002306,computer-generated imagery,subclass,1,0,
+Q6027402,human leg,subclass,1,0,
+Q606060,women's association football,subclass,1,0,
+Q6073630,irregular warfare,subclass,1,0,
+Q607657,Levada,instance,1,0,
+Q609269,,instance,0,0,
+Q6108942,JSON-LD,subclass,1,0,Q2661442 Q494823 Q681263
+Q612024,contemporary classical music,subclass,1,0,Q188451
+Q612709,,instance,1,0,
+Q6128,toast,subclass,1,0,
+Q613048,algebraic number theory,subclass,0,0,Q1936384 Q24175352
+Q6130595,police raid,instance,1,0,
+Q614361,Partition table,subclass,0,0,Q1571814
+Q61566,minority language,instance,1,0,
+Q6165948,herbal,instance,0,0,Q571
+Q618,boron,subclass,1,0,Q11344
+Q618739,corn syrup,subclass,1,0,
+Q6196859,Template:Hi icon,instance,0,0,Q11266439
+Q620505,body painting,instance,0,0,
+Q621550,general topology,subclass,1,0,
+Q621608,Ban (law),instance,0,0,
+Q622756,electricity meter,subclass,1,0,
+Q622813,Newbery Medal,subclass,0,0,Q378427
+Q622825,cluster analysis,instance,1,0,
+Q623398,King James Version,instance,0,0,Q86860
+Q6241,patriotism,subclass,0,0,Q49447 Q7257
+Q624758,psychopathology,subclass,0,0,Q1047113
+Q624903,cover art,subclass,1,0,
+Q625568,show business,instance,1,0,
+Q627,nitrogen,subclass,1,0,Q11344
+Q627627,macron,instance,0,0,Q162940
+Q627906,electro house,subclass,1,0,Q188451
+Q62932,elasticity,subclass,1,0,Q4292136
+Q62955,import,instance,0,0,
+Q6316828,member state of the Union of South American Nations,instance,1,0,
+Q6377001,Kathryn,instance,0,0,Q11879590
+Q640375,Rittmeister,subclass,1,0,Q56019
+Q641442,fusion power,instance,0,0,
+Q6418247,primal cut,instance,1,0,
+Q6423963,Anglicanism,subclass,1,0,Q13414953
+Q642659,Thesis statement,instance,0,0,Q151885
+Q642836,neuroradiology,subclass,0,0,Q930752
+Q643839,multiple drug resistance,subclass,1,0,
+Q647,Rennes,subclass,0,0,Q484170 Q515
+Q647690,Soviet Cup,instance,0,0,Q34262376
+Q648877,post-production,subclass,1,0,Q1914636
+Q649434,national cultural monument of the Czech Republic,instance,1,0,
+Q6501106,field ration,subclass,0,0,
+Q6501380,Chinese people,subclass,0,0,Q41710
+Q6510130,Learning Resource Centre,instance,1,0,
+Q652256,epic film,subclass,1,0,Q201658
+Q652555,unsaturated fat,subclass,1,0,Q134856
+Q653922,Jewish Encyclopedia,instance,0,0,Q7725634
+Q6540634,Solanum lycopersicum var. cerasiforme,subclass,0,0,Q16521
+Q654236,edible mushroom,subclass,1,0,
+Q654361,genius,subclass,1,0,
+Q6546156,light car,instance,1,0,
+Q656154,Xeon,subclass,1,0,Q431289
+Q656554,Carnival Cruise Lines,instance,0,0,Q946499
+Q656784,rank,subclass,0,0,
+Q657,Chad,subclass,0,0,Q123480 Q160016 Q3624078 Q6256
+Q6584,Mulled wine,subclass,1,0,
+Q6591764,provincial electoral district of New Brunswick,instance,1,0,Q13406463
+Q6592593,provincial electoral district of Nova Scotia,instance,1,0,Q192611
+Q6596424,provincial electoral district of Saskatchewan,instance,1,0,Q13406463
+Q660464,postal codes in Germany,instance,1,0,
+Q660567,child pornography,subclass,1,0,
+Q660910,neurophysiology,subclass,0,0,
+Q6609673,city in British Columbia,instance,1,0,Q13406463
+Q6609748,city of New Brunswick,instance,1,0,Q13406463
+Q6609799,city in Saskatchewan,instance,0,0,Q13406463
+Q661343,ramp,subclass,0,0,
+Q6643749,town in Nova Scotia,instance,1,0,Q13406463
+Q664846,National Cancer Institute,instance,0,0,Q31855
+Q6662173,business intelligence,subclass,1,0,
+Q6663997,local education agency,subclass,1,0,
+Q667478,cheeseburger,instance,1,0,Q746549
+Q668,India,subclass,0,0,Q160016 Q3624078 Q6256
+Q669569,gruel,subclass,1,0,
+Q671,francium,subclass,1,0,Q11344
+Q6721203,Alternative for Germany,subclass,0,0,Q7278
+Q674426,curator,subclass,0,0,Q28640
+Q674925,induced pluripotent stem cell,instance,1,0,
+Q676880,text mining,subclass,1,0,Q7397
+Q676899,Italy national football team,instance,0,0,Q6979593
+Q678649,body art,instance,1,0,Q1792379
+Q680004,legal history,instance,0,0,Q1665984
+Q6805588,media clip,subclass,1,0,
+Q6805989,media regulation,subclass,1,0,
+Q6814224,member state of Mercosur,instance,1,0,
+Q6814428,member of the Australian Senate,subclass,1,0,Q4164871
+Q681925,English Poor Laws,instance,0,0,
+Q682496,systems engineering,subclass,0,0,Q28777452
+Q6857862,military strike,instance,1,0,
+Q6888088,mode,subclass,1,0,
+Q68947,subspecies,subclass,0,0,Q427626
+Q6901292,,instance,1,0,
+Q690940,grammatical person,instance,1,0,
+Q694094,bâton de commandement,instance,1,0,
+Q694444,cheese fondue,subclass,1,0,
+Q6982012,naval offensive,instance,1,0,
+Q6989196,conducting,subclass,0,0,Q1914636
+Q6996973,nervous system disease,subclass,0,0,
+Q699872,"United States presidential election, 2016",subclass,0,0,Q47566
+Q7016,17th century,instance,0,0,Q578
+Q7028289,nickel mine,instance,1,0,
+Q703,potassium,subclass,1,0,Q11344
+Q703534,employee,instance,1,0,Q12737077
+Q7048605,Nominated members of Seanad Éireann,subclass,1,0,
+Q7049224,noncommutative ring,subclass,1,0,
+Q704948,body double,subclass,1,0,Q4220920
+Q706,calcium,subclass,1,0,Q11344
+Q7075966,Category:Rugs and carpets,instance,0,0,Q4167836
+Q708387,Abitur,subclass,1,0,
+Q7087,consciousness,subclass,1,0,
+Q7096050,Open GDF Suez Seine-et-Marne,instance,1,0,
+Q7101840,Organic disease,subclass,1,0,
+Q7104966,orthostatic hypotension,subclass,1,0,
+Q7126717,download,subclass,0,0,Q151885
+Q7129609,Caucasian race,instance,1,0,Q3254959
+Q7130063,Astacoidea,subclass,0,0,Q16521
+Q71516,Dromedary,instance,0,0,Q16521
+Q715935,Park,instance,0,0,Q27951364
+Q7167,colonialism,subclass,0,0,Q1641112
+Q7168,histology,subclass,0,0,Q336
+Q7178,International Red Cross and Red Crescent Movement,subclass,1,0,Q484652
+Q718694,exploding whale,instance,1,0,
+Q719927,symphonic rock,subclass,1,0,Q188451
+Q720398,baking,instance,1,0,Q24426042
+Q720957,temperature record,subclass,1,0,
+Q7225408,Politik,instance,0,0,Q4167410
+Q722595,quiche,subclass,1,0,Q746549
+Q7241637,press club,instance,1,0,
+Q724907,Daughters of Danaus,instance,0,0,Q28061975
+Q7250430,proprietary company,subclass,1,0,Q29368916
+Q7251423,Protein,instance,0,0,Q4167410
+Q726080,Russia national football team,instance,0,0,Q6979593
+Q726460,Anticaking agent,instance,1,0,
+Q726474,Factor analysis,instance,0,0,
+Q727990,megathrust earthquake,instance,1,0,
+Q729119,economic liberalism,subclass,1,0,Q14934048
+Q730,Suriname,instance,0,0,Q160016 Q3624078 Q6256 Q7270
+Q730249,arsenic poisoning,instance,1,0,
+Q731100,GS1,instance,0,0,Q163740
+Q7318,Nazi Germany,subclass,0,0,Q3024240
+Q732312,Gobelins Manufactory,instance,0,0,Q380342
+Q732699,Grammatical modifier,instance,1,0,
+Q7331102,alcohol abuse,subclass,1,0,Q12136
+Q7333746,righting reflex,instance,1,0,Q2996394
+Q734,Guyana,instance,0,0,Q160016 Q3624078 Q6256
+Q73518,marantic endocarditis,subclass,1,0,Q12136
+Q7353426,Géant,instance,0,0,Q340069
+Q735602,quantum optics,instance,1,0,Q1047113
+Q7370541,Rotifunk,instance,0,0,Q486972
+Q7374522,Royal Naval Armaments Depot,instance,0,0,
+Q738473,romance,instance,1,0,Q223393
+Q738622,dancesport,subclass,1,0,Q31629
+Q7387,property,instance,0,0,Q4167410
+Q7391292,air,subclass,1,0,Q11432 Q28870120 Q79529
+Q739462,graph drawing,subclass,1,0,
+Q740464,legal act,subclass,1,0,
+Q740574,General Court,instance,0,0,Q41487
+Q743488,pitched battle,instance,1,0,
+Q744818,transmission electron microscope,subclass,1,0,
+Q7449623,semiprofession,instance,1,0,
+Q7460342,shades of blue,instance,1,0,
+Q747008,romanization,instance,1,0,
+Q75,Internet,subclass,0,0,Q1301371
+Q751728,frozen food,subclass,1,0,
+Q751803,body temperature,subclass,1,0,
+Q751911,RNA virus,subclass,1,0,
+Q752129,astrophysicist,subclass,1,0,Q28640
+Q7537,Brassica oleracea var. botrytis,instance,0,0,Q16521
+Q754,Trinidad and Tobago,instance,0,0,Q112099 Q160016 Q179164 Q3624078 Q6256
+Q756202,reserve currency,instance,1,0,
+Q7565,father,subclass,1,0,Q171318
+Q75865,encephalon,subclass,0,0,
+Q76074,right-wing,subclass,0,0,Q28819924
+Q7617886,Stock control,instance,0,0,
+Q762268,automatic programming,subclass,1,0,
+Q76299,visible spectrum,subclass,1,0,
+Q765192,Further education,instance,0,0,
+Q766,Jamaica,instance,0,0,Q112099 Q160016 Q202686 Q3624078 Q6256 Q7275
+Q767024,Arboreal,subclass,1,0,
+Q767036,food group,instance,0,0,
+Q767327,sporotrichosis,subclass,1,0,Q12136
+Q768307,bashki,instance,1,0,Q1814009
+Q769,Grenada,instance,0,0,Q112099 Q160016 Q202686 Q3624078 Q6256 Q7275
+Q7700500,Tennis tour,instance,1,0,
+Q770544,Creighton University,subclass,0,0,Q23002054 Q3918
+Q7727,minute,subclass,1,0,Q1790144
+Q774583,solar panel,subclass,0,0,
+Q776657,Modal window,instance,1,0,
+Q779753,flagellation,instance,0,0,
+Q7801532,tiger kidnapping,instance,1,0,
+Q7805429,Time series database,instance,0,0,
+Q780596,curator,subclass,0,0,Q28640
+Q7813355,toilet,subclass,1,0,
+Q7831478,track,subclass,0,0,
+Q7832034,Trade commissioner,subclass,1,0,
+Q784,Dominica,instance,0,0,Q112099 Q160016 Q3624078 Q6256
+Q784148,braising,subclass,1,0,Q24426042
+Q784878,Auto Club 400,instance,0,0,Q878123
+Q785653,Jungian archetype,instance,1,0,
+Q7884742,Unicode symbol,instance,1,0,
+Q7894410,Universidade do Vale do Rio dos Sinos,instance,0,0,Q1371037 Q23002054 Q3918
+Q789447,left-handedness,subclass,0,0,Q10927834
+Q789915,United States Department of State,subclass,0,0,Q20901295 Q910252
+Q790,Haiti,instance,0,0,Q112099 Q160016 Q3624078 Q6256
+Q7918273,vegan,instance,1,0,
+Q7930773,village of Albania,instance,0,0,
+Q795052,individual,subclass,1,0,
+Q7955,Abyssinian,instance,1,0,Q43577
+Q79587,Keyhole Markup Language,subclass,1,0,Q235557
+Q7973271,Water Board Building,subclass,0,0,Q16831714
+Q79749,blood plasma,subclass,1,0,
+Q7978710,Webbook,instance,1,0,Q68
+Q79797,Armenians,subclass,0,0,Q41710
+Q797971,baby food,instance,1,0,
+Q79803,Cavia porcellus,subclass,0,0,Q16521 Q213907
+Q79871,anger,subclass,0,0,Q166502 Q16748867 Q9415
+Q79918,Durango,instance,0,0,Q15149663
+Q80330,English Civil War,instance,0,0,Q198
+Q8033998,Wooly Mammoth,instance,0,0,Q215380
+Q804539,bactericide,subclass,1,0,
+Q80680,Jenever,subclass,0,0,Q56139
+Q8073,Arte,instance,0,0,Q1254874 Q1616075
+Q809,Polish,subclass,1,0,Q34770
+Q8097,Telugu,subclass,1,0,Q34770
+Q81137,Olomouc,subclass,0,0,Q15978299 Q257978 Q515 Q5153359
+Q81230,Siemens,subclass,0,0,Q206361 Q4830453
+Q812767,Shinto,subclass,1,0,
+Q815382,meta-analysis,instance,0,0,
+Q81571,Pascal,subclass,0,0,Q1993334 Q21562092 Q9143
+Q815819,Atrial fibrillation,subclass,1,0,Q12136
+Q816851,cupcake,subclass,1,0,
+Q81809,atmospheric pressure,subclass,1,0,
+Q8188,syllable,instance,1,0,
+Q819677,mountain guide,subclass,1,0,Q28640
+Q82264,catalysis,subclass,0,0,Q36534
+Q82571,linear algebra,subclass,0,0,Q1936384
+Q826582,X-ray crystallography,subclass,1,0,Q4162444
+Q8282,Addison's disease,subclass,1,0,Q12136
+Q8285,myasthenia gravis,subclass,1,0,Q12136
+Q829183,vocation,instance,0,0,Q1969448
+Q829624,Description,instance,0,0,Q4167410
+Q829909,possession,instance,0,0,Q2135465
+Q83,MediaWiki,instance,0,0,Q341 Q44127 Q6686945
+Q830036,shopping,subclass,0,0,Q1914636 Q8148
+Q83042,neurology,subclass,0,0,Q930752
+Q831366,decision tree,subclass,0,0,Q8366
+Q831390,wavelet,subclass,0,0,Q11348
+Q8331,fox,instance,0,0,Q502895
+Q83363,jeans,subclass,1,0,
+Q833941,Judenrat,instance,0,0,Q43229
+Q83401,Heroes,instance,0,0,Q5398426
+Q834390,influenza A virus,subclass,0,0,Q16521
+Q835016,window,subclass,1,0,
+Q8350851,documentation,subclass,0,0,Q4167410
+Q835960,University of São Paulo,instance,0,0,Q3918
+Q836240,monarch of Tonga,subclass,0,0,Q13406463
+Q837118,cornmeal,subclass,1,0,
+Q837837,power pop,subclass,1,0,Q188451
+Q838818,Jacaranda mimosifolia,instance,0,0,Q16521
+Q84,London,subclass,0,0,Q1066984 Q1637706 Q200250 Q5119 Q515
+Q84041,Bavarian porn,instance,1,0,Q201658
+Q841559,Serbian Campaign of World War I,instance,0,0,Q831663
+Q8421,aeronautics,subclass,0,0,Q336
+Q842324,indie pop,subclass,1,0,Q188451
+Q842623,paddy field,instance,1,0,
+Q843905,circumference,subclass,0,0,Q28474 Q670036
+Q843926,military use of children,subclass,0,0,
+Q844784,Vale of Glamorgan,instance,0,0,Q15979307
+Q845566,debugging,instance,0,0,Q730920
+Q8481,sternum,subclass,0,0,Q265868 Q928150
+Q848343,glucosephosphate dehydrogenase deficiency,subclass,1,0,Q12136
+Q848436,home automation,instance,0,0,
+Q8488,1992 Summer Olympics,subclass,0,0,Q159821
+Q849146,Common Lisp,subclass,0,0,Q12772052 Q28922885 Q3839507 Q899523 Q9143
+Q849730,Soviet space program,instance,0,0,Q43229
+Q849816,rock candy,subclass,1,0,
+Q849919,electromagnetic force,subclass,0,0,Q104934
+Q850210,revenue,instance,0,0,Q101072
+Q852835,customer,subclass,1,0,
+Q852859,Altered state of consciousness,subclass,0,0,Q18356391
+Q857288,Gram-positive,subclass,1,0,
+Q858036,Federalist Papers,instance,0,0,Q191067 Q35760 Q571
+Q858049,instant coffee,subclass,0,0,
+Q859363,Sciences Po,subclass,0,0,Q1542938 Q847027 Q875538
+Q859528,association football referee,subclass,1,0,Q28640
+Q859965,Item,subclass,1,0,
+Q860451,wrought iron,subclass,0,0,Q37756
+Q860589,non-Newtonian fluid,subclass,1,0,
+Q861974,dieting,subclass,1,0,
+Q862086,Indian people,subclass,0,0,Q231002 Q41710
+Q862156,ergative–absolutive language,instance,1,0,
+Q862228,Raman spectroscopy,subclass,1,0,
+Q863402,Machinima,instance,0,0,
+Q863590,cyberculture,instance,1,0,
+Q864,Pokémon,subclass,0,0,Q196600
+Q864333,Transcendental function,subclass,1,0,
+Q864601,biomedicine,subclass,0,0,Q11862829
+Q866427,Grand Tour,instance,1,0,
+Q868291,Playoffs,instance,0,0,
+Q8683,Cold War,instance,0,0,Q1469686 Q4176199 Q864113
+Q869874,hosohedron,subclass,1,0,
+Q8729,Russian Revolution,subclass,1,0,Q10931
+Q874803,historical revisionism,subclass,0,0,
+Q874980,Gulf,instance,0,0,Q1053630
+Q876040,Wikipedia community,instance,0,0,Q14204246 Q177634
+Q876057,multi-user,subclass,1,0,
+Q877693,rap rock,subclass,1,0,Q188451
+Q880371,software industry,instance,1,0,Q268592
+Q883082,cyanide poisoning,subclass,1,0,
+Q883179,blaxploitation,subclass,1,0,Q201658
+Q88356,,instance,1,0,
+Q886092,Bluetooth profile,instance,1,0,Q13406463
+Q890882,Men's Rimouski Challenger,instance,1,0,
+Q891358,pastéis de Bacalhau,subclass,1,0,Q18679117 Q18679149
+Q893,lemonade,instance,1,0,
+Q897737,Brand,instance,0,0,Q253019
+Q898797,partition coefficient,instance,0,0,Q4373292
+Q899279,management control system,subclass,0,0,Q11862829
+Q900214,shark attack,instance,1,0,
+Q901222,tutor,subclass,1,0,Q28640
+Q901597,public holidays in Canada,instance,0,0,Q13406463
+Q901718,product,instance,0,0,Q131030
+Q9051,Luxembourgish,subclass,1,0,Q34770
+Q9058,Slovak,subclass,1,0,Q34770
+Q90695,Ravelin,instance,1,0,
+Q9072,Estonian,subclass,1,0,Q171263 Q34770
+Q907311,Netflix,instance,0,0,Q15265344 Q35127 Q368290 Q891723
+Q9078,Latvian,subclass,1,0,Q34770
+Q908809,Bodybuilding supplement,instance,1,0,
+Q909656,Third Estate,instance,1,0,
+Q910067,chemometrics,subclass,1,0,Q2465832
+Q910386,taxiway,subclass,0,0,Q1433344
+Q911932,Honeypot,instance,0,0,
+Q913,Socrates,instance,0,0,Q5
+Q913972,Order of Friars Minor,subclass,0,0,Q2061186
+Q914105,hymenium,subclass,0,0,
+Q914807,Help:Contents,instance,0,0,Q14204246 Q21281405
+Q916620,Monument istoric,instance,1,0,Q30634609
+Q9184,Book of Genesis,subclass,0,0,Q179461 Q29154430 Q7725634
+Q9186,Cantonese,subclass,1,0,Q33384
+Q92049,Land battery,instance,1,0,
+Q9212,United States Army,subclass,0,0,Q37726
+Q922654,propeller,subclass,1,0,Q28816538
+Q9228,Burmese,subclass,1,0,Q34770
+Q922942,Pleiades,instance,1,0,Q16979650
+Q92438,microblogging,subclass,1,0,Q4485156
+Q924827,Human species in Star Trek,instance,1,0,Q24286894
+Q927519,ambulance station,instance,1,0,
+Q9283961,incorporated town,subclass,1,0,
+Q9286,Sculptor,instance,0,0,Q8928
+Q931597,Marvel Universe,subclass,0,0,Q559618
+Q93196,Bollywood,subclass,0,0,Q201658
+Q933954,heart rate variability,subclass,1,0,
+Q935809,Comma-separated values,instance,1,0,Q235557 Q24451526
+Q9368,liver,subclass,1,0,
+Q9377,kidney,subclass,1,0,Q4936952
+Q938993,frivolous political party,instance,1,0,
+Q9402,ninja,subclass,1,0,Q28640
+Q941399,ration stamp,instance,0,0,
+Q948442,Women's Tennis Association,subclass,0,0,Q4438121
+Q948851,tandem bicycle,subclass,1,0,
+Q950900,Master of Science,subclass,1,0,
+Q955413,Agathis australis,instance,0,0,Q16521
+Q957433,glyptotheque,subclass,1,0,
+Q959549,shell script,subclass,1,0,Q1070421 Q1993334 Q9143
+Q9601,Zoroastrianism,subclass,0,0,Q19842652 Q5310255 Q9174
+Q9603,Sufism,instance,1,0,
+Q960648,point of interest,instance,0,0,Q21550639
+Q964,Wikinews,subclass,1,0,Q14827288 Q15633582
+Q9659,A,subclass,0,0,Q9788
+Q9674,2010 Winter Olympics,subclass,0,0,Q82414
+Q9678,2014 Winter Olympics,subclass,0,0,Q82414
+Q967960,Mathematics Subject Classification,instance,0,0,Q24249534
+Q969619,preventive war,instance,1,0,
+Q974394,École Navale,instance,0,0,Q12622609 Q1935049
+Q974688,communication source,subclass,1,0,
+Q977090,vulvovaginal candidiasis,subclass,1,0,Q12136
+Q978044,executive,subclass,0,0,Q28640
+Q978302,Sarcophagidae,instance,0,0,Q16521
+Q979531,Stone wall,instance,1,0,
+Q9828451,commons,subclass,1,0,
+Q989016,distributed database,instance,1,0,
+Q99,California,subclass,0,0,Q35657
+Q99309,Pantheon,instance,0,0,Q16970 Q839954 Q867143
+Q99775,Commodore 64,instance,1,0,Q473708
+Q999354,Freihaus,instance,1,0,

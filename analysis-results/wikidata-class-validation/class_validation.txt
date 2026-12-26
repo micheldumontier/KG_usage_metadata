@@ -1,0 +1,46 @@
+=== full extracted class universe ===
+
+[universe 2017]  n=103,355
+  instantiated (>=1 instance):            43,708 (42.3%)
+  has >=1 subclass:                       71,202 (68.9%)
+  embedded in subclass hierarchy (P279):  91,175 (88.2%)
+  SINGLETON (support==1, glitch-prone):   31,296 (30.3%)
+  median support (instances+subclasses):  3
+
+[queried: organic-full 2017]  n=12,773
+  instantiated (>=1 instance):            9,258 (72.5%)
+  has >=1 subclass:                       8,727 (68.3%)
+  embedded in subclass hierarchy (P279):  11,833 (92.6%)
+  SINGLETON (support==1, glitch-prone):   2,023 (15.8%)
+  median support (instances+subclasses):  9
+
+[not queried: organic-full 2017 (extracted classes not used)]  n=90,582
+  instantiated (>=1 instance):            34,450 (38.0%)
+  has >=1 subclass:                       62,475 (69.0%)
+  embedded in subclass hierarchy (P279):  79,342 (87.6%)
+  SINGLETON (support==1, glitch-prone):   29,273 (32.3%)
+  median support (instances+subclasses):  3
+
+[queried: robotic-int1 2017]  n=58,689
+  instantiated (>=1 instance):            29,494 (50.3%)
+  has >=1 subclass:                       38,789 (66.1%)
+  embedded in subclass hierarchy (P279):  56,445 (96.2%)
+  SINGLETON (support==1, glitch-prone):   15,511 (26.4%)
+  median support (instances+subclasses):  3
+
+=== type coverage: all 103,355 classes vs. the 43,708 with >=1 instance ===
+  organic-full  used types 12,773: 12.36% of all; 21.18% of classes with instances
+  organic-int1  used types 3,559: 3.44% of all; 6.36% of classes with instances
+  robotic-int1  used types 58,689: 56.78% of all; 67.48% of classes with instances
+
+=== organic singleton check ===
+organic singleton classes (support == 1): 2,023
+  support from one instance: 902; from one subclass: 1,121
+  with own P279 parent (2017):         1,175 (58.1%)
+  instance of a metaclass (2017):      1 (0.0%)
+  either (modelled as a class):        1,175 (58.1%)
+  neither:                             848 (41.9%)
+  (P31 values found for 1,232 of 2,023 classes)
+  unmarked singletons: 848 = 6.6% of the 12,773 organic-used types
+  organic-full schema coverage: 13.02% -> 12.20% without them
+wrote analysis-results/wikidata-class-validation/organic_singletons_2017.csv and analysis-results/wikidata-class-validation/singleton_check.txt

@@ -2,8 +2,12 @@ Closure-based ('effective usage') bound, Wikidata organic 2017
 
   distinct P279*/P31-P279* anchors in queries : 1276
   subclass closure of those anchors (classes) : 64906
-  explicitly-referenced classes               : 3831
-  additional classes credited by closure      : 62410
+
+  used types, any position (wd_coverage, int1)  : 3559
+  closure classes used anywhere in the log      : 3082
+  closure classes NOT used anywhere in the log  : 61824
+  coverage, explicit used elements             : 3.87%
+  coverage, + closure classes not used         : 63.16%
 
   class universe (types_2017)                 : 103355
   predicate universe (preds_2017)             : 931
@@ -14,3 +18,32 @@ Closure-based ('effective usage') bound, Wikidata organic 2017
 
 The manuscript's ~62%% refers to the class universe. Reporting it against TSE would give
 the smaller second figure, because TSE's denominator also contains the ~1k predicates.
+
+How few queries reach the closure (greedy: anchor adding most new classes first;
+one query per anchor suffices)
+
+  used types (any position), all 88491 valid queries: 3559
+
+  k  anchor       label                         +classes  cumulative  %class-univ  x used types
+  1  Q35120       entity                           64356       64356        62.3%       18.1
+  2  Q729                                            114       64470        62.4%       18.1
+  3  Q82955                                          104       64574        62.5%       18.1
+  4  Q1047113                                         68       64642        62.5%       18.2
+  5  Q4223026                                         46       64688        62.6%       18.2
+  6  Q1075                                            37       64725        62.6%       18.2
+  7  Q43845                                           27       64752        62.7%       18.2
+  8  Q1778821                                         24       64776        62.7%       18.2
+  9  Q15220429                                        14       64790        62.7%       18.2
+  10 Q28877                                           10       64800        62.7%       18.2
+  11 Q37226                                            9       64809        62.7%       18.2
+  12 Q1792644                                          7       64816        62.7%       18.2
+  13 Q174834                                           6       64822        62.7%       18.2
+  14 Q122224                                           6       64828        62.7%       18.2
+  15 Q24771787                                         5       64833        62.7%       18.2
+  16 Q27943370                                         5       64838        62.7%       18.2
+  17 Q207712                                           5       64843        62.7%       18.2
+  18 Q7377                                             4       64847        62.7%       18.2
+  19 Q161837                                           3       64850        62.7%       18.2
+  20 Q386426                                           2       64852        62.7%       18.2
+  all 1276 anchors: 64906 classes (62.8% of class universe)
+  remaining 1275 anchors add 550 classes

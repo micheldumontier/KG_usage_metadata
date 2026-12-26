@@ -17,23 +17,33 @@ for r in csv.DictReader(open(f"{B}/wikidata-supply/instances_per_class_2017.csv"
     try: inst[r["class"]]=int(r["instances"])
     except: pass
 
-# top-level domain anchors, in priority order: a class that reaches anchors of several
-# domains is assigned to the first of them in this list (specific domains first).
-# Structure / building and Wikimedia maintenance must come before Creative work: the
-# broad anchor "work" (Q386724) is reached by buildings and by Wikimedia categories,
-# templates and disambiguation pages, which would otherwise all land in Creative work.
-DOMAINS=[
- ("Taxon / species",      {"Q16521","Q713623","Q427626"}),
- ("Gene / protein / biomedical", {"Q7187","Q8054","Q11173","Q12136","Q12140","Q417841","Q897314"}),
- ("Astronomical object",  {"Q6999","Q3242597"}),
- ("Scholarly / publication", {"Q591041","Q13442814","Q732577","Q11032","Q571"}),
- ("Person (human/occupation)", {"Q5","Q215627","Q28640","Q12737077"}),
- ("Wikimedia maintenance",{"Q17442446","Q4167836","Q4167410","Q11266439","Q15184295"}),
- ("Structure / building", {"Q811979","Q41176","Q811430","Q83620"}),
- ("Creative work",        {"Q17537576","Q386724","Q2188189","Q11424","Q7889","Q482994","Q3305213"}),
- ("Organization / company", {"Q43229","Q4830453","Q783794","Q3918"}),
- ("Event",                {"Q1656682","Q1190554"}),
- ("Geographic feature",   {"Q27096213","Q2221906","Q618123","Q271669","Q486972","Q56061"}),
+# Top-level domain anchors, selected manually as general classes for each domain, with their
+# English labels in the 2017 KG (also written to analysis-results/wikidata-domains/domain_anchors.csv). Each class is assigned to the domain
+# of its NEAREST anchor in the P279 hierarchy (fewest subclass-of steps). When anchors of
+# several domains are equally near, the class is split equally between those domains. The
+# order of this list therefore does not matter.
+DOMAINS=[  # anchor QID: English label in the 2017 KG
+ ("Taxon / species",      {"Q16521": "taxon", "Q713623": "clade", "Q427626": "taxonomic rank"}),
+ ("Gene / protein / biomedical", {"Q7187": "Gene", "Q8054": "protein", "Q11173": "chemical compound",
+     "Q12136": "disease", "Q12140": "pharmaceutical drug", "Q417841": "protein family"}),
+ ("Astronomical object",  {"Q6999": "astronomical object"}),
+ ("Scholarly / publication", {"Q591041": "scientific publication", "Q13442814": "scientific article",
+     "Q732577": "publication", "Q11032": "newspaper", "Q571": "book"}),
+ ("Person (human/occupation)", {"Q5": "human", "Q215627": "person", "Q28640": "profession",
+     "Q12737077": "occupation"}),
+ ("Wikimedia maintenance",{"Q17442446": "Wikimedia internal stuff", "Q4167836": "Wikimedia category",
+     "Q4167410": "Wikimedia disambiguation page", "Q11266439": "Wikimedia template",
+     "Q15184295": "Wikimedia module"}),
+ ("Structure / building", {"Q811979": "architectural structure", "Q41176": "building",
+     "Q811430": "construction", "Q83620": "thoroughfare"}),
+ ("Creative work",        {"Q17537576": "creative work", "Q386724": "work", "Q2188189": "musical work",
+     "Q11424": "film", "Q7889": "video game", "Q482994": "album", "Q3305213": "painting"}),
+ ("Organization / company", {"Q43229": "organization", "Q4830453": "business enterprise",
+     "Q783794": "company", "Q3918": "university"}),
+ ("Event",                {"Q1656682": "event", "Q1190554": "event"}),
+ ("Geographic feature",   {"Q27096213": "geographic entity", "Q2221906": "geographical point",
+     "Q618123": "geographical object", "Q271669": "landform", "Q486972": "human settlement",
+     "Q56061": "administrative territorial entity"}),
 ]
 ANCHOR2DOM={}
 for name,qs in DOMAINS:
@@ -42,16 +52,18 @@ ANCHORS=set(ANCHOR2DOM)
 DOMORD=[d[0] for d in DOMAINS]+["Other / unclassified"]
 
 def domain_of(c):
-    """walk up P279 from c; return the highest-priority anchor domain reached."""
-    seen={c}; dq=deque([c]); hit=set()
-    while dq:
-        x=dq.popleft()
-        if x in ANCHORS: hit.add(ANCHOR2DOM[x])
-        for p in parents.get(x,()):
-            if p not in seen: seen.add(p); dq.append(p)
-    for name in DOMORD[:-1]:
-        if name in hit: return name
-    return "Other / unclassified"
+    """Walk up P279 from c level by level; return the domains of the nearest anchors
+    (more than one only when anchors of different domains are equally near)."""
+    level={c}; seen={c}
+    while level:
+        hit={ANCHOR2DOM[x] for x in level if x in ANCHORS}
+        if hit: return sorted(hit)
+        nxt=set()
+        for x in level:
+            for p in parents.get(x,()):
+                if p not in seen: seen.add(p); nxt.add(p)
+        level=nxt
+    return ["Other / unclassified"]
 
 # precompute domain for all classes we care about: universe ∩ (supply ∪ queried)
 def used(path):
@@ -75,10 +87,15 @@ classes=set(inst)|set(org)|set(rob)
 print(f"classifying {len(classes):,} classes (with instances or queried) into domains...",flush=True)
 dom={c:domain_of(c) for c in classes}
 
-agg=defaultdict(lambda:[0,0,0,0])  # domain -> [#classes, supply(sum instances), organic demand, robotic demand]
+ties=sum(1 for c in classes if len(dom[c])>1)
+print(f"classes with a tie between domains (split equally): {ties:,} "
+      f"({100*ties/len(classes):.2f}%)",flush=True)
+agg=defaultdict(lambda:[0,0,0,0])  # domain -> [#classes, instances, organic usage, robotic usage]
 for c in classes:
-    d=dom[c]; a=agg[d]
-    a[0]+=1; a[1]+=inst.get(c,0); a[2]+=org.get(c,0); a[3]+=rob.get(c,0)
+    w=1/len(dom[c])
+    for d in dom[c]:
+        a=agg[d]; a[0]+=w; a[1]+=w*inst.get(c,0); a[2]+=w*org.get(c,0); a[3]+=w*rob.get(c,0)
+agg={d:[round(x) for x in a] for d,a in agg.items()}
 SUP=sum(a[1] for a in agg.values()); OD=sum(a[2] for a in agg.values()); RD=sum(a[3] for a in agg.values())
 print(f"\n{'domain':30s} {'#cls':>7} {'supply':>13} {'supply%':>8} {'org.dem':>9} {'org%':>7} {'rob.dem':>9} {'rob%':>7}")
 for d in DOMORD:
