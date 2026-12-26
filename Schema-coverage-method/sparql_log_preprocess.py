@@ -289,6 +289,20 @@ def load_schema(path):
                 sys.exit(f"--schema {path}: unknown kind '{kind}' for {row[0]}")
     return classes, predicates
 
+def code_version():
+    """Git commit of this script, and whether the file differs from that commit, so every
+    summary records which code produced it."""
+    import subprocess
+    here = os.path.dirname(os.path.abspath(__file__))
+    try:
+        commit = subprocess.run(["git", "-C", here, "rev-parse", "HEAD"], capture_output=True,
+                                text=True, check=True).stdout.strip()
+        dirty = subprocess.run(["git", "-C", here, "diff", "--quiet", "HEAD", "--",
+                                os.path.basename(__file__)]).returncode != 0
+        return {"commit": commit, "script_modified_since_commit": dirty}
+    except Exception:
+        return {"commit": None, "script_modified_since_commit": None}
+
 # ----- main -----------------------------------------------------------------
 def stream_unique(log_path, agent_filter, strict):
     """Yield (query_text, count) for unique whitespace-normalized queries that match
@@ -394,6 +408,9 @@ def main():
     TSE = len(classes) + len(predicates)
     USE = len(type_occ) + len(pred_occ)
     summary = {
+        "code_version": code_version(),
+        "log": args.log,
+        "schema": args.schema,
         "parser": args.parser,
         "virtuoso_aware": args.virtuoso,
         "agent_filter": args.agent,
