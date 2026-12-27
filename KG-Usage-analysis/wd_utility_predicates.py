@@ -5,8 +5,8 @@ generated usage metadata also covers predicates and predicate suggestion is equa
 to SPARQL autocomplete."
 
 Same design as wd_utility_ranking.py, but over PREDICATES instead of classes:
-  train  = early-2017 organic Wikidata logs
-  test   = 2018 organic log (int7)
+  train  = Wikidata organic-int1-int3 log2017 (2017-06-12 to 2017-09-03)
+  test   = Wikidata organic-int7 log2018 (2018-02-26 to 2018-03-25)
   usage ranking  = predicate frequency in train (deduplicated queries)
   content ranking = triples per predicate in the 2017 dump (the content-side analogue of
                     instances-per-class, and again the only ranking a maintainer can compute
@@ -109,6 +109,14 @@ for k in K_VALUES:
     r = (k, ndcg(U, k), ndcg(S, k), cov(U, k), cov(S, k)); rows.append(r)
     print("%6d | %13.1f%% %14.1f%% | %10.1f%% %11.1f%%" % r)
 mu, ms = wmrr(U), wmrr(S)
+# Coverage ceiling: test references to wdt: properties outside the 931-predicate schema
+# (properties whose values are literals or external identifiers, e.g. P569, P625, P18, P345)
+# can never be covered by a schema-restricted ranking.
+insch = set(SCHEMA)
+in_refs = sum(v for t, v in test.items() if t in insch)
+print("\nTEST wdt: references: %d to schema predicates (%.1f%%), %d to wdt: properties outside the schema (%.1f%%); distinct outside: %d"
+      % (in_refs, 100*in_refs/total, total-in_refs, 100*(total-in_refs)/total, sum(1 for t in test if t not in insch)))
+print("most-used wdt: properties outside the schema:", ", ".join("%s (%d)" % (t, v) for t, v in sorted(((t, v) for t, v in test.items() if t not in insch), key=lambda x: -x[1])[:10]))
 print("\ndemand-weighted MRR: usage=%.4f  supply=%.4f  ratio=%.1fx" % (mu, ms, mu / ms if ms else float('inf')))
 with open("out/wd_utility_predicates.csv", "w", newline='') as f:
     w = csv.writer(f); w.writerow(["k", "ndcg_usage", "ndcg_supply", "cov_usage", "cov_supply"])

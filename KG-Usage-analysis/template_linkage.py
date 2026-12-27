@@ -26,7 +26,8 @@ Input:
 Schema elements: a query is schema-bearing if it references at least one element of the
 schema used for coverage (Bio2RDF: generated-usage-metadata/bio2rdf-schema/*_26subgraphs.txt;
 Wikidata: generated-usage-metadata/wikidata-schema/{types,preds}_2017.txt): a schema predicate,
-or a schema type in class position (object of rdf:type/rdfs:subClassOf, wdt:P31/wdt:P279)."""
+or a schema type in class position (object of rdf:type/rdfs:subClassOf, wdt:P31/wdt:P279, or
+subject of rdfs:subClassOf/wdt:P279 when the path starts with it; see template_worker.js)."""
 import csv, gzip, sys, json, os, subprocess, tempfile, glob, urllib.parse, re, importlib.util
 csv.field_size_limit(min(sys.maxsize, 2**31 - 1))  # Windows 32-bit C long overflow guard
 spec = importlib.util.spec_from_file_location("pv", "Schema-coverage-method/sparql_log_preprocess.py")

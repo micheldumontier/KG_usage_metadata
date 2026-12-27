@@ -19,6 +19,14 @@ function pathHas(p, set) {
   if (p.items) return p.items.some(x => pathHas(x, set));
   return false;
 }
+function firstSub(p) {          // path STARTS with a subclass step -> its subject is a class
+  if (!p) return false;
+  if (p.termType === 'NamedNode') return SUBS.has(p.value);
+  if (p.pathType === '/') return firstSub(p.items[0]);
+  if (p.pathType === '|') return p.items.some(firstSub);
+  if (p.pathType === '*' || p.pathType === '+' || p.pathType === '?') return firstSub(p.items[0]);
+  return false;
+}
 function qid(t){ const m=t&&t.value&&t.value.match(/\/entity\/(Q\d+)$/); return m?m[1]:null; }
 function walk(node, triples){
   if (Array.isArray(node)){ for(const n of node) walk(n,triples); return; }
@@ -38,7 +46,7 @@ function extract(query){
     const p=t.predicate;
     const isPath = p&&(p.type==='path'||p.pathType);
     const isType = (p&&p.termType==='NamedNode'&&TYPEPROPS.has(p.value)) || (isPath&&pathHas(p,TYPEPROPS));
-    const isSub  = (p&&p.termType==='NamedNode'&&SUBS.has(p.value)) || (isPath&&pathHas(p,SUBS));
+    const isSub  = (p&&p.termType==='NamedNode'&&SUBS.has(p.value)) || (isPath&&firstSub(p));
     if(isType && oo) cls.add(oo);
     if(isSub && so) cls.add(so);
   }

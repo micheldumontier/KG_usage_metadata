@@ -6,7 +6,8 @@
 // Class-position also includes the SUBJECT of P279 (review round 4, comment #8):
 // unlike P31 (subject is an instance, object is a class), P279 relates two
 // classes, so its subject is itself a class too. P31's subject is deliberately
-// NOT included -- only P279.
+// NOT included -- only P279. A subject counts only when the path STARTS with P279 (P279,
+// P279*, P279/P31 ...): in wd:Q64 wdt:P31/wdt:P279* ?c the subject is an instance.
 const readline = require('readline');
 const { Parser } = require('sparqljs');
 const parser = new Parser({ baseIRI: 'http://www.wikidata.org/' });
@@ -21,10 +22,12 @@ function pathHasType(p) {
   if (p.items) return p.items.some(pathHasType);
   return false;
 }
-function pathHasSubClass(p) {
+function pathHasSubClass(p) {          // path STARTS with a subclass step -> its subject is a class
   if (!p) return false;
   if (p.termType === 'NamedNode') return p.value === SUBCLASS_PROP;
-  if (p.items) return p.items.some(pathHasSubClass);
+  if (p.pathType === '/') return pathHasSubClass(p.items[0]);
+  if (p.pathType === '|') return p.items.some(pathHasSubClass);
+  if (p.pathType === '*' || p.pathType === '+' || p.pathType === '?') return pathHasSubClass(p.items[0]);
   return false;
 }
 function qid(t){ const m=t&&t.value&&t.value.match(/\/entity\/(Q\d+)$/); return m?m[1]:null; }

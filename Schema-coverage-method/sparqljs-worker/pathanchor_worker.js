@@ -2,8 +2,10 @@
 // star=1 if the query uses any */+ property path. anchors = object Q-ids of triples
 // whose predicate path contains a */+ over wdt:P279 (subclass-of) -- i.e. exactly the
 // classes whose subclasses a closure/answer-based notion of "use" would additionally credit.
-// types = explicit class-position references (objects of P31/P279, incl. paths) so the
-// driver can subtract already-named types and report a TIGHT closure-addition bound.
+// types = explicit class-position references, with the paper's definition of class
+// position: the object of P31/P279 (incl. paths containing them), or the subject of P279.
+// A subject counts only when the path STARTS with P279 (P279, P279*, P279/P31 ...): in
+// wd:Q64 wdt:P31/wdt:P279* ?c the subject is an instance, not a class.
 const readline = require('readline');
 const { Parser } = require('sparqljs');
 const parser = new Parser({ baseIRI: 'http://www.wikidata.org/entity/' });
@@ -12,6 +14,10 @@ const P31 = 'http://www.wikidata.org/prop/direct/P31';
 const SUBCLASS = new Set([P279, 'http://www.w3.org/2000/01/rdf-schema#subClassOf']);
 const TYPEPROPS = new Set([P31, P279, 'http://www.w3.org/2000/01/rdf-schema#subClassOf']);
 const QID = /wikidata\.org\/entity\/(Q\d+)$/;
+// does the path start with a subclass step (so that its subject is a class)?
+function firstSub(p){ if(!p) return false; if(p.termType==='NamedNode') return SUBCLASS.has(p.value);
+  if(p.pathType==='/') return firstSub(p.items[0]); if(p.pathType==='|') return p.items.some(firstSub);
+  if(p.pathType==='*'||p.pathType==='+'||p.pathType==='?') return firstSub(p.items[0]); return false; }
 function pathHasType(p){ if(!p)return false; if(p.termType==='NamedNode')return TYPEPROPS.has(p.value);
   if(p.items)return p.items.some(pathHasType); return false; }
 let usesStar = false;
@@ -49,6 +55,9 @@ function extract(query){
     }
     if(isType&&t.object&&t.object.termType==='NamedNode'){
       const m=QID.exec(t.object.value); if(m) types.add(m[1]);
+    }
+    if(firstSub(p)&&t.subject&&t.subject.termType==='NamedNode'){
+      const m=QID.exec(t.subject.value); if(m) types.add(m[1]);
     }
   }
   return {v:1,star:usesStar?1:0,anchors:[...anchors],types:[...types]};

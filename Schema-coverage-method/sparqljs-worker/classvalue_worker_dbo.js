@@ -15,8 +15,15 @@ const TYPEPROPS = new Set([
 const SUBCLASS_PROP = 'http://www.w3.org/2000/01/rdf-schema#subClassOf';
 function pathHasType(p){ if(!p)return false; if(p.termType==='NamedNode')return TYPEPROPS.has(p.value);
   if(p.items)return p.items.some(pathHasType); return false; }
-function pathHasSubClass(p){ if(!p)return false; if(p.termType==='NamedNode')return p.value===SUBCLASS_PROP;
-  if(p.items)return p.items.some(pathHasSubClass); return false; }
+// subject of rdfs:subClassOf counts only when the path STARTS with it (subject is then a class)
+function pathHasSubClass(p) {          // path STARTS with a subclass step -> its subject is a class
+  if (!p) return false;
+  if (p.termType === 'NamedNode') return p.value === SUBCLASS_PROP;
+  if (p.pathType === '/') return pathHasSubClass(p.items[0]);
+  if (p.pathType === '|') return p.items.some(pathHasSubClass);
+  if (p.pathType === '*' || p.pathType === '+' || p.pathType === '?') return pathHasSubClass(p.items[0]);
+  return false;
+}
 function collectPathIris(p,s){ if(!p)return; if(p.termType==='NamedNode'){s.add(p.value);return;}
   if(p.items)for(const it of p.items)collectPathIris(it,s); }
 function walk(node,triples){

@@ -55,7 +55,7 @@ def class_demand(files):
 if os.path.exists(CACHE):
     c=json.load(open(CACHE)); train,test=c["train"],c["test"]; print("loaded cached demand vectors")
 else:
-    print("parsing TRAIN (early 2017 organic)...",flush=True); train=class_demand(TRAIN)
+    print("parsing TRAIN (organic, 2017-06-12 to 2017-09-03)...",flush=True); train=class_demand(TRAIN)
     print("parsing TEST (2018 organic int7)...",flush=True);   test=class_demand(TEST)
     os.makedirs("out",exist_ok=True); json.dump({"train":train,"test":test},open(CACHE,"w"))
 
@@ -103,3 +103,15 @@ with open("out/wd_utility_ranking.csv","w",newline='') as f:
     for k,nu,ns,cu,cs in rows: w.writerow([k,f"{nu:.2f}",f"{ns:.2f}",f"{cu:.2f}",f"{cs:.2f}"])
     w.writerow([]); w.writerow(["weighted_MRR_usage","weighted_MRR_supply"]); w.writerow([f"{mu:.4f}",f"{ms:.4f}"])
 print("wrote out/wd_utility_ranking.csv")
+# Class examples: rank of the largest and of the most-used classes in both rankings
+# (training data; ranks over the 103,355 schema classes, ties broken by QID).
+labels={}
+if os.path.exists("generated-usage-metadata/wikidata-schema/qid_labels_en.tsv"):
+    for l in open("generated-usage-metadata/wikidata-schema/qid_labels_en.tsv",encoding="utf-8"):
+        q,_,lab=l.rstrip("\r\n").partition("\t"); labels[q]=lab
+rU={t:i+1 for i,t in enumerate(U)}; rS={t:i+1 for i,t in enumerate(S)}
+print("\nclass examples (TRAIN): QID, label, instances, rank by instances, queries, rank by usage")
+for title,lst in (("10 largest classes",S[:10]),("10 most-used classes",U[:10])):
+    print(" ",title)
+    for t in lst:
+        print("   %-10s %-30s %10d %7d %7d %7d"%(t,labels.get(t,"")[:30],supply.get(t,0),rS[t],train.get(t,0),rU[t]))
