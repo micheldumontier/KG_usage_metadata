@@ -3,6 +3,9 @@ type overlaps between paired logs (Section 4.8.3).
 
 Counts are the unique-query counts of the released per-element files; ranking within a
 single log is unaffected by time normalization, so no durations are needed here.
+Types with equal counts are ordered alphabetically by IRI and share a rank; in the LaTeX rows
+a type tied with the one above it is marked with "=". Ties across the top-10 / top-50
+cutoff are reported (LaTeX comment line / "ties at rank 50" in top50_overlap.txt).
 
 Usage:  python KG-Usage-analysis/top_types_tables.py
 Writes: analysis-results/usage-patterns/{top10_bio2rdf.tex, top10_wikidata.tex, top50_overlap.txt}"""
@@ -49,20 +52,35 @@ def name(e):
 def top(p, k):
     d = pd.read_csv(os.path.join(G, LOGS[p]))
     d.columns = ["element", "count"]
-    d = d[d["element"].map(is_type)].nlargest(k, "count")
-    return list(zip(d["element"], d["count"].astype(int)))
+    d = d[d["element"].map(is_type)].sort_values(["count", "element"], ascending=[False, True])
+    return list(zip(d["element"], d["count"].astype(int)))[:k]
+
+def boundary_tie(p, k):
+    """Types outside the top k that have the same count as the k-th type."""
+    t = top(p, 10**9)
+    return [e for e, n in t[k:] if n == t[k - 1][1]] if len(t) > k else []
 
 def latex_rows(cols, pairs):
     T = {p: top(p, 10) for p in cols}; shared = {}
     for a, b in pairs:
         c = {e for e, _ in T[a]} & {e for e, _ in T[b]}; shared[a] = shared[b] = c
+    # Ties: types with equal counts share a rank (listed alphabetically by IRI); a type tied
+    # with the one above it is marked with "=" in the table.
     rows = []
     for i in range(10):
         cells = []
         for p in cols:
             e, n = T[p][i]; t = name(e)
-            cells.append((r"\textbf{%s}" % t if e in shared[p] else t) + f" ({n:,})")
+            t = r"\textbf{%s}" % t if e in shared[p] else t
+            if i > 0 and T[p][i - 1][1] == n:
+                t = "=" + t
+            cells.append(t + f" ({n:,})")
         rows.append(f"{i + 1} & " + " & ".join(cells) + r" \\")
+    for p in cols:
+        extra = boundary_tie(p, 10)
+        if extra:
+            msg = f"% {LOGS[p]}: {len(extra)} more type(s) outside the top 10 with the same count as rank 10"
+            rows.append(msg); print(msg)
     return "\n".join(rows) + "\n"
 
 os.makedirs(OUT, exist_ok=True)
@@ -75,7 +93,8 @@ PAIRS = [("A", "B", "Bio2RDF all 2013 vs 2019"), ("C", "D", "Bio2RDF robotic vs 
 lines = []
 for a, b, lab in PAIRS:
     sa, sb = {e for e, _ in top(a, 50)}, {e for e, _ in top(b, 50)}
-    lines.append(f"{lab:46s} common {len(sa & sb):2d}/50 = {100 * len(sa & sb) / len(sa):.0f}%")
+    ties = f"  (ties at rank 50: {len(boundary_tie(a, 50))} / {len(boundary_tie(b, 50))} more types)"
+    lines.append(f"{lab:46s} common {len(sa & sb):2d}/50 = {100 * len(sa & sb) / len(sa):.0f}%{ties}")
 # Count ranges inside and outside the top 50 (method section's example, organic-int1 2017 log)
 allt = top("H", 10**9); c = [n for _, n in allt]
 lines.append(f"\nWikidata organic-int1 log2017_kg2017: {len(c):,} used types; top 50 counts {c[0]:,} to {c[49]:,}; "

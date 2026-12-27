@@ -1,8 +1,8 @@
-Bio2RDF all 2013 vs 2019                       common 10/50 = 20%
-Bio2RDF robotic vs organic 2019                common 19/50 = 38%
-Wikidata robotic vs organic 2017 (int1)        common 14/50 = 28%
-Wikidata robotic vs organic 2018 (int7)        common 18/50 = 36%
-Wikidata organic 2017 vs 2018 (int1 vs int7)   common 22/50 = 44%
-Wikidata robotic 2017 vs 2018 (int1 vs int7)   common 16/50 = 32%
+Bio2RDF all 2013 vs 2019                       common 10/50 = 20%  (ties at rank 50: 2 / 2 more types)
+Bio2RDF robotic vs organic 2019                common 19/50 = 38%  (ties at rank 50: 0 / 9 more types)
+Wikidata robotic vs organic 2017 (int1)        common 14/50 = 28%  (ties at rank 50: 0 / 1 more types)
+Wikidata robotic vs organic 2018 (int7)        common 18/50 = 36%  (ties at rank 50: 0 / 2 more types)
+Wikidata organic 2017 vs 2018 (int1 vs int7)   common 22/50 = 44%  (ties at rank 50: 1 / 2 more types)
+Wikidata robotic 2017 vs 2018 (int1 vs int7)   common 16/50 = 32%  (ties at rank 50: 0 / 0 more types)
 
 Wikidata organic-int1 log2017_kg2017: 3,559 used types; top 50 counts 6,872 to 145; ranks 51 to 3,559 counts 145 to 1
