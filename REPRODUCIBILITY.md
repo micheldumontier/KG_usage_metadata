@@ -37,7 +37,7 @@ Figure numbers are those of the current `main.pdf`.
 | 6 | `frequency_distribution.png` | `KG-Usage-analysis/regenerate_figures.py` (writes `analysis-results/frequency-distribution/`) |
 | 7 | `image16.png` | hand-drawn (usage-metadata model) |
 | 8 | `utility_autocomplete.png` | `KG-Usage-analysis/wd_utility.py` |
-| 9 | `image21.png` | external, <https://marmhm.github.io/Schema-usage-graph/> |
+| 9 | `schema_usage_graph.png` (was `image21.png`) | `KG-Usage-analysis/schema_usage_graph.py` → `analysis-results/schema-usage-graph/` (also the interactive `index.html`) |
 
 The former top-10 frequent-types figure (`image7.png`) was replaced by Tables 15 and 16
 (see Section 3), which are readable at print size and report the counts directly.
@@ -51,7 +51,7 @@ from `KG-Usage-analysis/Bio2RDF-federated-querying/`) was removed along with the
 "Pairwise Schema Type Usage of Bio2RDF" subsection (comment #7, review round 4):
 the method couldn't distinguish genuine 2013 `SERVICE`-based cross-dataset joins
 from the 2019 unified-endpoint architecture, so the reported "3 vs 22" comparison
-conflated a real usage question with an architectural artifact. `image21.png` also
+conflated a real usage question with an architectural artifact. The schema usage graph (then `image21.png`) also
 moved position (comment #6): it now illustrates a usage-aware exploration
 interface in the Utility subsection rather than sitting in the Bio2RDF results,
 which is why it is the last figure despite being one of the earlier-produced images. The `Bio2RDF-federated-querying/` notebooks and their

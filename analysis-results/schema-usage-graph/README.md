@@ -1,0 +1,17 @@
+# Bio2RDF schema usage graph (`fig:l5`)
+
+The 2024 Bio2RDF schema (26 subgraphs) drawn as a graph, one panel per dataset: nodes are schema
+types, edges schema patterns (type–predicate–type). Colour and size of a used type show the number
+of unique organic queries referencing it; colour and width of an edge show the number referencing
+its predicate (one predicate can label several edges). One blue hue, light = rarely used,
+dark = most used, log scale; unused types and predicates are grey. The two edges between datasets
+(goa GO-Annotation – sgd Protein / RNA) are left out of the static figure only.
+
+Run (from the repo root): `python3 KG-Usage-analysis/schema_usage_graph.py [usage csv]`
+
+Input: `generated-usage-metadata/Bio2RDF organic log2019_kg2024_combined_schema_elements.csv`
+(default), `generated-usage-metadata/bio2rdf-schema/raw/schema_patterns_26subgraphs.csv`,
+`generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv`.
+
+Output (this folder): `schema_usage_graph.png` (figure for the paper), `index.html` (interactive
+version with exact counts on hover; replaces the page at marmhm.github.io/Schema-usage-graph).
