@@ -22,7 +22,11 @@ Input:
               Default path: data/logs/bio2rdf_2019-2021.csv (override with the 2nd argument).
   wikidata -- the seven date-named 28-day organic interval logs
               data/logs/wikidata/YYYY-MM-DD_YYYY-MM-DD_organic.tsv.gz (aliases such as
-              int1_2017_organic.tsv.gz are not read)."""
+              int1_2017_organic.tsv.gz are not read).
+Schema elements: a query is schema-bearing if it references at least one element of the
+schema used for coverage (Bio2RDF: generated-usage-metadata/bio2rdf-schema/*_26subgraphs.txt;
+Wikidata: generated-usage-metadata/wikidata-schema/{types,preds}_2017.txt): a schema predicate,
+or a schema type in class position (object of rdf:type/rdfs:subClassOf, wdt:P31/wdt:P279)."""
 import csv, gzip, sys, json, os, subprocess, tempfile, glob, urllib.parse, re, importlib.util
 csv.field_size_limit(min(sys.maxsize, 2**31 - 1))  # Windows 32-bit C long overflow guard
 spec = importlib.util.spec_from_file_location("pv", "Schema-coverage-method/sparql_log_preprocess.py")
@@ -32,20 +36,31 @@ WORKER = os.path.expanduser("~/.local/sparqljs-worker/template_worker.js")
 
 def wclean(q): return pv.normalize_ws(pv.HTTP_TAIL.sub('', urllib.parse.unquote_plus(q)))
 
+# Schema elements are the same sets as in the coverage analysis (Tables tab:4/tab:5):
+# Bio2RDF 2024 schema, 350 types + 191 predicates; Wikidata KG2017, 103,355 types + 931 predicates.
+def _lines(path, prefix=""):
+    with open(path, encoding="utf-8") as f:
+        return {prefix + l.strip() for l in f if l.strip()}
+_B = "generated-usage-metadata/bio2rdf-schema"
+_W = "generated-usage-metadata/wikidata-schema"
+B_TYPES, B_PREDS = _lines(f"{_B}/types_26subgraphs.txt"), _lines(f"{_B}/predicates_26subgraphs.txt")
+W_TYPES = _lines(f"{_W}/types_2017.txt", "http://www.wikidata.org/entity/")
+W_PREDS = _lines(f"{_W}/preds_2017.txt", "http://www.wikidata.org/prop/direct/")
+
 CONFIG = {
     "bio2rdf": {
         "base": "http://bio2rdf.org/",
         "typeprops": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type,"
                      "http://www.w3.org/2000/01/rdf-schema#subClassOf",
-        "class_ok": lambda iri: "_vocabulary:" in iri,  # Bio2RDF schema types
-        "pred_ok":  lambda iri: "_vocabulary:" in iri,  # Bio2RDF schema predicates
+        "class_ok": lambda iri: iri in B_TYPES,
+        "pred_ok":  lambda iri: iri in B_PREDS,
     },
     "wikidata": {
         "base": "http://www.wikidata.org/",
         "typeprops": "http://www.wikidata.org/prop/direct/P31,"
                      "http://www.wikidata.org/prop/direct/P279",
-        "class_ok": lambda iri: "/entity/Q" in iri,
-        "pred_ok":  lambda iri: "/prop/direct/P" in iri,  # wdt:Pxxx direct properties
+        "class_ok": lambda iri: iri in W_TYPES,
+        "pred_ok":  lambda iri: iri in W_PREDS,
     },
 }
 

@@ -1,4 +1,6 @@
 """Coverage of a Bio2RDF query set against a given (version-matched) schema.
+Used elements are counted as in the main pipeline (sparql_log_preprocess.py): a type when it
+occurs as a subject/object IRI, a predicate when it occurs in predicate position.
 Usage: python3 bio2rdf_coverage_vs_schema.py <queries.txt> <types.txt> <preds.txt> <label>"""
 import csv, sys, json, os, subprocess, tempfile, importlib.util, re
 csv.field_size_limit(min(sys.maxsize, 2**31 - 1))  # Windows 32-bit C long overflow guard
@@ -30,8 +32,9 @@ for r in res:
     for iri in r.get("iris",[])+r.get("preds",[]):
         m=VOC.match(iri)
         if m and m.group(2)!='Resource': ref.add(iri)
-        if iri in TYPES: ut.add(iri)
-        if iri in PREDS: up.add(iri)
+    # Same rule as the main pipeline (sparql_log_preprocess.py): a type counts when it occurs as
+    # a subject/object IRI, a predicate when it occurs in predicate position.
+    ut|=set(r.get("iris",[]))&TYPES; up|=set(r.get("preds",[]))&PREDS
 USE=len(ut)+len(up)
 inref=len(ref & TSE)
 print(f"[{LABEL}] occ={occ:,} unique={len(qs):,} valid={valid:,}  |schema TSE|={len(TSE)} ({len(TYPES)}T+{len(PREDS)}P)")
