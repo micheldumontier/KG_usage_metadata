@@ -3,7 +3,7 @@
 **Purpose.** Produces the figure and numbers in the Class Size and Class Usage section
 (`sec:Qdemandsec`): for every class, its size (instances in the 2017 KG) against its usage (number
 of unique queries in Wikidata organic-full log2017_kg2017 that use it in class position: object
-of `P31`/`P279`, or subject of `P279`). Reports the share of schema types never used in class
+of `P31`/`P279`, or subject of a path that starts with `P279`; property paths included). Reports the share of schema types never used in class
 position and the share of instances they hold, the Spearman correlation between size and usage,
 and example classes. The domain table of the same section is in `../wikidata-domains/`.
 

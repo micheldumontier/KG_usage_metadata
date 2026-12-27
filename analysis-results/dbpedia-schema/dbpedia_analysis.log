@@ -1,4 +1,3 @@
-nohup: ignoring input
 DBpedia unique cleaned texts: 4,205,038; parsing...
 saved parse results -> out/dbpedia_parsed.jsonl.gz
 valid=4,190,751  TSE=3814 (classes 790, preds 3024)
@@ -8,15 +7,15 @@ coverage: USE=2182 (used classes 682, used preds 1500) = 57.21%
   used in class position:                 682 (94.5%)
   value-only (never class position):      40 (5.5%)
 lines (executions): 6,535,500; unique texts: 4,205,038
-  top class usage (unique queries): [('Place', 414400, 1642816), ('Airport', 382512, 45369), ('Person', 56671, 5056929), ('MusicalArtist', 27640, 209654), ('PopulatedPlace', 9397, 1240212), ('Film', 7144, 481903), ('Work', 4040, 1401754), ('Band', 3653, 122951), ('Settlement', 3452, 1290537), ('Company', 3140, 276464)]
-  top class usage (executions): [('Place', 1332724, 1642816), ('Airport', 1263280, 45369), ('Person', 94987, 5056929), ('MusicalArtist', 39337, 209654), ('PopulatedPlace', 15667, 1240212), ('Band', 10634, 122951), ('Film', 7958, 481903), ('Company', 5051, 276464), ('Work', 4847, 1401754), ('Settlement', 4147, 1290537)]
+  top class usage (unique queries): [('Place', 414399, 1642816), ('Airport', 382512, 45369), ('Person', 56669, 5056929), ('MusicalArtist', 27640, 209654), ('PopulatedPlace', 9396, 1240212), ('Film', 7144, 481903), ('Work', 4039, 1401754), ('Band', 3653, 122951), ('Settlement', 3452, 1290537), ('Company', 3140, 276464)]
+  top class usage (executions): [('Place', 1332720, 1642816), ('Airport', 1263280, 45369), ('Person', 94984, 5056929), ('MusicalArtist', 39337, 209654), ('PopulatedPlace', 15666, 1240212), ('Band', 10634, 122951), ('Film', 7958, 481903), ('Company', 5051, 276464), ('Work', 4846, 1401754), ('Settlement', 4147, 1290537)]
   largest classes never used in class position: [('Tenure', 1288270), ('WikimediaTemplate', 223287), ('MilitaryService', 54748), ('Academic', 42700), ('CityDistrict', 32205), ('Sailor', 5292), ('HistoricalEvent', 4720), ('Earthquake', 4065)]
 --- class size vs. class usage (unique queries) ---
   dbo classes never used in class position: 108 of 790 (13.7%), holding 2.2% of all instances
   10 largest classes: 10 used; 51.0% of class usage
   25 largest classes: 24 used; 53.7% of class usage
   100 largest classes: 98 used; 58.2% of class usage
-  10 largest (instances, usage, usage rank): [('Image', 14246647, 75, 48), ('CareerStation', 5698867, 486, 19), ('Person', 5056929, 56671, 3), ('TimePeriod', 4915627, 8, 228), ('Species', 4824334, 61, 55), ('Eukaryote', 4816878, 180, 26), ('Animal', 4808535, 56, 60), ('Place', 1642816, 414400, 1), ('SportsTeamMember', 1506469, 4, 427), ('Work', 1401754, 4040, 7)]
+  10 largest (instances, usage, usage rank): [('Image', 14246647, 75, 48), ('CareerStation', 5698867, 486, 19), ('Person', 5056929, 56669, 3), ('TimePeriod', 4915627, 8, 244), ('Species', 4824334, 61, 55), ('Eukaryote', 4816878, 180, 26), ('Animal', 4808535, 56, 60), ('Place', 1642816, 414399, 1), ('SportsTeamMember', 1506469, 4, 445), ('Work', 1401754, 4039, 7)]
   Spearman rho (size vs. usage), used classes (682): 0.68 (p=1.8e-93)
-  Spearman rho, all classes (790): 0.67 (p=5.0e-105)
+  Spearman rho, all classes (790): 0.67 (p=5.1e-105)
 wrote out/dbpedia_classpos_used.csv

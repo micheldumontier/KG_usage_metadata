@@ -12,13 +12,21 @@ def first(*names):
     for n in names:
         if os.path.exists(f"{WD}/{n}"): return f"{WD}/{n}"
     return f"{WD}/{names[0]}"
+def intervals():
+    """The seven date-named organic interval logs (YYYY-MM-DD_YYYY-MM-DD_organic.tsv.gz). Aliases
+    such as int1_2017_organic.tsv.gz point to the same files and are not read, so that no interval
+    is counted twice."""
+    ps = sorted(p for p in glob.glob(f"{WD}/*_organic.tsv.gz")
+                if re.fullmatch(r"\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}_organic\.tsv\.gz", os.path.basename(p)))
+    if len(ps) != 7: sys.exit(f"expected 7 date-named organic interval logs in {WD}, found {len(ps)}")
+    return ps
 # source -> (log files, sourceCategory filter, schema years). The first year names the
 # main output files; each further year is counted from the same parse and written with a
 # _kg<year> suffix (e.g. organic-full log2017 against KG2018 for Tables 4-5).
 SRC={
  "organic2017":  ([first("int1_2017_organic.tsv.gz","2017-06-12_2017-07-09_organic.tsv.gz")], None, ["2017"]),
  "organic2018":  ([first("int7_2018_organic.tsv.gz","2018-02-26_2018-03-25_organic.tsv.gz")], None, ["2018"]),
- "allorganic2017":(sorted(glob.glob(f"{WD}/*organic*.tsv.gz")), None, ["2017","2018"]),
+ "allorganic2017":(intervals, None, ["2017","2018"]),
  "robotic2017":  ([f"{WD}/int1_2017_all.tsv.gz"], "robotic", ["2017"]),
  "robotic2018":  ([f"{WD}/int7_2018_all.tsv.gz"], "robotic", ["2018"]),
 }
@@ -41,6 +49,8 @@ def parallel_extract(prepped, nw=14):
 def main():
     src=sys.argv[1]
     files,filt,years=SRC[src]
+    if callable(files): files=files()
+    print(f"[{src}] logs:", ", ".join(os.path.basename(p) for p in files), flush=True)
     print(f"[{src}] files: {files}",flush=True)
     counts={}; nq=0
     for path in files:

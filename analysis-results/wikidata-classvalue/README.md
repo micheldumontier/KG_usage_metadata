@@ -1,8 +1,8 @@
 # Wikidata class position vs. value position (Table `tab:classvalue`)
 
 **Purpose.** Classifies each type used in Wikidata organic-full log2017_kg2017 and Wikidata
-robotic-int1 log2017_kg2017 as class-position (object of `wdt:P31`/`wdt:P279`, or subject of
-`wdt:P279`) or value-only. Also writes the class-position usage per class (unique queries) used
+robotic-int1 log2017_kg2017 as class-position (object of `wdt:P31`/`wdt:P279`, or subject of a path that
+starts with `wdt:P279`; property paths included) or value-only. Also writes the class-position usage per class (unique queries) used
 by the class size and domain analyses.
 
 **Run** (from the repo root; server, needs Node + sparqljs):

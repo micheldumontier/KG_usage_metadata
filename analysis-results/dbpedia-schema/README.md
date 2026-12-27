@@ -3,7 +3,8 @@
 **Purpose.** DBpedia is a third KG (OWL-style schema like Bio2RDF, broad like Wikidata). This
 folder produces the DBpedia numbers in the Class Size and Class Usage section and in
 `tab:generality`: which `dbo:` classes are used in class position (object of `rdf:type` or
-`rdfs:subClassOf`, or subject of `rdfs:subClassOf`) and which only as values; and how class
+`rdfs:subClassOf`, including property paths, or subject of a path that starts with
+`rdfs:subClassOf`) and which only as values; and how class
 usage relates to class size. Class usage is counted once per unique query, as for Wikidata;
 the count per execution is also reported.
 

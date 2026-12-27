@@ -4,7 +4,7 @@
 the 2017 KG, and its share of class usage in Wikidata organic-int1 log2017_kg2017 and Wikidata
 robotic-int1 log2017_kg2017 (the same period, interval 1, 12 June – 9 July 2017). Class usage is
 the number of unique queries that use a class in class position (object of `P31`/`P279`, or
-subject of `P279`). Domains are represented by manually selected general classes (anchors).
+subject of a path that starts with `P279`; property paths included). Domains are represented by manually selected general classes (anchors).
 Each class gets the domain of its nearest anchor in the `P279` hierarchy (fewest subclass-of
 links); when anchors of several domains are equally near, the class is split equally between
 them. A sensitivity check shows how the table depends on these choices.

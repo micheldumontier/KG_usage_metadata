@@ -1,7 +1,7 @@
 """Quantify the class-position vs value-position split for Wikidata query logs.
 Shows how much of the "used schema types" are genuinely used as classes (object of
 P31/P279) vs merely referenced as property values. Evidence for the reframing /R2-1.1/."""
-import csv, gzip, sys, json, os, subprocess, tempfile, urllib.parse, importlib.util, glob
+import csv, gzip, sys, json, os, re, subprocess, tempfile, urllib.parse, importlib.util, glob
 csv.field_size_limit(min(sys.maxsize, 2**31 - 1))  # Windows 32-bit C long overflow guard
 spec=importlib.util.spec_from_file_location("pv","Schema-coverage-method/sparql_log_preprocess.py")
 pv=importlib.util.module_from_spec(spec); spec.loader.exec_module(pv)
@@ -13,9 +13,17 @@ def first(*names):
     for n in names:
         if os.path.exists(f"{WD}/{n}"): return f"{WD}/{n}"
     return f"{WD}/{names[0]}"
+def intervals():
+    """The seven date-named organic interval logs (YYYY-MM-DD_YYYY-MM-DD_organic.tsv.gz). Aliases
+    such as int1_2017_organic.tsv.gz point to the same files and are not read, so that no interval
+    is counted twice."""
+    ps = sorted(p for p in glob.glob(f"{WD}/*_organic.tsv.gz")
+                if re.fullmatch(r"\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}_organic\.tsv\.gz", os.path.basename(p)))
+    if len(ps) != 7: sys.exit(f"expected 7 date-named organic interval logs in {WD}, found {len(ps)}")
+    return ps
 # organic2017 = organic-full (all seven intervals); organic_int1 = interval 1 only, the same
 # period as robotic2017, for organic-vs-robotic comparisons.
-SRC={"organic2017":(sorted(glob.glob(f"{WD}/*organic*.tsv.gz")),None),
+SRC={"organic2017":(intervals,None),
      "organic_int1":([first("int1_2017_organic.tsv.gz","2017-06-12_2017-07-09_organic.tsv.gz")],None),
      "robotic2017":([f"{WD}/int1_2017_all.tsv.gz"],"robotic")}
 def wclean(q): return pv.normalize_ws(pv.HTTP_TAIL.sub('',urllib.parse.unquote_plus(q)))
@@ -39,6 +47,8 @@ def parallel(prepped,nw=14):
 
 inst={r["class"]:int(r["instances"]) for r in csv.DictReader(open(f"{SUP}/instances_per_class_2017.csv"))}
 src=sys.argv[1]; files,filt=SRC[src]
+if callable(files): files=files()
+print(f"[{src}] logs:", ", ".join(os.path.basename(p) for p in files), flush=True)
 counts={}
 for path in files:
     with gzip.open(path,'rt',encoding='utf-8',errors='replace') as f:
