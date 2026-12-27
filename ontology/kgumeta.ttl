@@ -1,0 +1,226 @@
+@prefix kgumeta: <https://w3id.org/kgumeta#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix vann:    <http://purl.org/vocab/vann/> .
+
+# KG Usage Metadata vocabulary (KGUmeta).
+# Reuses DCAT, Dublin Core and PROV wherever a term fits; the terms below cover only what
+# those vocabularies do not: query logs, schema snapshots, and how often each schema
+# element of a knowledge graph is used in the queries of a log.
+
+<https://w3id.org/kgumeta>
+    a owl:Ontology ;
+    dct:title "KG Usage Metadata vocabulary (KGUmeta)"@en ;
+    dct:description "Terms for describing how the schema elements (types and predicates) of a knowledge graph are used in the SPARQL queries of a query log. Used together with DCAT, Dublin Core and PROV."@en ;
+    dct:license <https://opensource.org/licenses/MIT> ;
+    owl:versionInfo "0.1" ;
+    vann:preferredNamespacePrefix "kgumeta" ;
+    vann:preferredNamespaceUri "https://w3id.org/kgumeta#" ;
+    rdfs:seeAlso <https://github.com/MaastrichtU-IDS/KG_usage_metadata> .
+
+# ---------------------------------------------------------------- classes
+
+kgumeta:KGUsageMetadata
+    a owl:Class ;
+    rdfs:subClassOf dcat:Dataset ;
+    rdfs:label "KG usage metadata"@en ;
+    rdfs:comment "A dataset that describes how the schema elements of one knowledge graph version are used in the queries of one SPARQL query log."@en ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:QueryLog
+    a owl:Class ;
+    rdfs:subClassOf dcat:Dataset ;
+    rdfs:label "query log"@en ;
+    rdfs:comment "A collection of SPARQL queries sent to the endpoint of a knowledge graph during a period of time."@en ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:SchemaSnapshot
+    a owl:Class ;
+    rdfs:subClassOf dcat:Dataset ;
+    rdfs:label "schema snapshot"@en ;
+    rdfs:comment "The set of schema elements (types and predicates) extracted from one version of a knowledge graph."@en ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:ElementUsage
+    a owl:Class ;
+    rdfs:label "element usage"@en ;
+    rdfs:comment "The usage of one schema element in the queries of one query log."@en ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:TypeUsage
+    a owl:Class ;
+    rdfs:subClassOf kgumeta:ElementUsage ;
+    rdfs:label "type usage"@en ;
+    rdfs:comment "The usage of a schema type (class) in the queries of one query log."@en ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:PredicateUsage
+    a owl:Class ;
+    rdfs:subClassOf kgumeta:ElementUsage ;
+    rdfs:label "predicate usage"@en ;
+    rdfs:comment "The usage of a schema predicate in the queries of one query log."@en ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:AgentType
+    a owl:Class ;
+    rdfs:label "agent type"@en ;
+    rdfs:comment "The kind of client whose queries a query log contains."@en ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:Organic
+    a kgumeta:AgentType ;
+    rdfs:label "organic"@en ;
+    rdfs:comment "Queries sent by human users, e.g. through a web browser or a query interface."@en ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:Robotic
+    a kgumeta:AgentType ;
+    rdfs:label "robotic"@en ;
+    rdfs:comment "Queries sent by programs, e.g. scripts, bots or applications."@en ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:OrganicAndRobotic
+    a kgumeta:AgentType ;
+    rdfs:label "organic and robotic"@en ;
+    rdfs:comment "Organic and robotic queries together; entries without agent information are excluded."@en ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:AllAgents
+    a kgumeta:AgentType ;
+    rdfs:label "all agents"@en ;
+    rdfs:comment "All queries of a log that records no agent information, so organic and robotic queries cannot be separated."@en ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+# ---------------------------------------------------------------- object properties
+
+kgumeta:queryLog
+    a owl:ObjectProperty ;
+    rdfs:subPropertyOf prov:wasDerivedFrom ;
+    rdfs:label "query log"@en ;
+    rdfs:comment "The query log from which the usage metadata were computed."@en ;
+    rdfs:domain kgumeta:KGUsageMetadata ;
+    rdfs:range kgumeta:QueryLog ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:schemaSnapshot
+    a owl:ObjectProperty ;
+    rdfs:subPropertyOf prov:wasDerivedFrom ;
+    rdfs:label "schema snapshot"@en ;
+    rdfs:comment "The schema snapshot against which the queries of the log were matched."@en ;
+    rdfs:domain kgumeta:KGUsageMetadata ;
+    rdfs:range kgumeta:SchemaSnapshot ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:agentType
+    a owl:ObjectProperty ;
+    rdfs:label "agent type"@en ;
+    rdfs:comment "The kind of client whose queries were analysed."@en ;
+    rdfs:range kgumeta:AgentType ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:elementUsage
+    a owl:ObjectProperty ;
+    rdfs:label "element usage"@en ;
+    rdfs:comment "Links usage metadata to the usage of one schema element."@en ;
+    rdfs:domain kgumeta:KGUsageMetadata ;
+    rdfs:range kgumeta:ElementUsage ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:schemaElement
+    a owl:ObjectProperty ;
+    rdfs:label "schema element"@en ;
+    rdfs:comment "The schema element (type or predicate) whose usage is described."@en ;
+    rdfs:domain kgumeta:ElementUsage ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+# ---------------------------------------------------------------- datatype properties
+
+kgumeta:queryCount
+    a owl:DatatypeProperty ;
+    rdfs:label "query count"@en ;
+    rdfs:comment "Number of distinct valid queries of the log that reference the schema element: a type in subject or object position of a triple pattern, a predicate in predicate position (including property paths)."@en ;
+    rdfs:domain kgumeta:ElementUsage ;
+    rdfs:range xsd:integer ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:logEntries
+    a owl:DatatypeProperty ;
+    rdfs:label "log entries"@en ;
+    rdfs:comment "Number of log entries analysed, i.e. query executions of the selected agent type."@en ;
+    rdfs:range xsd:integer ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:uniqueQueries
+    a owl:DatatypeProperty ;
+    rdfs:label "unique queries"@en ;
+    rdfs:comment "Number of distinct query texts among the analysed log entries."@en ;
+    rdfs:range xsd:integer ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:validUniqueQueries
+    a owl:DatatypeProperty ;
+    rdfs:label "valid unique queries"@en ;
+    rdfs:comment "Number of distinct query texts that parse as SPARQL."@en ;
+    rdfs:range xsd:integer ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:usedSchemaTypes
+    a owl:DatatypeProperty ;
+    rdfs:label "used schema types"@en ;
+    rdfs:comment "Number of schema types referenced by at least one valid query."@en ;
+    rdfs:domain kgumeta:KGUsageMetadata ;
+    rdfs:range xsd:integer ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:usedSchemaPredicates
+    a owl:DatatypeProperty ;
+    rdfs:label "used schema predicates"@en ;
+    rdfs:comment "Number of schema predicates referenced by at least one valid query."@en ;
+    rdfs:domain kgumeta:KGUsageMetadata ;
+    rdfs:range xsd:integer ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:usedSchemaElements
+    a owl:DatatypeProperty ;
+    rdfs:label "used schema elements"@en ;
+    rdfs:comment "Number of schema elements (types and predicates) referenced by at least one valid query."@en ;
+    rdfs:domain kgumeta:KGUsageMetadata ;
+    rdfs:range xsd:integer ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:schemaCoverage
+    a owl:DatatypeProperty ;
+    rdfs:label "schema coverage"@en ;
+    rdfs:comment "Used schema elements as a percentage of all elements of the schema snapshot."@en ;
+    rdfs:domain kgumeta:KGUsageMetadata ;
+    rdfs:range xsd:decimal ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:schemaTypeCount
+    a owl:DatatypeProperty ;
+    rdfs:label "schema type count"@en ;
+    rdfs:comment "Number of types in the schema snapshot."@en ;
+    rdfs:domain kgumeta:SchemaSnapshot ;
+    rdfs:range xsd:integer ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:schemaPredicateCount
+    a owl:DatatypeProperty ;
+    rdfs:label "schema predicate count"@en ;
+    rdfs:comment "Number of predicates in the schema snapshot."@en ;
+    rdfs:domain kgumeta:SchemaSnapshot ;
+    rdfs:range xsd:integer ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .
+
+kgumeta:schemaElementCount
+    a owl:DatatypeProperty ;
+    rdfs:label "schema element count"@en ;
+    rdfs:comment "Number of schema elements (types and predicates) in the schema snapshot."@en ;
+    rdfs:domain kgumeta:SchemaSnapshot ;
+    rdfs:range xsd:integer ;
+    rdfs:isDefinedBy <https://w3id.org/kgumeta> .

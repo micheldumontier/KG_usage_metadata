@@ -1,0 +1,19 @@
+{
+  "source": "robotic2018",
+  "files": [
+    "data/logs/wikidata/int7_2018_all.tsv.gz"
+  ],
+  "filter": "robotic",
+  "schema_year": "2018",
+  "queries": 81339186,
+  "unique": 18939743,
+  "failed_to_parse": 86,
+  "valid": 18939657,
+  "used_types": 58648,
+  "used_preds": 933,
+  "used_total": 59581,
+  "tse_types": 97445,
+  "tse_preds": 991,
+  "tse_total": 98436,
+  "coverage_pct": 60.5277
+}

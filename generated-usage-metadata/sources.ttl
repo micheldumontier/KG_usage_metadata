@@ -1,0 +1,117 @@
+@prefix kgumeta: <https://w3id.org/kgumeta#> .
+@prefix src:     <https://w3id.org/kgumeta/data/sources#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix void:    <http://rdfs.org/ns/void#> .
+@prefix schema:  <http://schema.org/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd:      <http://www.wikidata.org/entity/> .
+@prefix wdt:     <http://www.wikidata.org/prop/direct/> .
+
+src:Bio2RDF_All_log2013 a kgumeta:QueryLog ;
+    dct:title "Bio2RDF All log2013: Bio2RDF queries in LSQ 2.0" ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2013-05-05"^^xsd:date ; dcat:endDate "2014-09-28"^^xsd:date ] ;
+    dcat:landingPage <https://lsq.data.dice-research.org/sparql> .
+
+src:Bio2RDF_log2019 a kgumeta:QueryLog ;
+    dct:title "Bio2RDF log 2019-2021 (all entries)" ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2019-01"^^xsd:gYearMonth ; dcat:endDate "2021-07"^^xsd:gYearMonth ] ;
+    dcat:landingPage <https://download.dumontierlab.com/Bio2RDF/logs/> ;
+    dcat:distribution [ a dcat:Distribution ; dcat:downloadURL <https://download.dumontierlab.com/Bio2RDF/logs/bio2rdf_sparql_logs_processed_01-2019_to_07-2021.csv> ] .
+
+src:Wikidata_organic-full_log2017 a kgumeta:QueryLog ;
+    dct:title "Wikidata organic-full log2017: the seven 28-day organic intervals" ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2017-06-12"^^xsd:date ; dcat:endDate "2017-07-09"^^xsd:date ] ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2017-07-10"^^xsd:date ; dcat:endDate "2017-08-06"^^xsd:date ] ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2017-08-07"^^xsd:date ; dcat:endDate "2017-09-03"^^xsd:date ] ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2017-12-03"^^xsd:date ; dcat:endDate "2017-12-30"^^xsd:date ] ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2018-01-01"^^xsd:date ; dcat:endDate "2018-01-28"^^xsd:date ] ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2018-01-29"^^xsd:date ; dcat:endDate "2018-02-25"^^xsd:date ] ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2018-02-26"^^xsd:date ; dcat:endDate "2018-03-25"^^xsd:date ] ;
+    dcat:landingPage <https://iccl.inf.tu-dresden.de/web/Wikidata_SPARQL_Logs/en> .
+
+src:Wikidata_organic-int1_log2017 a kgumeta:QueryLog ;
+    dct:title "Wikidata organic-int1 log2017" ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2017-06-12"^^xsd:date ; dcat:endDate "2017-07-09"^^xsd:date ] ;
+    dcat:landingPage <https://iccl.inf.tu-dresden.de/web/Wikidata_SPARQL_Logs/en> .
+
+src:Wikidata_robotic-int1_log2017 a kgumeta:QueryLog ;
+    dct:title "Wikidata robotic-int1 log2017" ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2017-06-12"^^xsd:date ; dcat:endDate "2017-07-09"^^xsd:date ] ;
+    dcat:landingPage <https://iccl.inf.tu-dresden.de/web/Wikidata_SPARQL_Logs/en> .
+
+src:Wikidata_organic-int7_log2018 a kgumeta:QueryLog ;
+    dct:title "Wikidata organic-int7 log2018" ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2018-02-26"^^xsd:date ; dcat:endDate "2018-03-25"^^xsd:date ] ;
+    dcat:landingPage <https://iccl.inf.tu-dresden.de/web/Wikidata_SPARQL_Logs/en> .
+
+src:Wikidata_robotic-int7_log2018 a kgumeta:QueryLog ;
+    dct:title "Wikidata robotic-int7 log2018" ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2018-02-26"^^xsd:date ; dcat:endDate "2018-03-25"^^xsd:date ] ;
+    dcat:landingPage <https://iccl.inf.tu-dresden.de/web/Wikidata_SPARQL_Logs/en> .
+
+src:Bio2RDF_All_log2019 a kgumeta:QueryLog ;
+    dct:title "Bio2RDF All log2019: organic and robotic queries" ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2019-01"^^xsd:gYearMonth ; dcat:endDate "2021-07"^^xsd:gYearMonth ] ;
+    prov:wasDerivedFrom src:Bio2RDF_log2019 .
+
+src:Bio2RDF_organic_log2019 a kgumeta:QueryLog ;
+    dct:title "Bio2RDF organic log2019" ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2019-01"^^xsd:gYearMonth ; dcat:endDate "2021-07"^^xsd:gYearMonth ] ;
+    prov:wasDerivedFrom src:Bio2RDF_log2019 .
+
+src:Bio2RDF_robotic_log2019 a kgumeta:QueryLog ;
+    dct:title "Bio2RDF robotic log2019" ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2019-01"^^xsd:gYearMonth ; dcat:endDate "2021-07"^^xsd:gYearMonth ] ;
+    prov:wasDerivedFrom src:Bio2RDF_log2019 .
+
+src:Bio2RDF_schema_kg2024 a kgumeta:SchemaSnapshot ;
+    dct:title "Bio2RDF schema, 26 subgraphs of the 2024 endpoint" ;
+    kgumeta:schemaTypeCount 350 ;
+    kgumeta:schemaPredicateCount 191 ;
+    kgumeta:schemaElementCount 541 ;
+    prov:wasDerivedFrom src:Bio2RDF_kg2024 ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "schema_elements_26subgraphs.csv" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] .
+
+src:Bio2RDF_schema_kg2024_17subgraphs a kgumeta:SchemaSnapshot ;
+    dct:title "Bio2RDF schema, the 17 subgraphs with 2013 query logs, from the 2024 endpoint" ;
+    kgumeta:schemaTypeCount 270 ;
+    kgumeta:schemaPredicateCount 125 ;
+    kgumeta:schemaElementCount 395 ;
+    prov:wasDerivedFrom src:Bio2RDF_kg2024 ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "schema_elements_17subgraphs.csv" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/bio2rdf-schema/schema_elements_17subgraphs.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] .
+
+src:Wikidata_schema_kg2017 a kgumeta:SchemaSnapshot ;
+    dct:title "Wikidata schema of 2017: classes (wdt:P31/wdt:P279) and item-valued wdt: properties" ;
+    kgumeta:schemaTypeCount 103355 ;
+    kgumeta:schemaPredicateCount 931 ;
+    kgumeta:schemaElementCount 104286 ;
+    prov:wasDerivedFrom src:Wikidata_kg2017 ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "types_2017.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/wikidata-schema/types_2017.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "preds_2017.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/wikidata-schema/preds_2017.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] .
+
+src:Wikidata_schema_kg2018 a kgumeta:SchemaSnapshot ;
+    dct:title "Wikidata schema of 2018: classes (wdt:P31/wdt:P279) and item-valued wdt: properties" ;
+    kgumeta:schemaTypeCount 97445 ;
+    kgumeta:schemaPredicateCount 991 ;
+    kgumeta:schemaElementCount 98436 ;
+    prov:wasDerivedFrom src:Wikidata_kg2018 ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "types_2018.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/wikidata-schema/types_2018.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "preds_2018.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/wikidata-schema/preds_2018.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] .
+
+src:Bio2RDF_kg2024 a dcat:Dataset ;
+    dct:title "Bio2RDF, content of the public SPARQL endpoint in 2024" ;
+    dcat:landingPage <https://bio2rdf.org/> .
+
+src:Wikidata_kg2017 a dcat:Dataset ;
+    dct:title "Wikidata RDF dump of 2017-08-21" ;
+    dcat:landingPage <https://www.wikidata.org/> ;
+    dcat:version "2017-08-21" ;
+    dcat:distribution [ a dcat:Distribution ; dcat:downloadURL <https://archive.org/download/wikibase-wikidatawiki-20170821/wikidata-20170821-all-BETA.ttl.gz> ] .
+
+src:Wikidata_kg2018 a dcat:Dataset ;
+    dct:title "Wikidata RDF dump of 2018-02-05" ;
+    dcat:landingPage <https://www.wikidata.org/> ;
+    dcat:version "2018-02-05" ;
+    dcat:distribution [ a dcat:Distribution ; dcat:downloadURL <https://archive.org/download/wikibase-wikidatawiki-20180205/wikidata-20180205-all-BETA.ttl.gz> ] .

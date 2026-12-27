@@ -1,0 +1,19 @@
+{
+  "source": "organic2017",
+  "files": [
+    "data/logs/wikidata/2017-06-12_2017-07-09_organic.tsv.gz"
+  ],
+  "filter": null,
+  "schema_year": "2017",
+  "queries": 192330,
+  "unique": 88514,
+  "failed_to_parse": 23,
+  "valid": 88491,
+  "used_types": 3559,
+  "used_preds": 479,
+  "used_total": 4038,
+  "tse_types": 103355,
+  "tse_preds": 931,
+  "tse_total": 104286,
+  "coverage_pct": 3.872
+}

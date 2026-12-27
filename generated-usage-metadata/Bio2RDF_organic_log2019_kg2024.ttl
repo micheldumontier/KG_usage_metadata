@@ -1,345 +1,168 @@
-@prefix sch: <http://schema.org/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-
-<http://bio2rdf.org/affymetrix_vocabulary:Genechip-Array> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
-
-<http://bio2rdf.org/affymetrix_vocabulary:Probeset> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 11 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:Address> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:Biological> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:Clinical-Arm> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:Clinical-Study> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 14 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:Drug> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 11 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:Event-Count> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:Genetic> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:Link> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:Reference> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:Study-Design> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:clinicaltrials_vocabulary:secondary-outcome> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:condition-mesh> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 10 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:country> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:intervention> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 16 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:intervention-browse> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:link> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:overall-status> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
-
-<http://bio2rdf.org/clinicaltrials_vocabulary:phase> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
-
-<http://bio2rdf.org/ctd_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
-
-<http://bio2rdf.org/ctd_vocabulary:Gene-Disease-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 40 .
-
-<http://bio2rdf.org/ctd_vocabulary:disease> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/ctd_vocabulary:gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/ctd_vocabulary:pathway> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/drugbank_vocabulary:Affected-organism> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/drugbank_vocabulary:Boiling-Point> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/drugbank_vocabulary:Carrier-Relation> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/drugbank_vocabulary:Drug> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 155 .
-
-<http://bio2rdf.org/drugbank_vocabulary:Drug-Drug-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/drugbank_vocabulary:Enzyme-Relation> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 21 .
-
-<http://bio2rdf.org/drugbank_vocabulary:Food-interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/drugbank_vocabulary:H-Bond-Acceptor-Count> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/drugbank_vocabulary:Polarizability> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
-
-<http://bio2rdf.org/drugbank_vocabulary:Small-molecule> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 12 .
-
-<http://bio2rdf.org/drugbank_vocabulary:Target-Relation> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/drugbank_vocabulary:affected-organism> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/drugbank_vocabulary:brand> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
-
-<http://bio2rdf.org/drugbank_vocabulary:calculated-properties> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
-
-<http://bio2rdf.org/drugbank_vocabulary:carrier> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/drugbank_vocabulary:category> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 20 .
-
-<http://bio2rdf.org/drugbank_vocabulary:clearance> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/drugbank_vocabulary:country> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/drugbank_vocabulary:ddi-interactor-in> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/drugbank_vocabulary:dosage> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 9 .
-
-<http://bio2rdf.org/drugbank_vocabulary:drug> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 32 .
-
-<http://bio2rdf.org/drugbank_vocabulary:drug-classification-category> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 14 .
-
-<http://bio2rdf.org/drugbank_vocabulary:enzyme> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 18 .
-
-<http://bio2rdf.org/drugbank_vocabulary:experimental-properties> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/drugbank_vocabulary:food-interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/drugbank_vocabulary:group> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
-
-<http://bio2rdf.org/drugbank_vocabulary:indication> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 5 .
-
-<http://bio2rdf.org/drugbank_vocabulary:manufacturer> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/drugbank_vocabulary:patent> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/drugbank_vocabulary:product> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/drugbank_vocabulary:synonym> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/drugbank_vocabulary:target> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 24 .
-
-<http://bio2rdf.org/drugbank_vocabulary:toxicity> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
-
-<http://bio2rdf.org/drugbank_vocabulary:transporter> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/drugbank_vocabulary:volume-of-distribution> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/goa_vocabulary:GO-Annotation> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
-
-<http://bio2rdf.org/homologene_vocabulary:Homologene-Group> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/irefindex_vocabulary:Pairwise-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
-
-<http://bio2rdf.org/irefindex_vocabulary:interactor_a> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/irefindex_vocabulary:interactor_b> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/kegg_vocabulary:Disease> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
-
-<http://bio2rdf.org/kegg_vocabulary:Drug> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
-
-<http://bio2rdf.org/kegg_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 13 .
-
-<http://bio2rdf.org/kegg_vocabulary:Pathway> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/kegg_vocabulary:disease> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
-
-<http://bio2rdf.org/kegg_vocabulary:drug> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/kegg_vocabulary:gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/kegg_vocabulary:pathway> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 15 .
-
-<http://bio2rdf.org/kegg_vocabulary:product> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/kegg_vocabulary:same-as> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/mgi_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 7 .
-
-<http://bio2rdf.org/mgi_vocabulary:Genotype> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/mgi_vocabulary:allele> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
-
-<http://bio2rdf.org/mgi_vocabulary:marker> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
-
-<http://bio2rdf.org/ncbigene_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 22 .
-
-<http://bio2rdf.org/ncbigene_vocabulary:Protein-coding-Gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 32 .
-
-<http://bio2rdf.org/ncbigene_vocabulary:gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
-
-<http://bio2rdf.org/ncbigene_vocabulary:gene-component-association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/omim_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
-
-<http://bio2rdf.org/omim_vocabulary:Gene-phenotype> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
-
-<http://bio2rdf.org/omim_vocabulary:Phenotype> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 17 .
-
-<http://bio2rdf.org/omim_vocabulary:clinical-synopsis> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 23 .
-
-<http://bio2rdf.org/omim_vocabulary:feature> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 23 .
-
-<http://bio2rdf.org/omim_vocabulary:phenotype-map> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
-
-<http://bio2rdf.org/omim_vocabulary:refers-to> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:Drug> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 17 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 33 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:Variation> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 75 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:disease> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 45 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:disease-gene-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:drug> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:drug-gene-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:drug-haplotype-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:drug-variantlocation-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 46 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:gene-disease-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 43 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:gene-drug-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:haplotype-disease-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:variantlocation> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/pharmgkb_vocabulary:variantlocation-drug-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
-
-<http://bio2rdf.org/sgd_vocabulary:Domain-Alignment> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 33 .
-
-<http://bio2rdf.org/sgd_vocabulary:Location> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 31 .
-
-<http://bio2rdf.org/sgd_vocabulary:Pathway> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/sgd_vocabulary:Phenotype_Experiment> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 32 .
-
-<http://bio2rdf.org/sgd_vocabulary:Protein> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 42 .
-
-<http://bio2rdf.org/sgd_vocabulary:Record> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 32 .
-
-<http://bio2rdf.org/sgd_vocabulary:SequenceLength> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 6 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
-<http://bio2rdf.org/wormbase_vocabulary:RNAi> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1 .
-
+@prefix kgumeta: <https://w3id.org/kgumeta#> .
+@prefix src:     <https://w3id.org/kgumeta/data/sources#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix void:    <http://rdfs.org/ns/void#> .
+@prefix schema:  <http://schema.org/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix wd:      <http://www.wikidata.org/entity/> .
+@prefix wdt:     <http://www.wikidata.org/prop/direct/> .
+
+<https://w3id.org/kgumeta/data/Bio2RDF_organic_log2019_kg2024> a kgumeta:KGUsageMetadata ;
+    dct:title "KG usage metadata: Bio2RDF organic log2019_kg2024" ;
+    dct:description "Usage of the schema elements of Bio2RDF schema, 26 subgraphs of the 2024 endpoint in the queries of Bio2RDF organic log2019. kgumeta:queryCount gives the number of distinct valid queries referencing an element." ;
+    schema:about <https://bio2rdf.org/> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    kgumeta:queryLog src:Bio2RDF_organic_log2019 ;
+    kgumeta:schemaSnapshot src:Bio2RDF_schema_kg2024 ;
+    prov:wasGeneratedBy [ a prov:Activity ; prov:used <https://github.com/MaastrichtU-IDS/KG_usage_metadata/blob/main/Schema-coverage-method/sparql_log_preprocess.py> ] ;
+    kgumeta:agentType kgumeta:Organic ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2019-01"^^xsd:gYearMonth ; dcat:endDate "2021-07"^^xsd:gYearMonth ] ;
+    kgumeta:logEntries 56736 ;
+    kgumeta:uniqueQueries 12579 ;
+    kgumeta:validUniqueQueries 8140 ;
+    kgumeta:usedSchemaTypes 59 ;
+    kgumeta:usedSchemaPredicates 55 ;
+    kgumeta:usedSchemaElements 114 ;
+    kgumeta:schemaCoverage 21.07 ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "CSV" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/Bio2RDF%20organic%20log2019_kg2024_combined_schema_elements.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "Turtle" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/Bio2RDF_organic_log2019_kg2024.ttl> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ] ;
+    kgumeta:elementUsage
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/affymetrix_vocabulary:Genechip-Array> ; kgumeta:queryCount 3 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/affymetrix_vocabulary:Probeset> ; kgumeta:queryCount 11 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:Address> ; kgumeta:queryCount 4 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:Biological> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:Clinical-Arm> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:Clinical-Study> ; kgumeta:queryCount 14 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:Drug> ; kgumeta:queryCount 11 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:Event-Count> ; kgumeta:queryCount 4 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:Genetic> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:Link> ; kgumeta:queryCount 8 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:Reference> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:Study-Design> ; kgumeta:queryCount 4 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:clinicaltrials_vocabulary:secondary-outcome> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:condition-mesh> ; kgumeta:queryCount 10 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:country> ; kgumeta:queryCount 5 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:intervention> ; kgumeta:queryCount 16 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:intervention-browse> ; kgumeta:queryCount 5 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:link> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:overall-status> ; kgumeta:queryCount 5 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/clinicaltrials_vocabulary:phase> ; kgumeta:queryCount 8 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/ctd_vocabulary:Gene> ; kgumeta:queryCount 5 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/ctd_vocabulary:Gene-Disease-Association> ; kgumeta:queryCount 40 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/ctd_vocabulary:disease> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/ctd_vocabulary:gene> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/ctd_vocabulary:pathway> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:Affected-organism> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:Boiling-Point> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:Carrier-Relation> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:Drug> ; kgumeta:queryCount 155 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:Drug-Drug-Interaction> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:Enzyme-Relation> ; kgumeta:queryCount 21 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:Food-interaction> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:H-Bond-Acceptor-Count> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:Polarizability> ; kgumeta:queryCount 3 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:Small-molecule> ; kgumeta:queryCount 12 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:Target-Relation> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:affected-organism> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:brand> ; kgumeta:queryCount 4 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:calculated-properties> ; kgumeta:queryCount 5 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:carrier> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:category> ; kgumeta:queryCount 20 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:clearance> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:country> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:ddi-interactor-in> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:dosage> ; kgumeta:queryCount 9 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:drug> ; kgumeta:queryCount 32 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:drug-classification-category> ; kgumeta:queryCount 14 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:enzyme> ; kgumeta:queryCount 18 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:experimental-properties> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:food-interaction> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:group> ; kgumeta:queryCount 6 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:indication> ; kgumeta:queryCount 5 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:manufacturer> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:patent> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:product> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:synonym> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:target> ; kgumeta:queryCount 24 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:toxicity> ; kgumeta:queryCount 4 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:transporter> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/drugbank_vocabulary:volume-of-distribution> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/goa_vocabulary:GO-Annotation> ; kgumeta:queryCount 4 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/homologene_vocabulary:Homologene-Group> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/irefindex_vocabulary:Pairwise-Interaction> ; kgumeta:queryCount 4 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/irefindex_vocabulary:interactor_a> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/irefindex_vocabulary:interactor_b> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/kegg_vocabulary:Disease> ; kgumeta:queryCount 3 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/kegg_vocabulary:Drug> ; kgumeta:queryCount 3 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/kegg_vocabulary:Gene> ; kgumeta:queryCount 13 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/kegg_vocabulary:Pathway> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/kegg_vocabulary:disease> ; kgumeta:queryCount 6 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/kegg_vocabulary:drug> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/kegg_vocabulary:gene> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/kegg_vocabulary:pathway> ; kgumeta:queryCount 15 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/kegg_vocabulary:product> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/kegg_vocabulary:same-as> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/mgi_vocabulary:Gene> ; kgumeta:queryCount 7 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/mgi_vocabulary:Genotype> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/mgi_vocabulary:allele> ; kgumeta:queryCount 3 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/mgi_vocabulary:marker> ; kgumeta:queryCount 8 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/ncbigene_vocabulary:Gene> ; kgumeta:queryCount 22 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/ncbigene_vocabulary:Protein-coding-Gene> ; kgumeta:queryCount 32 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/ncbigene_vocabulary:gene> ; kgumeta:queryCount 6 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/ncbigene_vocabulary:gene-component-association> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/omim_vocabulary:Gene> ; kgumeta:queryCount 8 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/omim_vocabulary:Gene-phenotype> ; kgumeta:queryCount 4 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/omim_vocabulary:Phenotype> ; kgumeta:queryCount 17 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/omim_vocabulary:clinical-synopsis> ; kgumeta:queryCount 23 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/omim_vocabulary:feature> ; kgumeta:queryCount 23 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/omim_vocabulary:phenotype-map> ; kgumeta:queryCount 6 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/omim_vocabulary:refers-to> ; kgumeta:queryCount 3 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:Drug> ; kgumeta:queryCount 17 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:Gene> ; kgumeta:queryCount 33 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:Variation> ; kgumeta:queryCount 75 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:disease> ; kgumeta:queryCount 45 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:disease-gene-Association> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:drug> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:drug-gene-Association> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:drug-haplotype-Association> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:drug-variantlocation-Association> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:gene> ; kgumeta:queryCount 46 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:gene-disease-Association> ; kgumeta:queryCount 43 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:gene-drug-Association> ; kgumeta:queryCount 2 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:haplotype-disease-Association> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:PredicateUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:variantlocation> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/pharmgkb_vocabulary:variantlocation-drug-Association> ; kgumeta:queryCount 4 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/sgd_vocabulary:Domain-Alignment> ; kgumeta:queryCount 33 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/sgd_vocabulary:Location> ; kgumeta:queryCount 31 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/sgd_vocabulary:Pathway> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/sgd_vocabulary:Phenotype_Experiment> ; kgumeta:queryCount 32 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/sgd_vocabulary:Protein> ; kgumeta:queryCount 42 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/sgd_vocabulary:Record> ; kgumeta:queryCount 32 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/sgd_vocabulary:SequenceLength> ; kgumeta:queryCount 6 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/wormbase_vocabulary:Gene> ; kgumeta:queryCount 1 ] ,
+        [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/wormbase_vocabulary:RNAi> ; kgumeta:queryCount 1 ] .
+
+src:Bio2RDF_log2019 a kgumeta:QueryLog ;
+    dct:title "Bio2RDF log 2019-2021 (all entries)" ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2019-01"^^xsd:gYearMonth ; dcat:endDate "2021-07"^^xsd:gYearMonth ] ;
+    dcat:landingPage <https://download.dumontierlab.com/Bio2RDF/logs/> ;
+    dcat:distribution [ a dcat:Distribution ; dcat:downloadURL <https://download.dumontierlab.com/Bio2RDF/logs/bio2rdf_sparql_logs_processed_01-2019_to_07-2021.csv> ] .
+
+src:Bio2RDF_organic_log2019 a kgumeta:QueryLog ;
+    dct:title "Bio2RDF organic log2019" ;
+    dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2019-01"^^xsd:gYearMonth ; dcat:endDate "2021-07"^^xsd:gYearMonth ] ;
+    prov:wasDerivedFrom src:Bio2RDF_log2019 .
+
+src:Bio2RDF_schema_kg2024 a kgumeta:SchemaSnapshot ;
+    dct:title "Bio2RDF schema, 26 subgraphs of the 2024 endpoint" ;
+    kgumeta:schemaTypeCount 350 ;
+    kgumeta:schemaPredicateCount 191 ;
+    kgumeta:schemaElementCount 541 ;
+    prov:wasDerivedFrom src:Bio2RDF_kg2024 ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "schema_elements_26subgraphs.csv" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] .
+
+src:Bio2RDF_kg2024 a dcat:Dataset ;
+    dct:title "Bio2RDF, content of the public SPARQL endpoint in 2024" ;
+    dcat:landingPage <https://bio2rdf.org/> .

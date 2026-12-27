@@ -8,8 +8,17 @@ live in `analysis-results/`, not here. Superseded/unused material lives in `arch
 
 One row per referenced schema element (`Schema Element,TotalCount`), one file per
 log/KG-version pair (e.g. `Bio2RDF organic log2019_kg2024_combined_schema_elements.csv`).
-`TotalCount` is the number of unique queries that reference the element. The matching `.ttl`
-files are an RDF serialization of the same counts (produced by `csv-2-rdf.ipynb`).
+`TotalCount` is the number of unique queries that reference the element.
+
+The matching `.ttl` files are the KG usage metadata in RDF, written by `csv_to_rdf.py`
+(`python3 generated-usage-metadata/csv_to_rdf.py` from the repo root) with the KGUmeta vocabulary
+(`ontology/kgumeta.ttl`) plus DCAT, Dublin Core, PROV and VoID. Each file describes the dataset
+(KG, query log, schema snapshot, agent type, log period, entries, unique and valid queries, used
+types and predicates, coverage, distributions) and the query count of every used element.
+`sources.ttl` describes all query logs, schema snapshots and KG versions;
+`Wikidata_kg2017_content.ttl` gives the number of direct instances (wdt:P31) of every 2017 schema
+class with instances. The query counts come from the run summaries in
+`analysis-results/bio2rdf-preprocessing/` and `analysis-results/wikidata-coverage/`.
 
 The six Wikidata files are named after the paper's datasets (`Wikidata <source>-<interval>
 log<year>_kg<year>`) and come from `KG-Usage-analysis/wd_coverage.py` (its

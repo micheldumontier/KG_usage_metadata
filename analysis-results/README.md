@@ -22,6 +22,8 @@ its own README with the script(s) to run, inputs, and outputs.
 - `wikidata-example-queries/` — effect of example queries (`sec:examplecon`)
 - `adoption/` — adoption of newly introduced predicates (`sec:adoption`)
 - `query-signatures/` — predicate contexts of queried classes (`sec:templates`) and composition of Bio2RDF organic log2019
+- `wikidata-coverage/` — Wikidata parsing counts and used schema elements (`tab:1`, `tab:2`, `tab:4`, `tab:5`)
+- `schema-usage-graph/` — Bio2RDF schema usage graph (`fig:l5`), static and interactive
 - `bio2rdf-preprocessing/` — Bio2RDF parsing counts and used schema elements, 2013 and 2019 (`tab:1`, `tab:2`, `tab:4`, `tab:5`)
 
 ## Not regenerable on every machine

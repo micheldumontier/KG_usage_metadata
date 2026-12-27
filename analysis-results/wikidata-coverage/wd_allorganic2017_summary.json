@@ -1,0 +1,25 @@
+{
+  "source": "allorganic2017",
+  "files": [
+    "data/logs/wikidata/2017-06-12_2017-07-09_organic.tsv.gz",
+    "data/logs/wikidata/2017-07-10_2017-08-06_organic.tsv.gz",
+    "data/logs/wikidata/2017-08-07_2017-09-03_organic.tsv.gz",
+    "data/logs/wikidata/2017-12-03_2017-12-30_organic.tsv.gz",
+    "data/logs/wikidata/2018-01-01_2018-01-28_organic.tsv.gz",
+    "data/logs/wikidata/2018-01-29_2018-02-25_organic.tsv.gz",
+    "data/logs/wikidata/2018-02-26_2018-03-25_organic.tsv.gz"
+  ],
+  "filter": null,
+  "schema_year": "2017",
+  "queries": 3530948,
+  "unique": 859290,
+  "failed_to_parse": 321,
+  "valid": 858969,
+  "used_types": 12773,
+  "used_preds": 803,
+  "used_total": 13576,
+  "tse_types": 103355,
+  "tse_preds": 931,
+  "tse_total": 104286,
+  "coverage_pct": 13.018
+}
