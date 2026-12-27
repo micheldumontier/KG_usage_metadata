@@ -1,0 +1,9 @@
+k,ndcg_usage_pct,ndcg_supply_pct,cov_usage_pct,cov_supply_pct
+10,94.87,44.54,40.07,31.96
+50,94.07,46.30,53.80,42.09
+100,93.85,47.25,61.46,48.76
+500,92.69,48.59,75.47,62.15
+1000,92.59,49.31,80.04,67.72
+
+weighted_MRR_usage,weighted_MRR_supply
+0.3363,0.1165

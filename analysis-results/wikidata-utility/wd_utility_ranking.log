@@ -1,14 +1,37 @@
-nohup: ignoring input
-parsing TRAIN (early 2017 organic)...
+parsing TRAIN (organic, 2017-06-12 to 2017-09-03)...
 parsing TEST (2018 organic int7)...
-TRAIN distinct=7,572  TEST distinct=3,523  TEST total refs=55,080
+TRAIN distinct=7,696  TEST distinct=3,611  TEST total refs=55,442
 
      k |  nDCG@k usage |  nDCG@k supply |  cov usage |  cov supply
-    10 |         94.9% |          44.5% |      40.3% |       32.1%
-    50 |         94.1% |          46.3% |      54.1% |       42.3%
-   100 |         93.8% |          47.2% |      61.8% |       49.0%
-   500 |         92.7% |          48.6% |      75.9% |       62.5%
-  1000 |         92.6% |          49.3% |      80.2% |       68.1%
+    10 |         94.9% |          44.5% |      40.1% |       32.0%
+    50 |         94.1% |          46.3% |      53.8% |       42.1%
+   100 |         93.8% |          47.3% |      61.5% |       48.8%
+   500 |         92.7% |          48.6% |      75.5% |       62.1%
+  1000 |         92.6% |          49.3% |      80.0% |       67.7%
 
-demand-weighted MRR:  usage=0.3384   supply=0.1172   ratio=2.9x
+demand-weighted MRR:  usage=0.3363   supply=0.1165   ratio=2.9x
 wrote out/wd_utility_ranking.csv
+
+class examples (TRAIN): QID, label, instances, rank by instances, queries, rank by usage
+  10 largest classes
+   Q13442814  scientific article                4861842       1    1217       8
+   Q4167836                                     4049094       2     910      13
+   Q5         human                             3562978       3   18999       1
+   Q16521                                       2213939       4     797      20
+   Q4167410                                     1219877       5    1066      10
+   Q11266439                                     857910       6     573      28
+   Q7187                                         679372       7     912      12
+   Q13100073                                     588487       8     100     123
+   Q8502                                         474982       9     829      16
+   Q8054                                         450786      10      80     158
+  10 most-used classes
+   Q5         human                             3562978       3   18999       1
+   Q11424     film                               198056      23    3387       2
+   Q515       city                                20743      92    3375       3
+   Q6256      country                               205    1913    2097       4
+   Q486972    human settlement                   408406      11    1950       5
+   Q3918      university                          13434     136    1685       6
+   Q4830453   business enterprise                132223      26    1301       7
+   Q13442814  scientific article                4861842       1    1217       8
+   Q33506     museum                              18950     102    1207       9
+   Q4167410                                     1219877       5    1066      10
