@@ -30,3 +30,8 @@ version of `load_schema` classified 19 types as predicates); the query counts ar
 The 2013 and 2019 summaries come from the script version of commit `e88f04f`. The 2013 summary
 records an older commit with `script_modified_since_commit: true`, because the server ran an
 uploaded copy of the script.
+
+Also: `check_non_sparql_rows.py` / `check_non_sparql_rows.log` — entries of the 2019 log without
+a SPARQL query (§3.1): 21 malformed rows; 149 entries without a SPARQL keyword (142 organic,
+7 without agent), retained and counted as failing to parse. Run:
+`python3 analysis-results/bio2rdf-preprocessing/check_non_sparql_rows.py <2019 log>`.
