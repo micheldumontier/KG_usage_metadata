@@ -22,7 +22,7 @@ its own README with the script(s) to run, inputs, and outputs.
 - `wikidata-example-queries/` — effect of example queries (`sec:examplecon`)
 - `adoption/` — adoption of newly introduced predicates (`sec:adoption`)
 - `query-signatures/` — contexts of queried schema types (`sec:templates`) and composition of Bio2RDF organic log2019
-- `bio2rdf-2019-agents/` — Bio2RDF 2019 agent classes and parsing counts (`tab:1`, `tab:2`)
+- `bio2rdf-preprocessing/` — Bio2RDF parsing counts and used schema elements, 2013 and 2019 (`tab:1`, `tab:2`, `tab:4`, `tab:5`)
 
 ## Not regenerable on every machine
 

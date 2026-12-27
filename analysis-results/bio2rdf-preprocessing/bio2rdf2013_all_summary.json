@@ -1,0 +1,25 @@
+{
+  "code_version": {
+    "commit": "11a7619bfb459fd773626f63c14f6fb43acc5bcb",
+    "script_modified_since_commit": true
+  },
+  "log": "/home/jovyan/work/_data/codes/dsri__6_march/journal_paper_codes/2013-bio2rdf/data2/bio2rdf_23_lsq.csv",
+  "schema": "generated-usage-metadata/bio2rdf-schema/schema_elements_17subgraphs.csv",
+  "parser": "sparqljs",
+  "virtuoso_aware": false,
+  "agent_filter": "all",
+  "strict_robotic": false,
+  "records": 31950877,
+  "malformed_rows": 0,
+  "agent_breakdown": {},
+  "unique_queries": 1519680,
+  "valid": 1517160,
+  "invalid": 2520,
+  "not_assessed_service": 0,
+  "queries_using_property_path": 33,
+  "used_types": 227,
+  "used_predicates": 86,
+  "USE": 313,
+  "TSE": 395,
+  "schema_coverage_pct": 79.24
+}

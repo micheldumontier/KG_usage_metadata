@@ -1,7 +1,7 @@
 {
   "parser": "sparqljs",
   "virtuoso_aware": false,
-  "agent_filter": "robotic",
+  "agent_filter": "organic",
   "strict_robotic": false,
   "records": 3880939,
   "malformed_rows": 21,
@@ -10,14 +10,14 @@
     "organic": 56736,
     "none": 7427
   },
-  "unique_queries": 1038488,
-  "valid": 1033078,
-  "invalid": 5410,
+  "unique_queries": 12579,
+  "valid": 8140,
+  "invalid": 4439,
   "not_assessed_service": 0,
-  "queries_using_property_path": 1874,
-  "used_types": 315,
-  "used_predicates": 191,
-  "USE": 506,
+  "queries_using_property_path": 98,
+  "used_types": 59,
+  "used_predicates": 55,
+  "USE": 114,
   "TSE": 541,
-  "schema_coverage_pct": 93.53
+  "schema_coverage_pct": 21.07
 }

@@ -1,0 +1,32 @@
+# Bio2RDF preprocessing: parsing counts and used schema elements (`tab:1`, `tab:2`, `tab:4`, `tab:5`)
+
+Cleans, deduplicates and parses the Bio2RDF query logs with sparqljs and extracts the used schema
+elements per log. In the 2019 log, 7,427 entries have the user agent `-` (no agent); they are
+classified as "none" and excluded from the organic/robotic split and from the All row.
+
+Run (from the repo root), with `S26 = generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv`
+and `S17 = generated-usage-metadata/bio2rdf-schema/schema_elements_17subgraphs.csv`:
+
+| Dataset | Command |
+|---|---|
+| Bio2RDF All log2013 | `python3 Schema-coverage-method/sparql_log_preprocess.py --log bio2rdf_23_lsq.csv --schema $S17 --agent all --parser sparqljs --out out/bio2rdf2013_all` |
+| Bio2RDF All log2019 | `... --log <2019 log> --schema $S26 --agent known --parser sparqljs --out out/bio2rdf2019_known` |
+| Bio2RDF robotic log2019 | `... --agent robotic ... --out out/bio2rdf2019_robotic` |
+| Bio2RDF organic log2019 | `... --agent organic ... --out out/bio2rdf2019_organic` |
+
+Input: the Bio2RDF 2019 log (`bio2rdf_sparql_logs_processed_01-2019_to_07-2021.csv`, see
+`REPRODUCIBILITY.md`; query, domain, agent, timestamp); the Bio2RDF 2013 log extracted from LSQ
+(`bio2rdf_23_lsq.csv`, columns text, timeStamp, 31,950,877 rows); the canonical schema files.
+
+Output (this folder), per dataset:
+- `*_summary.json` — records, agent breakdown, unique, valid and invalid queries, used types and
+  predicates, coverage (`tab:2`, `tab:4`, `tab:5`)
+- `*_used_schema_elements.csv` — used elements with the number of unique queries referencing each
+
+Also: `bio2rdf2019_none_run15.log` and `bio2rdf2019_none_summary_run15.json` — the 7,427 entries
+with agent `-` (1,870 unique, 115 invalid). Their used-element numbers are not valid (an earlier
+version of `load_schema` classified 19 types as predicates); the query counts are.
+
+The 2013 and 2019 summaries come from the script version of commit `e88f04f`. The 2013 summary
+records an older commit with `script_modified_since_commit: true`, because the server ran an
+uploaded copy of the script.

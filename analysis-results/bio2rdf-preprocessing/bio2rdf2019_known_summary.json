@@ -1,0 +1,23 @@
+{
+  "parser": "sparqljs",
+  "virtuoso_aware": false,
+  "agent_filter": "known",
+  "strict_robotic": false,
+  "records": 3880939,
+  "malformed_rows": 21,
+  "agent_breakdown": {
+    "robotic": 3816776,
+    "organic": 56736,
+    "none": 7427
+  },
+  "unique_queries": 1048758,
+  "valid": 1038922,
+  "invalid": 9836,
+  "not_assessed_service": 0,
+  "queries_using_property_path": 1968,
+  "used_types": 334,
+  "used_predicates": 191,
+  "USE": 525,
+  "TSE": 541,
+  "schema_coverage_pct": 97.04
+}

@@ -77,7 +77,7 @@ LaTeX build. See `analysis-results/rarefaction/README.md`.
 | Table | Produced by |
 |---|---|
 | 2 (schema totals) | `KG-Schema-extractors/schema_gnrator_Bio2RDF.py` (raw extraction, saved in `generated-usage-metadata/bio2rdf-schema/raw/`) + `build_bio2rdf_canonical_schema.py` (canonical 350 types / 191 predicates), `wd_schema_extract.py` |
-| 3 (parsing / validity) | `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF, `--parser sparqljs`; outputs in `analysis-results/bio2rdf-2019-agents/`), `KG-Usage-analysis/wd_coverage.py` (Wikidata) |
+| 3 (parsing / validity) | `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF, `--parser sparqljs`; outputs in `analysis-results/bio2rdf-preprocessing/`), `KG-Usage-analysis/wd_coverage.py` (Wikidata) |
 | 4, 5 (used elements, coverage) | `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF), `KG-Usage-analysis/wd_coverage.py` (Wikidata); Bio2RDF cross-check in `KG-Usage-analysis/bio2rdf_recompute_conformant.py` |
 | 6 (rarefaction) | `KG-Usage-analysis/rarefaction_size_control.py` (table), `rarefaction_ci.py` (sampling interval); outputs in `analysis-results/rarefaction/` |
 | 7 (singletons), 13 (concentration) | `KG-Usage-analysis/concentration_metrics.py`, `bio2rdf_recompute_conformant.py` |
