@@ -43,7 +43,8 @@ Usage:
 
 Outputs (per run):
   <out>_used_schema_elements.csv   element,TotalCount   (unique-query occurrence counts)
-  <out>_summary.json               record/unique/valid/coverage stats
+  <out>_summary.json               record/unique/valid/coverage stats; schema_bearing_queries =
+                                   valid unique queries with >= 1 used schema element
 """
 import argparse, csv, json, os, re, sys, urllib.parse
 from collections import Counter
@@ -385,6 +386,7 @@ def main():
             results = list(results)
 
     skipped = 0
+    schema_q = 0                                   # valid queries with >= 1 schema element
     for ok, iris, preds, uses_path, _c in results:
         if ok is None:                                 # pyoxigraph: SERVICE, not assessed
             skipped += 1; continue
@@ -392,8 +394,10 @@ def main():
             invalid += 1; continue
         valid += 1
         if uses_path: path_q += 1
-        for t in iris & classes:   type_occ[t] += 1
-        for p in preds & predicates: pred_occ[p] += 1
+        ts, ps = iris & classes, preds & predicates
+        if ts or ps: schema_q += 1
+        for t in ts: type_occ[t] += 1
+        for p in ps: pred_occ[p] += 1
     if args.parser == "pyoxigraph":
         print("      NOTE: pyoxigraph is validation-only; USE/coverage not extracted.", flush=True)
 
@@ -421,6 +425,7 @@ def main():
         "unique_queries": len(items),
         "valid": valid, "invalid": invalid, "not_assessed_service": skipped,
         "queries_using_property_path": path_q,
+        "schema_bearing_queries": schema_q,
         "used_types": len(type_occ), "used_predicates": len(pred_occ),
         "USE": USE, "TSE": TSE,
         "schema_coverage_pct": round(100.0 * USE / TSE, 2) if TSE else None,
