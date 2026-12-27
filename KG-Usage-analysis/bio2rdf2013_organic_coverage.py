@@ -54,6 +54,20 @@ qs=list(seen); occ=sum(seen.values())
 print(f"organic occurrences: {occ:,}   unique: {len(qs):,}",flush=True)
 res=parallel([pv.add_prefixes(q,True) for q in qs])
 valid=sum(1 for r in res if r.get("v"))
+# Failed queries by category (same rule as analysis-results/bio2rdf-preprocessing/
+# check_organic_invalid.py; first word only, so approximate): "/sparql" only; text that does not
+# start with a SPARQL form (plain text such as web spam); Virtuoso queries starting with a
+# DEFINE pragma (not SPARQL 1.1); otherwise a SPARQL syntax error.
+START=re.compile(r"^\s*(?:#[^\n]*\n\s*)*(prefix|base|define|select|ask|construct|describe|insert|"
+                 r"delete|with|load|clear|drop|create|add|move|copy)\b", re.I)
+fail_u={}; fail_e={}; fail_ex={}
+for q,r in zip(qs,res):
+    if r.get("v"): continue
+    m=START.search(q)
+    cat=("sparql_path" if q.strip()=="/sparql" else "no_sparql" if not m else
+         "virtuoso_define" if m.group(1).lower()=="define" else "syntax")
+    fail_u[cat]=fail_u.get(cat,0)+1; fail_e[cat]=fail_e.get(cat,0)+seen[q]
+    if len(fail_ex.setdefault(cat,[]))<6: fail_ex[cat].append(" ".join(q.split())[:160])
 ut={}; up={}; uq={}   # executions per type / per predicate; unique queries per element
 for q,r in zip(qs,res):
     if not r.get("v"): continue
@@ -64,6 +78,10 @@ for q,r in zip(qs,res):
     for e in ts|ps: uq[e]=uq.get(e,0)+1
 USE=len(ut)+len(up)
 print(f"valid: {valid:,} ({100*valid/len(qs):.1f}% of unique)")
+for c in ["sparql_path","no_sparql","virtuoso_define","syntax"]:
+    print(f"  failed {c:12s} unique {fail_u.get(c,0):6,}  entries {fail_e.get(c,0):7,}")
+for c in ["sparql_path","no_sparql","virtuoso_define","syntax"]:
+    print(f"  [{c}] examples"); [print("    ",e) for e in fail_ex.get(c,[])]
 print(f"used types: {len(ut)}/{len(TYPES)}   used preds: {len(up)}/{len(PREDS)}")
 print(f"COVERAGE (organic 2013): {USE}/{TSE} = {100*USE/TSE:.2f}%")
 print(f"unique-query occurrences (sum over elements): {sum(uq.values()):,}")

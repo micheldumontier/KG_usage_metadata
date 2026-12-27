@@ -1,0 +1,31 @@
+organic unique 12,579, entries 56,736
+valid            unique  8,140  entries  35,390
+sparql_path      unique      1  entries      30
+no_sparql        unique  3,041  entries  12,681
+virtuoso_define  unique      3  entries       3
+syntax           unique  1,394  entries   8,632
+failed total unique 4,439 (tab:2: 4,439)
+
+[sparql_path] examples
+   /sparql
+
+[no_sparql] examples
+   I love your blog.. very nice colors & theme. Did you make this website yourself or did you hire someone to do it for you? Plz respond as I'm looking to construc
+   I really like your blog.. very nice colors & theme. Did you create this website yourself or did you hire someone to do it for you? Plz reply as I'm looking to c
+   I love your blog.. very nice colors & theme. Did you make this website yourself or did you hire someone to do it for you? Plz reply as I'm looking to construct 
+   Hey there would you mind sharing which blog platform you're working with? I'm looking to start my own blog soon but I'm having a difficult time making a decisio
+   I love your blog.. very nice colors & theme. Did you create this website yourself or did you hire someone to do it for you? Plz respond as I'm looking to constr
+   I really like your blog.. very nice colors & theme. Did you create this website yourself or did you hire someone to do it for you? Plz reply as I'm looking to c
+
+[virtuoso_define] examples
+   define sql:signal-void-variables 1 define input:default-graph-uri <http://dbpedia.org> select distinct ?city ?label where { ?city a dbpedia-owl:City ; rdfs:labe
+   define sql:signal-void-variables 1 define input:default-graph-uri <http://dbpedia.org> select distinct ?city ?label where { ?city a dbpedia-owl:City ; rdfs:labe
+   define sql:describe-mode "CBD" DESCRIBE <http://bio2rdf.org/ncbigene:7068>&amp;output=text/turtle
+
+[syntax] examples
+   With the advantages of utilizing a job recruiter weighed towards the disadvantages you'll discover that most often using a job headhunter is not the very best o
+   select ?s1 as ?c1, ( bif:search_excerpt ( bif:vector ( 'kegg:C07163' ) , ?o1 ) ) as ?c2, ?sc, ?rank, ?g where { { { select ?s1, ( ?sc * 3e-1 ) as ?sc, ?o1, ( sq
+   select distinct ?p ?o ?po ?oo where { <http://bio2rdf.org/drugbank:DB00182> ?p ?o. { select ?p ?o where {<http://bio2rdf.org/drugbank:DB00191> ?p ?o. } } { sele
+   SELECT DISTINCT ?subject ?predicate ?object ?graph WHERE { { SELECT * { GRAPH ?graph { <` + uriToDescribe + `> ?predicate ?object . } } LIMIT 1000 } UNION { SEL
+   construct <http://bio2rdf.org/drugbank:BE0002196> ?p ?o. where { <http://bio2rdf.org/drugbank:BE0002196> ?p ?o.} limit 10
+   construct {http://bio2rdf.org/drugbank:BE0002196 ?p ?o.} where { http://bio2rdf.org/drugbank:BE0002196 ?p ?o. } limit 10

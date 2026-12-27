@@ -218,8 +218,8 @@ http://bio2rdf.org/affymetrix_vocabulary:genechip-array,predicate,42,11
 http://bio2rdf.org/clinicaltrials_vocabulary:condition-mesh,predicate,38,29
 http://bio2rdf.org/wormbase_vocabulary:associated-rnai-knockdown-experiment,predicate,35,20
 http://bio2rdf.org/drugbank_vocabulary:experimental-properties,predicate,32,19
-http://bio2rdf.org/omim_vocabulary:feature,predicate,30,17
 http://bio2rdf.org/omim_vocabulary:phenotype-map,predicate,30,18
+http://bio2rdf.org/omim_vocabulary:feature,predicate,30,17
 http://bio2rdf.org/drugbank_vocabulary:manufacturer,predicate,29,23
 http://bio2rdf.org/clinicaltrials_vocabulary:count,predicate,29,23
 http://bio2rdf.org/clinicaltrials_vocabulary:clinicaltrials_vocabulary:primary-outcome,predicate,24,23

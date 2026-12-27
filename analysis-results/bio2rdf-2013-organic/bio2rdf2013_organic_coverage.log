@@ -1,0 +1,26 @@
+organic occurrences: 115,420   unique: 61,628
+valid: 30,978 (50.3% of unique)
+  failed sparql_path  unique      0  entries       0
+  failed no_sparql    unique      0  entries       0
+  failed virtuoso_define unique 21,329  entries  45,127
+  failed syntax       unique  9,321  entries  15,171
+  [sparql_path] examples
+  [no_sparql] examples
+  [virtuoso_define] examples
+     define sql:describe-mode "LOD" DESCRIBE <http://bio2rdf.org/drugbank:DB00091>
+     define sql:describe-mode "LOD" DESCRIBE <http://bio2rdf.org/omim_vocabulary:refers-to>
+     define sql:describe-mode "LOD" DESCRIBE <http://bio2rdf.org/omim_vocabulary:preferred-title>
+     define sql:describe-mode "LOD" DESCRIBE <http://bio2rdf.org/omim_vocabulary:phenotypeMimNumber>
+     define sql:describe-mode "LOD" DESCRIBE <http://bio2rdf.org/taxonomy_vocabulary:genbank-common-name>
+     define sql:describe-mode "LOD" DESCRIBE <http://bio2rdf.org/omim_vocabulary:x-uniprot>
+  [syntax] examples
+     PREFIX void: <http://rdfs.org/ns/void#> PREFIX dv: <http://bio2rdf.org/bio2rdf.dataset_vocabulary:> SELECT distinct(?t) WHERE { ?s a ?t . } limit 5
+     PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX db: <http://bio2rdf.org/drugbank_vocabulary:> PREFIX dcterms: <http://purl.org/dc/terms/> SELECT ?di
+     PREFIX void: <http://rdfs.org/ns/void#> PREFIX dv: <http://bio2rdf.org/bio2rdf.dataset_vocabulary:> SELECT ?type count(?type) WHERE { ?a a ?type. }
+     PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>prefix owl: <http://www.w3.org/2002/07/owl#>SELECT 
+     PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>prefix owl: <http://www.w3.org/2002/07/owl#>SELECT 
+     SELECT count(?class) WHERE { {SELECT DISTINCT ?class WHERE {[] a ?class} } }
+used types: 167/350   used preds: 122/191
+COVERAGE (organic 2013): 289/541 = 53.42%
+unique-query occurrences (sum over elements): 16,346
+top used types: ['drugbank_vocabulary:Drug', 'pharmgkb_vocabulary:Disease', 'omim_vocabulary:Gene', 'omim_vocabulary:Phenotype', 'drugbank_vocabulary:Target', 'drugbank_vocabulary:Drug-Drug-Interaction', 'kegg_vocabulary:Pathway', 'pharmgkb_vocabulary:Drug', 'ctd_vocabulary:Gene-Disease-Association', 'pharmgkb_vocabulary:Gene']

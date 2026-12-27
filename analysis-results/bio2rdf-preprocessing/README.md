@@ -31,7 +31,8 @@ The 2013 and 2019 summaries come from the script version of commit `e88f04f`. Th
 records an older commit with `script_modified_since_commit: true`, because the server ran an
 uploaded copy of the script.
 
-Also: `check_non_sparql_rows.py` / `check_non_sparql_rows.log` — entries of the 2019 log without
-a SPARQL query (§3.1): 21 malformed rows; 149 entries without a SPARQL keyword (142 organic,
-7 without agent), retained and counted as failing to parse. Run:
-`python3 analysis-results/bio2rdf-preprocessing/check_non_sparql_rows.py <2019 log>`.
+Also: `check_organic_invalid.py` / `check_organic_invalid.log` — why unique organic queries of the
+2019 log fail to parse (§4.2 paragraph on invalid queries): of 4,439 failed, about 3,000 are not
+SPARQL (mostly blog-comment spam), one is the string `/sparql` (30 entries), the rest are SPARQL
+queries with syntax errors. Categories use the first word of the text, so counts are approximate.
+Run: `python3 analysis-results/bio2rdf-preprocessing/check_organic_invalid.py <2019 log>`.

@@ -21,4 +21,7 @@ Output:
 - `organic_2013_queries.txt.gz` — decoded organic queries (115,420; 61,628 unique).
 - `bio2rdf2013_organic_used.csv` — used schema elements; `count` = query executions,
   `unique_queries` = valid unique queries referencing the element.
+- `bio2rdf2013_organic_coverage.log` — console output of the coverage script: query counts, validity,
+  failed queries by category (Virtuoso `define` pragma, other syntax errors, non-SPARQL text),
+  coverage.
 - `rarefaction_2013_vs_2019.txt` — equal-effort comparison.
