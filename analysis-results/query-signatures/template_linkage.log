@@ -1,29 +1,28 @@
-nohup: ignoring input
 Bio2RDF log: records=3,880,939 malformed=21 organic=56,736 unique organic=12,579
 
 === Bio2RDF organic log2019 (unique queries) : 12,579 unique queries ===
-parsed valid: 8,140; schema-less (excluded): 7,075 (86.9%); schema-bearing (used): 1,065
-  of used, type-assertion only (no schema predicate): 654 (61.4%)
-distinct templates (schema-predicate signatures): 174
-templates covering 80% of schema-bearing queries: 25 (14.37% of templates)
-distinct class-position elements overall: 96
-top-10 templates: 72.7% of query volume, but only 86.5% of distinct classes
-singleton templates (used by exactly 1 query): 109 (62.6% of templates)
-classes reachable ONLY via singleton templates: 7 (7.3% of distinct classes)
-Spearman(class query-frequency, max template popularity) = 0.138 (n=96)
-median max-template-popularity: bottom-decile classes=1, top-decile classes=654
-  control: median(max-template-pop / class-freq) = 109.0x; class's top template strictly more popular than the class itself in 84.4% of classes
+parsed valid: 8,140; schema-less (excluded): 7,407 (91.0%); schema-bearing (used): 733
+  of used, type-assertion only (no schema predicate): 467 (63.7%)
+distinct templates (schema-predicate signatures): 57
+templates covering 80% of schema-bearing queries: 7 (12.28% of templates)
+distinct class-position elements overall: 52
+top-10 templates: 85.5% of query volume, but only 94.2% of distinct classes
+singleton templates (used by exactly 1 query): 26 (45.6% of templates)
+classes reachable ONLY via singleton templates: 3 (5.8% of distinct classes)
+Spearman(class query-frequency, max template popularity) = -0.012 (n=52)
+median max-template-popularity: bottom-decile classes=467, top-decile classes=467
+  control: median(max-template-pop / class-freq) = 62.5x; class's top template strictly more popular than the class itself in 92.3% of classes
 Wikidata interval logs: 2017-06-12_2017-07-09_organic.tsv.gz, 2017-07-10_2017-08-06_organic.tsv.gz, 2017-08-07_2017-09-03_organic.tsv.gz, 2017-12-03_2017-12-30_organic.tsv.gz, 2018-01-01_2018-01-28_organic.tsv.gz, 2018-01-29_2018-02-25_organic.tsv.gz, 2018-02-26_2018-03-25_organic.tsv.gz
 
 === Wikidata organic, seven 28-day intervals pooled (unique queries) : 859,290 unique queries ===
-parsed valid: 858,969; schema-less (excluded): 198,297 (23.1%); schema-bearing (used): 660,672
+parsed valid: 858,969; schema-less (excluded): 432,598 (50.4%); schema-bearing (used): 426,371
   of used, type-assertion only (no schema predicate): 0 (0.0%)
-distinct templates (schema-predicate signatures): 31,495
-templates covering 80% of schema-bearing queries: 1078 (3.42% of templates)
-distinct class-position elements overall: 15,026
-top-10 templates: 35.8% of query volume, but only 62.5% of distinct classes
-singleton templates (used by exactly 1 query): 13,127 (41.7% of templates)
-classes reachable ONLY via singleton templates: 117 (0.8% of distinct classes)
-Spearman(class query-frequency, max template popularity) = 0.398 (n=15,026)
-median max-template-popularity: bottom-decile classes=50, top-decile classes=54072
-  control: median(max-template-pop / class-freq) = 5407.2x; class's top template strictly more popular than the class itself in 98.6% of classes
+distinct templates (schema-predicate signatures): 10,241
+templates covering 80% of schema-bearing queries: 248 (2.42% of templates)
+distinct class-position elements overall: 8,968
+top-10 templates: 47.8% of query volume, but only 89.0% of distinct classes
+singleton templates (used by exactly 1 query): 3,443 (33.6% of templates)
+classes reachable ONLY via singleton templates: 21 (0.2% of distinct classes)
+Spearman(class query-frequency, max template popularity) = 0.393 (n=8,968)
+median max-template-popularity: bottom-decile classes=1661, top-decile classes=92995
+  control: median(max-template-pop / class-freq) = 19897.0x; class's top template strictly more popular than the class itself in 99.4% of classes

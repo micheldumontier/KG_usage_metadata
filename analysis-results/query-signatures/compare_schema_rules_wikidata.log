@@ -1,0 +1,39 @@
+Wikidata interval logs: 2017-06-12_2017-07-09_organic.tsv.gz, 2017-07-10_2017-08-06_organic.tsv.gz, 2017-08-07_2017-09-03_organic.tsv.gz, 2017-12-03_2017-12-30_organic.tsv.gz, 2018-01-01_2018-01-28_organic.tsv.gz, 2018-01-29_2018-02-25_organic.tsv.gz, 2018-02-26_2018-03-25_organic.tsv.gz
+
+=== Wikidata organic, seven 28-day intervals pooled (unique queries) ===
+valid unique queries: 858,969
+schema-bearing, old rule: 660,672; new rule: 426,371
+schema-bearing only under the old rule: 234,301; only under the new rule: 0
+
+25 most frequent predicates in old-only queries (unique queries):
+   44,321  http://www.wikidata.org/prop/direct/P345
+   42,541  http://www.wikidata.org/prop/direct/P18
+   32,162  http://www.wikidata.org/prop/direct/P2002
+   21,288  http://www.wikidata.org/prop/direct/P3430
+   13,354  http://www.wikidata.org/prop/direct/P625
+   12,670  http://www.wikidata.org/prop/direct/P856
+    5,281  http://www.wikidata.org/prop/direct/P227
+    5,045  http://www.wikidata.org/prop/direct/P373
+    4,849  http://www.wikidata.org/prop/direct/P214
+    3,694  http://www.wikidata.org/prop/direct/P2924
+    3,645  http://www.wikidata.org/prop/direct/P569
+    3,132  http://www.wikidata.org/prop/direct/P1659
+    2,766  http://www.wikidata.org/prop/direct/P969
+    2,167  http://www.wikidata.org/prop/direct/P570
+    1,970  http://www.wikidata.org/prop/direct/P496
+    1,628  http://www.wikidata.org/prop/direct/P2003
+    1,599  http://www.wikidata.org/prop/direct/P1651
+    1,571  http://www.wikidata.org/prop/direct/P2347
+    1,538  http://www.wikidata.org/prop/direct/P2013
+    1,512  http://www.wikidata.org/prop/direct/P1559
+    1,410  http://www.wikidata.org/prop/direct/P2037
+    1,391  http://www.wikidata.org/prop/direct/P585
+    1,388  http://www.wikidata.org/prop/direct/P2446
+    1,328  http://www.wikidata.org/prop/direct/P571
+    1,313  http://www.wikidata.org/prop/direct/P580
+
+25 most frequent class-position IRIs in old-only queries (unique queries):
+
+classes (class position): old rule 15,026; new rule 8,968; only under the old rule 6,058
+old rule bottom-decile classes: 1,502, of which not in the schema: 826 (55.0%)
+query frequency of old-only classes: median 1

@@ -20,14 +20,18 @@ Input: the Bio2RDF 2019 log (`bio2rdf_sparql_logs_processed_01-2019_to_07-2021.c
 
 Output (this folder), per dataset:
 - `*_summary.json` — records, agent breakdown, unique, valid and invalid queries, used types and
-  predicates, coverage (`tab:2`, `tab:4`, `tab:5`)
+  predicates, coverage (`tab:2`, `tab:4`, `tab:5`); the organic summary also gives `schema_bearing_queries` (764 valid unique queries with
+  at least one used schema element, composition paragraph in `sec:bio2rdfresults`)
 - `*_used_schema_elements.csv` — used elements with the number of unique queries referencing each
 
 Also: `bio2rdf2019_none_run15.log` and `bio2rdf2019_none_summary_run15.json` — the 7,427 entries
 with agent `-` (1,870 unique, 115 invalid). Their used-element numbers are not valid (an earlier
 version of `load_schema` classified 19 types as predicates); the query counts are.
 
-The 2013 and 2019 summaries come from the script version of commit `e88f04f`. The 2013 summary
+The 2013 and 2019 summaries come from the script version of commit `e88f04f`; the organic
+summary was rerun with the script of commit `7d79bdf`, which only adds `schema_bearing_queries`
+(all other values and the used-element file are unchanged). It ran as an uploaded copy, so the
+summary records commit `11a7619` with `script_modified_since_commit: true`. The 2013 summary
 records an older commit with `script_modified_since_commit: true`, because the server ran an
 uploaded copy of the script.
 

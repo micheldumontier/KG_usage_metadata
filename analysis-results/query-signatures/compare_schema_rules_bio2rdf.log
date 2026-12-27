@@ -1,0 +1,68 @@
+Bio2RDF log: records=3,880,939 malformed=21 organic=56,736 unique organic=12,579
+
+=== Bio2RDF organic log2019 (unique queries) ===
+valid unique queries: 8,140
+schema-bearing, old rule: 1,065; new rule: 733
+schema-bearing only under the old rule: 332; only under the new rule: 0
+old-only queries by kind of non-schema IRI (a query can have several kinds):
+      174  Resource class
+       92  other non-schema term of a schema dataset
+       66  dataset outside the 26 subgraphs
+
+25 most frequent predicates in old-only queries (unique queries):
+       13  http://bio2rdf.org/bio2rdf_vocabulary:identifier
+        7  http://bio2rdf.org/omim_vocabulary:article
+        5  http://bio2rdf.org/pubmed_vocabulary:last_name
+        5  http://bio2rdf.org/bio2rdf_vocabulary:x-identifiers.org
+        4  http://bio2rdf.org/bio2rdf_vocabulary:uri
+        4  http://bio2rdf.org/drugbank_vocabulary:Group
+        4  http://bio2rdf.org/kegg_vocabulary:x-uniprot
+        3  http://bio2rdf.org/clinicaltrials_vocabulary:url
+        3  http://bio2rdf.org/pubmed_vocabulary:author
+        3  http://bio2rdf.org/pubmed_vocabulary:initials
+        3  http://bio2rdf.org/kegg_vocabulary:other_map
+        3  http://bio2rdf.org/omim_vocabulary:mutation
+        3  http://bio2rdf.org/drugbank_vocabulary:Brand
+        2  https://bio2rdf.org/kegg_vocabulary:same-as
+        2  http://bio2rdf.org/dataset_vocabulary:has_triple_count
+        2  http://bio2rdf.org/dataset_vocabulary:has_unique_subject_count
+        2  http://bio2rdf.org/geneid_vocabulary:function
+        2  http://bio2rdf.org/pubmed_vocabulary:Author
+        2  http://bio2rdf.org/drugbank_vocabulary:drugbank-id
+        2  http://bio2rdf.org/goa_vocabulary:x-taxonomy
+        2  http://bio2rdf.org/pubmed_vocabulary:fore_name
+        2  http://bio2rdf.org/pharmgkb_vocabulary:x-mutdb
+        2  http://bio2rdf.org/drugbank_vocabulary:x-iuphar
+        2  http://bio2rdf.org/sgd_vocabulary:prefLabel
+        2  http://bio2rdf.org/sgd_vocabulary:encodes
+
+25 most frequent class-position IRIs in old-only queries (unique queries):
+       32  http://bio2rdf.org/ctd_vocabulary:Resource
+       32  http://bio2rdf.org/dbsnp_vocabulary:Resource
+       30  http://bio2rdf.org/ncbigene_vocabulary:Resource
+       29  http://bio2rdf.org/refseq_vocabulary:Resource
+       26  http://bio2rdf.org/clinicaltrials_vocabulary:Resource
+       24  http://bio2rdf.org/kegg_vocabulary:Resource
+       24  http://bio2rdf.org/genbank_vocabulary:Resource
+       23  http://bio2rdf.org/gi_vocabulary:Resource
+       10  http://bio2rdf.org/pubmed_vocabulary:PubMedRecord
+        7  https://bio2rdf.org/drugbank_vocabulary:Drug
+        6  http://bio2rdf.org/drugbank_vocabulary:drug-classification-category
+        5  http://bio2rdf.org/mesh_vocabulary:Resource
+        5  http://bio2rdf.org/drugbank_vocabulary:Resource
+        4  http://bio2rdf.org/bio2rdf_vocabulary:Drug
+        4  http://bio2rdf.org/clinicaltrials_vocabulary:url
+        4  http://bio2rdf.org/pubmed_vocabulary:Author
+        3  http://bio2rdf.org/dataset_vocabulary:Endpoint
+        3  http://bio2rdf.org/hgnc_vocabulary:Resource
+        3  https://bio2rdf.org/omim_vocabulary:Phenotype
+        3  http://bio2rdf.org/mutdb_vocabulary:Resource
+        2  http://bio2rdf.org/bio2rdf.dataset_vocabulary:Dataset-Type-Count
+        2  http://bio2rdf.org/uniprot_vocabulary:Resource
+        2  http://bio2rdf.org/pubmed_vocabulary:Resource
+        2  http://bio2rdf.org/go_vocabulary:Resource
+        2  http://bio2rdf.org/sgd_vocabulary:GO-Annotation
+
+classes (class position): old rule 96; new rule 52; only under the old rule 44
+old rule bottom-decile classes: 9, of which not in the schema: 5 (55.6%)
+query frequency of old-only classes: median 2

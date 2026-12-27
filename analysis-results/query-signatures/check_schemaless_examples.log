@@ -1,0 +1,30 @@
+Bio2RDF log: records=3,880,939 malformed=21 organic=56,736 unique organic=12,579
+valid unique organic: 8,140; schema-less: 7,407 (91.0%)
+schema-less queries matching each pattern (a query can match several):
+  default sample ([] a ?Concept)     unique     65  entries   2,525
+  liveness (?s ?p ?o, LIMIT 1)       unique     24  entries     998
+  Virtuoso OPTION(RVR/BREAKUP)       unique      0  entries       0
+  no-such-* IRIs                     unique      9  entries   4,789
+  label lookup (rdfs:label)          unique    265  entries     447
+
+20 most frequent schema-less query texts (entries):
+   2,337  select * where {[] a ?Concept} LIMIT 100
+     959  select ?s where { graph <no-such-g-qazxswedc> { ?s <no-such-p-qazxswedc> ?o } } limit 1
+     959  select ?s where { ?s ?p ?o } limit 1
+     957  select (str(?s) as ?str) where { graph <no-such-g-qazxswedc> { ?s <no-such-p-qazxswedc> ?o } } group by ?s limit 1
+     955  select (strdt (group_concat (?o), datatype (max(?o))) as ?gc) where { graph <no-such-g-qazxswedc> { { ?s <no-such-p-qazxswedc> ?o } MINUS { ?s <no-such-p-qazxsw
+     955  select ?s where { graph <no-such-g-qazxswedc> { ?s <no-such-p-qazxswedc> ?o } . service <http://dbpedia.org/sparql> { ?s <no-such-p-qazxswedc> ?t } } limit 1
+     955  select ?s where { graph <no-such-g-qazxswedc> { ?s <no-such-p-qazxswedc> ?o . filter (?o in ( 1, 2, 3)) } } limit 1
+     727  PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX skos: <http://www.w3.org/2004/02/skos/core#> SELECT (count(?commonInstance) AS ?commonInstanceCount)
+     459  PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX skos: <http://www.w3.org/2004/02/skos/core#> SELECT (count(?originInstance) as ?count) ?prop WHERE {
+     446  ASK {?x ?y ?z}
+     442  SELECT DISTINCT ?subject ?predicate ?object ?graph WHERE { { SELECT * { GRAPH ?graph { <http://bio2rdf.org/clinicaltrials:NCT00209495> ?predicate ?object . BIND
+     285  CONSTRUCT { <non-existent-subject-yndh5> rdf:type ?o } { <non-existent-subject-yndh5> rdf:type ?o }
+     285  SELECT * WHERE { <non-existent-subject-yndh5> rdf:type ?o }
+     250  SELECT DISTINCT ?graph WHERE { GRAPH ?graph {?s ?p ?o} }
+     222  select distinct ?class where {?x a ?class}
+      70  PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX skos: <http://www.w3.org/2004/02/skos/core#> SELECT (COUNT(?val) AS ?valCount) ?valType WHERE { ?ins
+      66  select distinct ?class where {?x a ?class} LIMIT 100
+      58  SELECT DISTINCT * WHERE {?object ?t <http://ntu.edu.cn/erya/concept/3e20261283954f95a1a22a8ef3586e61> }
+      52  PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX skos: <http://www.w3.org/2004/02/skos/core#> SELECT (SAMPLE (?lbl) AS ?label) WHERE { <http://bio2rd
+      50  SELECT ?foundUri ?foundLabel WHERE { ?foundUri ?p ?foundLabel . VALUES ?p {<http://www.w3.org/2000/01/rdf-schema#label> <https://w3id.org/biolink/vocab/name>} .

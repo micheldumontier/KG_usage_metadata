@@ -1,4 +1,10 @@
 {
+  "code_version": {
+    "commit": "11a7619bfb459fd773626f63c14f6fb43acc5bcb",
+    "script_modified_since_commit": true
+  },
+  "log": "/home/jovyan/work/_data/codes/dsri__6_march/journal_paper_codes/check-bio2rdf/bio2rdf_sparql_logs_processed_01-2019_to_07-2021.csv",
+  "schema": "generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv",
   "parser": "sparqljs",
   "virtuoso_aware": false,
   "agent_filter": "organic",
@@ -15,6 +21,7 @@
   "invalid": 4439,
   "not_assessed_service": 0,
   "queries_using_property_path": 98,
+  "schema_bearing_queries": 764,
   "used_types": 59,
   "used_predicates": 55,
   "USE": 114,
