@@ -1,0 +1,9 @@
+numpy 2.2.1; R = 400; seed = 20260612; TSE = 541
+organic 2013: 289 distinct elements, 16,346 occurrences, coverage 53.42%
+organic 2019: 114 distinct elements, 1,202 occurrences, coverage 21.07%
+
+equal effort n = 1,202 occurrences (= organic 2019 total)
+  organic 2013 rarefied (Hurlbert): 145.9 elements (26.97%) vs. organic 2019 114 (21.07%)
+  ratio 2013/2019: 1.2798
+  Monte Carlo: median 146.0, 95% interval [135.0, 156.0] (26.99% [24.95, 28.84])
+  ratio: median 1.2807, 95% interval [1.1842, 1.3684] -> interval above 1

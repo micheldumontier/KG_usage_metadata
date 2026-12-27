@@ -1,15 +1,24 @@
 # Bio2RDF 2013-era organic queries
 
-Recovers an organic/robotic split for the 2013 Bio2RDF log (the public LSQ release is
-anonymized and can't be split by user agent), and computes its schema coverage against the
-canonical 541-element schema. Supports Table 8 and the equal-effort comparison in §sec:rarefaction.
+Organic (browser) queries from the raw 2013–2015 Bio2RDF server log, which, unlike the public
+LSQ release, records user agents. Used for the 2013 organic coverage against the 2024 schema
+(541 elements) and for the comparison with Bio2RDF organic log2019 at equal sampling effort
+(§sec:bio2013, paragraph after `tab:bio2013comp`; Release-2/3 table, 2024-schema row).
 
-Run: `python3 KG-Usage-analysis/bio2rdf2013_log_compose.py` (extracts organic queries),
-`python3 KG-Usage-analysis/bio2rdf2013_organic_coverage.py` (coverage)
+Run (from the repository root):
+- `python KG-Usage-analysis/bio2rdf2013_log_compose.py` — extracts the organic queries from the
+  raw server log (expected at `~/data/bio2rdf.logs/bio2rdf.sparql.log.all/*.gz`; not public,
+  not committed). Also produces `tab:bio2013comp`.
+- `python KG-Usage-analysis/bio2rdf2013_organic_coverage.py` — coverage; reads the committed
+  `organic_2013_queries.txt.gz`, so it runs without the raw log.
+- `cd KG-Usage-analysis && python bio2rdf_organic_2013_vs_2019.py > ../analysis-results/bio2rdf-2013-organic/rarefaction_2013_vs_2019.txt`
+  — rarefaction of the 2013 organic log to the 2019 organic effort, with a Monte Carlo interval.
 
-Input: raw Bio2RDF server access log, May 2013–Sep 2015 (expected at
-`~/data/bio2rdf.logs/bio2rdf.sparql.log.all/*.gz`; not committed here and its exact source isn't
-otherwise documented in this repo), `generated-usage-metadata/bio2rdf-schema/`
+Input: `organic_2013_queries.txt.gz`, `generated-usage-metadata/bio2rdf-schema/`,
+`generated-usage-metadata/Bio2RDF organic log2019_kg2024_combined_schema_elements.csv`
 
-Output: `organic_2013_queries.txt.gz` (decoded organic queries), `bio2rdf2013_organic_used.csv`
-(used schema elements + occurrence counts).
+Output:
+- `organic_2013_queries.txt.gz` — decoded organic queries (115,420; 61,628 unique).
+- `bio2rdf2013_organic_used.csv` — used schema elements; `count` = query executions,
+  `unique_queries` = valid unique queries referencing the element.
+- `rarefaction_2013_vs_2019.txt` — equal-effort comparison.

@@ -7,7 +7,7 @@ its own README with the script(s) to run, inputs, and outputs.
 - `rarefaction/` — Table 6, Figure 4
 - `frequency-distribution/` — frequency-distribution figure (`fig:l6`)
 - `concentration/` — Tables 7, 13
-- `bio2rdf-2013-organic/` — Table 8, 2013-era Bio2RDF (see also
+- `bio2rdf-2013-organic/` — 2013-era Bio2RDF organic queries: coverage and 2013 vs. 2019 at equal effort (§sec:bio2013; see also
   `generated-usage-metadata/bio2rdf-schema-release2/` for the version-matched robustness check)
 - `wikidata-classvalue/` — class-position vs. value-position (`tab:classvalue`)
 - `wikidata-class-validation/` — validity of the extracted Wikidata classes (§4.7.2)
