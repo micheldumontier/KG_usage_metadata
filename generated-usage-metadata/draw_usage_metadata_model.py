@@ -39,7 +39,7 @@ def arrow(a, b, label, lx=0.0, ly=0.0, fs=7.8):
             color=INK, bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none"))
 
 # centre: one usage-metadata dataset (one file per query log and KG version)
-box("U", 8.5, 5.2, "KG usage metadata\n(one query log, one KG version)", RES, w=3.6, h=1.0, fs=9.5)
+box("U", 8.5, 5.2, "KG usage metadata\n(a query log and its KG version)", RES, w=3.8, h=1.0, fs=9.5)
 box("Ut", 8.5, 8.9, "kgumeta:KGUsageMetadata\n(subclass of dcat:Dataset)", CLS, w=3.4)
 arrow("U", "Ut", "a")
 
@@ -59,11 +59,6 @@ box("K", 14.6, 8.9, "Knowledge graph version\n(dcat:Dataset)", RES)
 arrow("U", "S", "kgumeta:schemaSnapshot", ly=0.18)
 arrow("S", "K", "prov:wasDerivedFrom")
 arrow("U", "K", "schema:about", lx=-0.3, ly=0.3)
-box("C", 14.6, 4.6, "Class partition, where available\nvoid:class, void:entities\n(number of direct instances)", RES, w=3.6, h=1.1, ls="--")
-ax.annotate("", (16.4 + 0.02, 4.6), (16.2 + 0.02, 8.9 - 0.25), arrowprops=dict(arrowstyle="-|>", color=EDGE, lw=1.0, ls="--",
-            connectionstyle="arc3,rad=-0.35", mutation_scale=11))
-ax.text(16.95, 6.75, "void:classPartition", rotation=90, ha="center", va="center", fontsize=7.6, color=INK,
-        bbox=dict(boxstyle="round,pad=0.1", fc="white", ec="none"))
 
 # dataset-level values
 box("V", 8.5, 2.75, "Properties of the dataset\n"
@@ -74,10 +69,10 @@ box("V", 8.5, 2.75, "Properties of the dataset\n"
 ax.annotate("", (8.5, 2.75 + 0.93), (8.5, 5.2 - 0.55), arrowprops=dict(arrowstyle="-", color=EDGE, lw=1.0, ls=":"))
 
 # per element
-box("E", 14.6, 2.15, "Element usage, one per used element\n(kgumeta:TypeUsage | PredicateUsage)", RES, w=3.9, h=1.0)
-arrow("U", "E", "kgumeta:elementUsage", lx=0.55, ly=-0.2)
-box("X", 12.6, 0.6, "schema element\n(type or predicate IRI)", RES, w=2.8, h=0.8)
-box("N", 16.0, 0.6, "integer", LIT, w=1.4, h=0.6, rounded=False)
+box("E", 14.6, 4.3, "Element usage, one per used element\n(kgumeta:TypeUsage | PredicateUsage)", RES, w=3.9, h=1.0)
+arrow("U", "E", "kgumeta:elementUsage", ly=0.17)
+box("X", 13.0, 2.4, "schema element\n(type or predicate IRI)", RES, w=2.8, h=0.8)
+box("N", 16.3, 2.4, "integer", LIT, w=1.4, h=0.6, rounded=False)
 arrow("E", "X", "kgumeta:schemaElement", lx=-0.85, fs=7.4)
 arrow("E", "N", "kgumeta:queryCount", lx=0.6, fs=7.4)
 
@@ -88,7 +83,7 @@ for i, (st, txt, rnd) in enumerate(((RES, "resource", True), (CLS, "class / voca
     ax.text(1.1, ky - i * 0.42, txt, va="center", fontsize=7.8, color=INK)
 ax.text(4.2, 0.6, "kgumeta: <https://w3id.org/kgumeta#>   dcat: <http://www.w3.org/ns/dcat#>\n"
                   "dct: <http://purl.org/dc/terms/>   prov: <http://www.w3.org/ns/prov#>\n"
-                  "void: <http://rdfs.org/ns/void#>   schema: <http://schema.org/>",
+                  "schema: <http://schema.org/>",
         fontsize=7.2, color=INK, va="center", ha="left", family="monospace", linespacing=1.4)
 
 fig.tight_layout()

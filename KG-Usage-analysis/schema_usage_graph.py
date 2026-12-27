@@ -1,7 +1,7 @@
 """Schema usage graph of Bio2RDF (fig:l5): the 2024 Bio2RDF schema as a graph, coloured by usage.
 
-Nodes are the schema types, edges the schema patterns (type - predicate - type) of the canonical
-26-subgraph schema. A used type's colour and size show how many unique organic queries reference
+Nodes are the schema types of the canonical 26-subgraph schema, in one panel per dataset; two types
+are connected when a schema predicate links instances of the first type to instances of the second. A used type's colour and size show how many unique organic queries reference
 it (one blue hue, light = rarely used, dark = most used, log scale); an edge's colour and width
 show how many queries reference its predicate (a predicate can label several edges). Unused types
 and predicates are grey.
@@ -13,7 +13,7 @@ Input: generated-usage-metadata/bio2rdf-schema/raw/schema_patterns_26subgraphs.c
 generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv (canonical schema), the
 usage file.
 Output (analysis-results/schema-usage-graph/): schema_usage_graph.png (static figure),
-index.html (interactive version with exact counts on hover).
+index.html (interactive version: details on click, search, list of all elements with counts).
 """
 import csv, json, math, os, sys
 import networkx as nx
@@ -139,41 +139,95 @@ fig.savefig(f"{OUT}/schema_usage_graph.png", facecolor="white", bbox_inches="tig
 print("wrote %s/schema_usage_graph.png" % OUT)
 
 # ---------------------------------------------------------------- interactive version
+# Side panel: details of the clicked type or edge, a search box, and a list of all schema elements
+# with their counts. Panel titles are text nodes; labels are drawn at every zoom level.
+def dataset_of(x): return dataset(x) if x in TYPES or x in PREDS else ""
 nodes = []
+for d, x, y, side, n, nu in panels:
+    nodes.append(dict(id="panel:" + d, label="%s  %d/%d" % (d, nu, n), shape="text", x=round((x + 0.05) * 160, 1),
+                      y=round(-(y - 0.12) * 160, 1), font=dict(size=16, color=INK, bold=True, align="left"),
+                      fixed=True, chosen=False))
 for n in sorted(g):
     c = use.get(n, 0)
     x, y = pos[n]
-    nodes.append(dict(id=n, label=short(n).replace("_vocabulary", "") if c else "", x=round(x * 160, 1), y=round(-y * 160, 1),
-                      title="%s\n%s" % (short(n), "%d unique queries" % c if c else "not used"),
+    nodes.append(dict(id=n, label=short(n).split("_vocabulary:")[-1] if c else "", x=round(x * 160, 1), y=round(-y * 160, 1),
                       color=colour(c) or UNUSED_NODE, size=node_size(c) * 1.6 if c else 5))
 links = []
 for a, b, d in sorted(g.edges(data=True)):
     c = d["use"]
-    links.append(dict(**{"from": a, "to": b}, color=colour(c) or UNUSED_EDGE,
-                      width=(1 + 4 * math.log10(c) / math.log10(vmax)) if c else 0.5,
-                      title="\n".join("%s: %s" % (short(p), "%d unique queries" % use[p] if use.get(p) else "not used") for p in d["preds"])))
+    links.append(dict(**{"from": a, "to": b}, id="%s|%s" % (a, b), color=colour(c) or UNUSED_EDGE,
+                      width=(1 + 4 * math.log10(c) / math.log10(vmax)) if c else 0.5, preds=d["preds"]))
+elements = [dict(iri=e, name=short(e), kind=kind[e], count=use.get(e, 0)) for e in sorted(TYPES | PREDS)]
 html = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Bio2RDF schema usage graph</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js"></script>
-<style>body{font-family:system-ui,sans-serif;margin:0;color:#333}header{padding:10px 16px}
-h1{font-size:18px;margin:0 0 4px}p{margin:2px 0;font-size:13px}#net{width:100%%;height:calc(100vh - 92px);border-top:1px solid #ddd}
+<style>
+body{font-family:system-ui,sans-serif;margin:0;color:#333;display:flex;flex-direction:column;height:100vh}
+header{padding:10px 16px;border-bottom:1px solid #ddd}h1{font-size:18px;margin:0 0 4px}p{margin:2px 0;font-size:13px}
+main{flex:1;display:flex;min-height:0}#net{flex:1}
+aside{width:340px;border-left:1px solid #ddd;padding:10px 12px;overflow:auto;font-size:13px}
+aside h2{font-size:14px;margin:12px 0 4px}#info{min-height:60px}code{font-size:12px;word-break:break-all}
+input{width:100%%;box-sizing:border-box;padding:5px;font-size:13px}
+table{border-collapse:collapse;width:100%%}td{padding:2px 4px;border-bottom:1px solid #eee;vertical-align:top}
+td.n{text-align:right;white-space:nowrap}tr.el{cursor:pointer}tr.el:hover{background:#eef4fd}.muted{color:#888}
 .key{display:inline-block;width:120px;height:10px;background:linear-gradient(90deg,%s);vertical-align:middle;margin:0 4px}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%%;background:%s;vertical-align:middle;margin:0 4px 0 12px}</style>
-</head><body><header><h1>Bio2RDF schema usage: Bio2RDF organic log2019_kg2024</h1>
-<p>Nodes are schema types, edges schema patterns (type&ndash;predicate&ndash;type). Colour and size: number of unique
-organic queries referencing the element, log scale: 1 <span class="key"></span> %d <span class="dot"></span>not used.
-Hover for exact counts; an edge shows the usage of its predicate(s).</p></header>
-<div id="net"></div>
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%%;background:%s;vertical-align:middle;margin:0 4px 0 12px}
+</style></head><body>
+<header><h1>Bio2RDF schema usage: Bio2RDF organic log2019_kg2024</h1>
+<p>One panel per Bio2RDF dataset (used/all types). Nodes are schema types; two types are connected when a schema
+predicate links instances of the first type to instances of the second. Colour and size: number of distinct organic
+queries referencing the type or predicate, log scale: 1 <span class="key"></span> %d <span class="dot"></span>not used.
+Click a type or an edge for details, or search below.</p></header>
+<main><div id="net"></div><aside>
+<input id="q" placeholder="Search a type or predicate">
+<div id="info"><p class="muted">Click a type or an edge.</p></div>
+<h2>All schema elements</h2><table id="list"></table>
+</aside></main>
 <script>
-const nodes = new vis.DataSet(%s);
-const edges = new vis.DataSet(%s);
-new vis.Network(document.getElementById("net"), {nodes, edges}, {
-  physics: false, interaction: {hover: true, tooltipDelay: 80},
-  nodes: {shape: "dot", font: {size: 12, color: "#333", strokeWidth: 3, strokeColor: "#fff"}, borderWidth: 1,
-          color: {border: "#ffffff"}},
+const NODES = %s, EDGES = %s, ELEMENTS = %s, BASE = "%s";
+const byIri = Object.fromEntries(ELEMENTS.map(e => [e.iri, e]));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cnt = c => c ? c.toLocaleString("en") + " queries" : '<span class="muted">not used</span>';
+const elem = iri => { const e = byIri[iri];
+  return '<b>' + esc(e.name) + '</b> (' + e.kind + ')<br><code><a href="' + esc(iri) + '" target="_blank">' + esc(iri) + '</a></code><br>' + cnt(e.count); };
+const nodes = new vis.DataSet(NODES), edges = new vis.DataSet(EDGES);
+const net = new vis.Network(document.getElementById("net"), {nodes, edges}, {
+  physics: false, interaction: {hover: true},
+  nodes: {shape: "dot", borderWidth: 1, color: {border: "#ffffff"},
+          font: {size: 13, color: "#333", strokeWidth: 3, strokeColor: "#fff"}, scaling: {label: {drawThreshold: 1}}},
   edges: {smooth: false, hoverWidth: 1.5}});
+const info = document.getElementById("info");
+function showType(id) {
+  const linked = net.getConnectedEdges(id).map(i => edges.get(i));
+  let h = elem(id) + '<h2>Predicates linking it to other types</h2>';
+  if (!linked.length) h += '<p class="muted">None: no schema predicate links this type to another schema type.</p>';
+  else { h += '<table>'; for (const e of linked) { const other = e.from === id ? e.to : e.from;
+    for (const p of e.preds) h += '<tr><td>' + esc(byIri[p].name) + ' &rarr; ' + esc(byIri[other].name) + '</td><td class="n">' + (byIri[p].count || '-') + '</td></tr>'; }
+    h += '</table>'; }
+  info.innerHTML = h; }
+function showEdge(id) { const e = edges.get(id);
+  let h = '<b>' + esc(byIri[e.from].name) + '</b> &ndash; <b>' + esc(byIri[e.to].name) + '</b><h2>Predicates</h2>';
+  for (const p of e.preds) h += '<p>' + elem(p) + '</p>';
+  info.innerHTML = h; }
+function showPred(iri) { let h = elem(iri) + '<h2>Edges</h2>'; let k = 0;
+  for (const e of edges.get()) if (e.preds.includes(iri)) { k++; h += '<p>' + esc(byIri[e.from].name) + ' &ndash; ' + esc(byIri[e.to].name) + '</p>'; }
+  if (!k) h += '<p class="muted">Not drawn: this predicate links a type only to itself.</p>';
+  info.innerHTML = h; }
+function select(iri) {
+  if (byIri[iri].kind === "type") { net.selectNodes([iri]); net.focus(iri, {scale: 1.2, animation: true}); showType(iri); }
+  else { const ids = edges.get().filter(e => e.preds.includes(iri)).map(e => e.id); net.selectEdges(ids); showPred(iri); } }
+net.on("click", p => { if (p.nodes.length && !p.nodes[0].startsWith("panel:")) showType(p.nodes[0]);
+  else if (p.edges.length) showEdge(p.edges[0]); });
+const list = document.getElementById("list");
+function render(f) { f = f.toLowerCase();
+  list.innerHTML = ELEMENTS.filter(e => e.name.toLowerCase().includes(f))
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+    .map(e => '<tr class="el" data-iri="' + esc(e.iri) + '"><td>' + esc(e.name) + ' <span class="muted">' + e.kind + '</span></td><td class="n">' + (e.count || '<span class="muted">0</span>') + '</td></tr>').join(""); }
+list.addEventListener("click", ev => { const r = ev.target.closest("tr.el"); if (r) select(r.dataset.iri); });
+document.getElementById("q").addEventListener("input", ev => render(ev.target.value));
+render("");
 </script></body></html>
-""" % (",".join(RAMP), UNUSED_NODE, vmax, json.dumps(nodes), json.dumps(links))
+""" % (",".join(RAMP), UNUSED_NODE, vmax, json.dumps(nodes), json.dumps(links), json.dumps(elements), BASE)
 with open(f"{OUT}/index.html", "w", encoding="utf-8", newline="\n") as f:
     f.write(html)
 print("wrote %s/index.html" % OUT)
