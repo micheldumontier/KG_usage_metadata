@@ -15,6 +15,6 @@ Input:
 - `generated-usage-metadata/wikidata-schema/preds_2017.txt`, `preds_2018.txt`
 - `generated-usage-metadata/Wikidata robotic-int7 log2018_kg2018_combined_schema_elements.csv`
 - `generated-usage-metadata/Wikidata organic-int7 log2018_kg2018_combined_schema_elements.csv`
-- `generated-usage-metadata/bio2rdf-schema-release{2,3}/`, `Bio2RDF log2019kg2024_combined_schema_elements.csv`
+- `generated-usage-metadata/bio2rdf-schema-release{2,3}/`, `Bio2RDF All log2019_kg2024_combined_schema_elements.csv`
 
 Output: `adoption_dynamics.txt`

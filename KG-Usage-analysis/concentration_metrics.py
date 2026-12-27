@@ -18,10 +18,10 @@ G = "generated-usage-metadata"
 TSE_BIO_26, TSE_BIO_17 = 541, 395           # 2019/2013 Bio2RDF reference sets (canonical, Resource-excluded)
 TSE_WD_2017, TSE_WD_2018 = 104286, 98436    # types+preds per dump
 DATASETS = [
-    ("Bio2RDF All log2013_kg2024",      f"{G}/Bio2RDF log2013kg2024_combined_schema_elements.csv",       TSE_BIO_17),
-    ("Bio2RDF All log2019_kg2024",      f"{G}/Bio2RDF log2019kg2024_combined_schema_elements.csv",        TSE_BIO_26),
+    ("Bio2RDF All log2013_kg2024",      f"{G}/Bio2RDF All log2013_kg2024_combined_schema_elements.csv",       TSE_BIO_17),
+    ("Bio2RDF All log2019_kg2024",      f"{G}/Bio2RDF All log2019_kg2024_combined_schema_elements.csv",        TSE_BIO_26),
     ("Bio2RDF robotic log2019_kg2024",  f"{G}/Bio2RDF robotic log2019_kg2024_combined_schema_elements.csv", TSE_BIO_26),
-    ("Bio2RDF organic log2019_kg2024",  f"{G}/Bio2RDF organic log2019KG2024_combined_schema_elements.csv", TSE_BIO_26),
+    ("Bio2RDF organic log2019_kg2024",  f"{G}/Bio2RDF organic log2019_kg2024_combined_schema_elements.csv", TSE_BIO_26),
     ("Wikidata robotic-int1 log2017_kg2017", f"{G}/Wikidata robotic-int1 log2017_kg2017_combined_schema_elements.csv", TSE_WD_2017),
     ("Wikidata robotic-int7 log2018_kg2018", f"{G}/Wikidata robotic-int7 log2018_kg2018_combined_schema_elements.csv", TSE_WD_2018),
     ("Wikidata organic-full log2017_kg2017", f"{G}/Wikidata organic-full log2017_kg2017_combined_schema_elements.csv",        TSE_WD_2017),

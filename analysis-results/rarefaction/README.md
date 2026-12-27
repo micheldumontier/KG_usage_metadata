@@ -17,7 +17,7 @@ python KG-Usage-analysis/rarefaction_ci.py           > analysis-results/rarefact
 ```
 
 Input:
-- `generated-usage-metadata/Bio2RDF organic log2019KG2024_combined_schema_elements.csv`
+- `generated-usage-metadata/Bio2RDF organic log2019_kg2024_combined_schema_elements.csv`
 - `generated-usage-metadata/Bio2RDF robotic log2019_kg2024_combined_schema_elements.csv`
 - `wd_organic_int1_2017_used.csv`: Wikidata organic-int1 log2017\_kg2017, element counts from
   `KG-Usage-analysis/wd_coverage.py organic2017`

@@ -12,7 +12,7 @@ in the 2019 log.
 
 Input:  generated-usage-metadata/wikidata-schema/preds_{2017,2018}.txt,
         generated-usage-metadata/Wikidata {robotic,organic}-int7 log2018_kg2018_combined_schema_elements.csv,
-        generated-usage-metadata/bio2rdf-schema-release{2,3}/, Bio2RDF log2019kg2024 file
+        generated-usage-metadata/bio2rdf-schema-release{2,3}/, Bio2RDF All log2019_kg2024 file
 Output: console (saved as analysis-results/adoption/adoption_dynamics.txt)
 Run from the repository root: python KG-Usage-analysis/adoption_dynamics.py"""
 import csv, sys, os, re
@@ -80,7 +80,7 @@ def bio2rdf():
     new = r3 - r2
     print(f"predicates: R2={len(r2):,}  R3={len(r3):,}  added in R3={len(new):,}")
     # 2019 used predicates with frequency
-    path = "generated-usage-metadata/Bio2RDF log2019kg2024_combined_schema_elements.csv"
+    path = "generated-usage-metadata/Bio2RDF All log2019_kg2024_combined_schema_elements.csv"
     counts = {}
     with open(path, newline='') as f:
         r = csv.reader(f); next(r)

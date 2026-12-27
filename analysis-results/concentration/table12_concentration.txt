@@ -1,18 +1,18 @@
 dataset                                 N_used      TSE   Gini      J  top10     P80  Gini*     J*   (* = full schema universe, incl. unused)
-Bio2RDF All log2013_kg2024                 313      395  0.913  0.556  0.703   4.47%  0.931  0.535
-Bio2RDF All log2019_kg2024                 525      541  0.936  0.411  0.906   0.95%  0.938  0.409
-Bio2RDF robotic log2019_kg2024             525      541  0.938  0.407  0.910   0.95%  0.940  0.405
-Bio2RDF organic log2019_kg2024             113      541  0.662  0.821  0.447  27.43%  0.930  0.616
+Bio2RDF All log2013_kg2024                 313      395  0.912  0.557  0.696   4.47%  0.930  0.535
+Bio2RDF All log2019_kg2024                 525      541  0.939  0.408  0.909   0.95%  0.940  0.406
+Bio2RDF robotic log2019_kg2024             525      541  0.940  0.405  0.911   0.95%  0.942  0.403
+Bio2RDF organic log2019_kg2024             114      541  0.663  0.820  0.453  27.19%  0.929  0.617
 Wikidata robotic-int1 log2017_kg2017    59,608  104,286  0.992  0.405  0.391   0.09%  0.996  0.385
 Wikidata robotic-int7 log2018_kg2018    59,581   98,436  0.987  0.302  0.750   0.02%  0.992  0.289
 Wikidata organic-full log2017_kg2017    13,576  104,286  0.957  0.509  0.521   1.09%  0.994  0.419
 Wikidata organic-full log2017_kg2018    14,102   98,436  0.957  0.511  0.515   1.11%  0.994  0.425
 
 % LaTeX rows: dataset & N & Gini & J & top10\% & P80\% & Gini(full)
-Bio2RDF All log2013_kg2024 & 313 & 0.913 & 0.556 & 70.3\% & 4.47\% & 0.931 \\
-Bio2RDF All log2019_kg2024 & 525 & 0.936 & 0.411 & 90.6\% & 0.95\% & 0.938 \\
-Bio2RDF robotic log2019_kg2024 & 525 & 0.938 & 0.407 & 91.0\% & 0.95\% & 0.940 \\
-Bio2RDF organic log2019_kg2024 & 113 & 0.662 & 0.821 & 44.7\% & 27.43\% & 0.930 \\
+Bio2RDF All log2013_kg2024 & 313 & 0.912 & 0.557 & 69.6\% & 4.47\% & 0.930 \\
+Bio2RDF All log2019_kg2024 & 525 & 0.939 & 0.408 & 90.9\% & 0.95\% & 0.940 \\
+Bio2RDF robotic log2019_kg2024 & 525 & 0.940 & 0.405 & 91.1\% & 0.95\% & 0.942 \\
+Bio2RDF organic log2019_kg2024 & 114 & 0.663 & 0.820 & 45.3\% & 27.19\% & 0.929 \\
 Wikidata robotic-int1 log2017_kg2017 & 59,608 & 0.992 & 0.405 & 39.1\% & 0.09\% & 0.996 \\
 Wikidata robotic-int7 log2018_kg2018 & 59,581 & 0.987 & 0.302 & 75.0\% & 0.02\% & 0.992 \\
 Wikidata organic-full log2017_kg2017 & 13,576 & 0.957 & 0.509 & 52.1\% & 1.09\% & 0.994 \\

@@ -7,7 +7,7 @@ live in `analysis-results/`, not here. Superseded/unused material lives in `arch
 ## Central files (root-level `*_combined_schema_elements.csv` + `.ttl`)
 
 One row per referenced schema element (`Schema Element,TotalCount`), one file per
-log/KG-version pair (e.g. `Bio2RDF organic log2019KG2024_combined_schema_elements.csv`).
+log/KG-version pair (e.g. `Bio2RDF organic log2019_kg2024_combined_schema_elements.csv`).
 `TotalCount` is the number of unique queries that reference the element. The matching `.ttl`
 files are an RDF serialization of the same counts (produced by `csv-2-rdf.ipynb`).
 
@@ -23,6 +23,18 @@ log<year>_kg<year>`) and come from `KG-Usage-analysis/wd_coverage.py` (its
 | `Wikidata organic-int7 log2018_kg2018` | `organic2018` |
 | `Wikidata robotic-int1 log2017_kg2017` | `robotic2017` |
 | `Wikidata robotic-int7 log2018_kg2018` | `robotic2018` |
+
+The four Bio2RDF files are named the same way and come from
+`Schema-coverage-method/sparql_log_preprocess.py --parser sparqljs` (its
+`*_used_schema_elements.csv`, sorted by IRI; runs and summaries in
+`analysis-results/bio2rdf-preprocessing/`):
+
+| File | Log, schema, `--agent` |
+|---|---|
+| `Bio2RDF All log2013_kg2024` | 2013 LSQ log, 17-subgraph schema, `all` |
+| `Bio2RDF All log2019_kg2024` | 2019 log, 26-subgraph schema, `known` (organic + robotic) |
+| `Bio2RDF robotic log2019_kg2024` | 2019 log, 26-subgraph schema, `robotic` |
+| `Bio2RDF organic log2019_kg2024` | 2019 log, 26-subgraph schema, `organic` |
 
 ## Schema totals (Table 2)
 

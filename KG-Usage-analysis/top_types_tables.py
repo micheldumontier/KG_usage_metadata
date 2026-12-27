@@ -12,10 +12,10 @@ import pandas as pd
 G = "generated-usage-metadata"
 OUT = "analysis-results/usage-patterns"
 LOGS = {
- "A": "Bio2RDF log2013kg2024_combined_schema_elements.csv",
- "B": "Bio2RDF log2019kg2024_combined_schema_elements.csv",
+ "A": "Bio2RDF All log2013_kg2024_combined_schema_elements.csv",
+ "B": "Bio2RDF All log2019_kg2024_combined_schema_elements.csv",
  "C": "Bio2RDF robotic log2019_kg2024_combined_schema_elements.csv",
- "D": "Bio2RDF organic log2019KG2024_combined_schema_elements.csv",
+ "D": "Bio2RDF organic log2019_kg2024_combined_schema_elements.csv",
  "E": "Wikidata organic-full log2017_kg2017_combined_schema_elements.csv",
  "F": "Wikidata organic-full log2017_kg2018_combined_schema_elements.csv",
  "G": "Wikidata robotic-int1 log2017_kg2017_combined_schema_elements.csv",

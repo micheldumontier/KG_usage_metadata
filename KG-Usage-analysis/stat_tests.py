@@ -20,7 +20,7 @@ OUT = "analysis-results/usage-patterns"
 # (label, earlier log, later log, months earlier, months later)
 PAIRS = [
  ("Bio2RDF All log2013_kg2024 vs All log2019_kg2024",
-  "Bio2RDF log2013kg2024_combined_schema_elements.csv", "Bio2RDF log2019kg2024_combined_schema_elements.csv", 16.82, 29.96),
+  "Bio2RDF All log2013_kg2024_combined_schema_elements.csv", "Bio2RDF All log2019_kg2024_combined_schema_elements.csv", 16.82, 29.96),
  ("Wikidata robotic-int1 log2017_kg2017 vs robotic-int7 log2018_kg2018",
   "Wikidata robotic-int1 log2017_kg2017_combined_schema_elements.csv", "Wikidata robotic-int7 log2018_kg2018_combined_schema_elements.csv", 1, 1),
  ("Wikidata organic-int1 log2017_kg2017 vs organic-int7 log2018_kg2018",

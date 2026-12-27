@@ -1,6 +1,3 @@
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sch: <http://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -20,19 +17,19 @@
     sch:frequency 130 .
 
 <http://bio2rdf.org/ctd_vocabulary:Chemical-Gene-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 153 .
+    sch:frequency 149 .
 
 <http://bio2rdf.org/ctd_vocabulary:Chemical-Pathway-Association> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 24 .
 
 <http://bio2rdf.org/ctd_vocabulary:Disease> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 331 .
+    sch:frequency 330 .
 
 <http://bio2rdf.org/ctd_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 381 .
+    sch:frequency 375 .
 
 <http://bio2rdf.org/ctd_vocabulary:Pathway> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 23 .
+    sch:frequency 29 .
 
 <http://bio2rdf.org/ctd_vocabulary:chemical> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 451 .
@@ -44,16 +41,16 @@
     sch:frequency 1234 .
 
 <http://bio2rdf.org/ctd_vocabulary:pathway> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 624 .
+    sch:frequency 597 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Absorption> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 244 .
+    sch:frequency 243 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Affected-organism> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 194 .
+    sch:frequency 193 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Bioavailability> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 236 .
+    sch:frequency 235 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Biotech> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
@@ -62,49 +59,49 @@
     sch:frequency 242 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Caco2-Permeability> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 202 .
+    sch:frequency 201 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Carrier> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 238 .
+    sch:frequency 237 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Carrier-Relation> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 176 .
+    sch:frequency 175 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Category> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 251 .
+    sch:frequency 250 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Clearance> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 244 .
+    sch:frequency 243 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Country> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 43 .
+    sch:frequency 45 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Dosage> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 8 .
+    sch:frequency 11 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Drug> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 14789 .
+    sch:frequency 14781 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Drug-Drug-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1380 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Enzyme> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 272 .
+    sch:frequency 271 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Enzyme-Relation> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 175 .
+    sch:frequency 174 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Experimental-properties> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Food-interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 236 .
+    sch:frequency 235 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Form> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 5 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Ghose-Filter> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 249 .
+    sch:frequency 248 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Group> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 194 .
@@ -116,7 +113,7 @@
     sch:frequency 259 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Half-life> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 234 .
+    sch:frequency 233 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Hydrophobicity> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 231 .
@@ -125,19 +122,19 @@
     sch:frequency 250 .
 
 <http://bio2rdf.org/drugbank_vocabulary:InChI> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 257 .
+    sch:frequency 256 .
 
 <http://bio2rdf.org/drugbank_vocabulary:InChIKey> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 239 .
+    sch:frequency 238 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Indication> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 252 .
+    sch:frequency 251 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Ingredient> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Isoelectric-Point> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 217 .
+    sch:frequency 216 .
 
 <http://bio2rdf.org/drugbank_vocabulary:LogP> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 263 .
@@ -149,7 +146,7 @@
     sch:frequency 252 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Manufacturer> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 255 .
+    sch:frequency 254 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Mechanism-of-action> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 253 .
@@ -158,52 +155,52 @@
     sch:frequency 243 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Mixture> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 255 .
+    sch:frequency 252 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Molecular-Formula> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 239 .
+    sch:frequency 238 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Molecular-Weight> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 247 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Monoisotopic-Weight> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 249 .
+    sch:frequency 248 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Name> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Number-of-Rings> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 254 .
+    sch:frequency 253 .
 
 <http://bio2rdf.org/drugbank_vocabulary:PKa> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 242 .
-
-<http://bio2rdf.org/drugbank_vocabulary:PKa-(strongest-acidic)> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 239 .
-
-<http://bio2rdf.org/drugbank_vocabulary:PKa-(strongest-basic)> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 241 .
 
+<http://bio2rdf.org/drugbank_vocabulary:PKa-(strongest-acidic)> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 238 .
+
+<http://bio2rdf.org/drugbank_vocabulary:PKa-(strongest-basic)> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 240 .
+
 <http://bio2rdf.org/drugbank_vocabulary:Patent> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 521 .
+    sch:frequency 519 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Pharmaceutical> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 286 .
+    sch:frequency 285 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Physiological-Charge> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 260 .
+    sch:frequency 259 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Polar-Surface-Area-(PSA)> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 248 .
+    sch:frequency 247 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Polarizability> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 242 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Protein-binding> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 261 .
+    sch:frequency 260 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Refractivity> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 269 .
+    sch:frequency 268 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Rotatable-Bond-Count> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 238 .
@@ -212,10 +209,10 @@
     sch:frequency 2 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Route-of-elimination> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 358 .
+    sch:frequency 357 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Rule-of-Five> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 259 .
+    sch:frequency 258 .
 
 <http://bio2rdf.org/drugbank_vocabulary:SMILES> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 291 .
@@ -233,40 +230,40 @@
     sch:frequency 258 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Target> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 18409 .
+    sch:frequency 18401 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Target-Relation> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 186 .
+    sch:frequency 185 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Toxicity> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 241 .
+    sch:frequency 240 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Traditional-IUPAC-Name> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 243 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Transporter> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 271 .
+    sch:frequency 270 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Transporter-Relation> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 191 .
+    sch:frequency 190 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Unit> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 205 .
+    sch:frequency 204 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Volume-of-distribution> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 254 .
+    sch:frequency 253 .
 
 <http://bio2rdf.org/drugbank_vocabulary:Water-Solubility> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 263 .
+    sch:frequency 262 .
 
 <http://bio2rdf.org/drugbank_vocabulary:absorption> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 157 .
+    sch:frequency 164 .
 
 <http://bio2rdf.org/drugbank_vocabulary:affected-organism> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 154 .
+    sch:frequency 148 .
 
 <http://bio2rdf.org/drugbank_vocabulary:brand> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 128 .
+    sch:frequency 131 .
 
 <http://bio2rdf.org/drugbank_vocabulary:calculated-properties> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 97 .
@@ -275,7 +272,7 @@
     sch:frequency 10 .
 
 <http://bio2rdf.org/drugbank_vocabulary:category> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 1058 .
+    sch:frequency 905 .
 
 <http://bio2rdf.org/drugbank_vocabulary:clearance> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 40 .
@@ -284,16 +281,16 @@
     sch:frequency 10 .
 
 <http://bio2rdf.org/drugbank_vocabulary:ddi-interactor-in> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 655 .
+    sch:frequency 583 .
 
 <http://bio2rdf.org/drugbank_vocabulary:dosage> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 602 .
+    sch:frequency 606 .
 
 <http://bio2rdf.org/drugbank_vocabulary:drug> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 18885 .
+    sch:frequency 18884 .
 
 <http://bio2rdf.org/drugbank_vocabulary:enzyme> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 246 .
+    sch:frequency 240 .
 
 <http://bio2rdf.org/drugbank_vocabulary:experimental-properties> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 33 .
@@ -308,37 +305,37 @@
     sch:frequency 3 .
 
 <http://bio2rdf.org/drugbank_vocabulary:half-life> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 189 .
+    sch:frequency 197 .
 
 <http://bio2rdf.org/drugbank_vocabulary:indication> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 30381 .
+    sch:frequency 30391 .
 
 <http://bio2rdf.org/drugbank_vocabulary:ingredient> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 15 .
+    sch:frequency 14 .
 
 <http://bio2rdf.org/drugbank_vocabulary:manufacturer> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 64 .
+    sch:frequency 68 .
 
 <http://bio2rdf.org/drugbank_vocabulary:mechanism-of-action> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 133 .
+    sch:frequency 141 .
 
 <http://bio2rdf.org/drugbank_vocabulary:mixture> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
 
 <http://bio2rdf.org/drugbank_vocabulary:patent> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 174 .
+    sch:frequency 176 .
 
 <http://bio2rdf.org/drugbank_vocabulary:product> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 55 .
+    sch:frequency 59 .
 
 <http://bio2rdf.org/drugbank_vocabulary:protein-binding> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 75 .
+    sch:frequency 83 .
 
 <http://bio2rdf.org/drugbank_vocabulary:route> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
 
 <http://bio2rdf.org/drugbank_vocabulary:route-of-elimination> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 158 .
+    sch:frequency 166 .
 
 <http://bio2rdf.org/drugbank_vocabulary:salt> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -347,22 +344,22 @@
     sch:frequency 71 .
 
 <http://bio2rdf.org/drugbank_vocabulary:synonym> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 29662 .
+    sch:frequency 29670 .
 
 <http://bio2rdf.org/drugbank_vocabulary:target> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 47415 .
+    sch:frequency 47324 .
 
 <http://bio2rdf.org/drugbank_vocabulary:toxicity> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 165 .
+    sch:frequency 172 .
 
 <http://bio2rdf.org/drugbank_vocabulary:transporter> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 112 .
 
 <http://bio2rdf.org/drugbank_vocabulary:volume-of-distribution> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 95 .
+    sch:frequency 103 .
 
 <http://bio2rdf.org/goa_vocabulary:GO-Annotation> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 290 .
+    sch:frequency 288 .
 
 <http://bio2rdf.org/goa_vocabulary:go-annotation> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 7 .
@@ -371,10 +368,10 @@
     sch:frequency 9 .
 
 <http://bio2rdf.org/hgnc_vocabulary:Approved-Gene-Symbol> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 76 .
+    sch:frequency 75 .
 
 <http://bio2rdf.org/hgnc_vocabulary:Gene-Symbol> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 158 .
+    sch:frequency 157 .
 
 <http://bio2rdf.org/hgnc_vocabulary:has-approved-symbol> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -386,10 +383,10 @@
     sch:frequency 3 .
 
 <http://bio2rdf.org/hgnc_vocabulary:status> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 755 .
+    sch:frequency 691 .
 
 <http://bio2rdf.org/homologene_vocabulary:Homologene-Group> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 76 .
+    sch:frequency 75 .
 
 <http://bio2rdf.org/irefindex_vocabulary:Homopolymeric-Complex> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 41 .
@@ -398,7 +395,7 @@
     sch:frequency 5316 .
 
 <http://bio2rdf.org/irefindex_vocabulary:Pairwise-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 10884 .
+    sch:frequency 10476 .
 
 <http://bio2rdf.org/irefindex_vocabulary:Taxon-Sequence-Identical-Group> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 15 .
@@ -413,25 +410,25 @@
     sch:frequency 40 .
 
 <http://bio2rdf.org/irefindex_vocabulary:interactor_a> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 42888 .
+    sch:frequency 26861 .
 
 <http://bio2rdf.org/irefindex_vocabulary:interactor_b> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 25311 .
 
 <http://bio2rdf.org/kegg_vocabulary:Compound> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 56 .
+    sch:frequency 55 .
 
 <http://bio2rdf.org/kegg_vocabulary:Disease> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://bio2rdf.org/kegg_vocabulary:Drug> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 207 .
+    sch:frequency 205 .
 
 <http://bio2rdf.org/kegg_vocabulary:Environ> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
 
 <http://bio2rdf.org/kegg_vocabulary:Enzyme> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 153 .
+    sch:frequency 154 .
 
 <http://bio2rdf.org/kegg_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 197 .
@@ -440,13 +437,13 @@
     sch:frequency 1 .
 
 <http://bio2rdf.org/kegg_vocabulary:Glycan> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 23 .
+    sch:frequency 22 .
 
 <http://bio2rdf.org/kegg_vocabulary:Ko> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 1 .
 
 <http://bio2rdf.org/kegg_vocabulary:Pathway> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 404 .
+    sch:frequency 385 .
 
 <http://bio2rdf.org/kegg_vocabulary:Reaction> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 116 .
@@ -467,40 +464,40 @@
     sch:frequency 3 .
 
 <http://bio2rdf.org/mgi_vocabulary:Allele> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 102 .
+    sch:frequency 101 .
 
 <http://bio2rdf.org/mgi_vocabulary:BAC/YAC-end> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 84 .
+    sch:frequency 83 .
 
 <http://bio2rdf.org/mgi_vocabulary:Complex/Cluster/Region> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 95 .
-
-<http://bio2rdf.org/mgi_vocabulary:Cytogenetic-Marker> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 84 .
-
-<http://bio2rdf.org/mgi_vocabulary:DNA-Segment> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 94 .
 
+<http://bio2rdf.org/mgi_vocabulary:Cytogenetic-Marker> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 83 .
+
+<http://bio2rdf.org/mgi_vocabulary:DNA-Segment> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 93 .
+
 <http://bio2rdf.org/mgi_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 102 .
+    sch:frequency 101 .
 
 <http://bio2rdf.org/mgi_vocabulary:Genotype> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 3509 .
+    sch:frequency 3508 .
 
 <http://bio2rdf.org/mgi_vocabulary:Marker> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 67 .
 
 <http://bio2rdf.org/mgi_vocabulary:Other-Genome-Feature> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 90 .
+    sch:frequency 89 .
 
 <http://bio2rdf.org/mgi_vocabulary:Pseudogene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 97 .
+    sch:frequency 96 .
 
 <http://bio2rdf.org/mgi_vocabulary:Strain> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 99 .
+    sch:frequency 98 .
 
 <http://bio2rdf.org/mgi_vocabulary:Transgene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 86 .
+    sch:frequency 85 .
 
 <http://bio2rdf.org/mgi_vocabulary:allele> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 3024 .
@@ -557,28 +554,28 @@
     sch:frequency 5 .
 
 <http://bio2rdf.org/omim_vocabulary:Allelic-Variant> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 197 .
+    sch:frequency 194 .
 
 <http://bio2rdf.org/omim_vocabulary:Characteristic> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 204 .
+    sch:frequency 201 .
 
 <http://bio2rdf.org/omim_vocabulary:Clinical-Synopsis> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 237 .
+    sch:frequency 234 .
 
 <http://bio2rdf.org/omim_vocabulary:Entity> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 163 .
+    sch:frequency 160 .
 
 <http://bio2rdf.org/omim_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 10547 .
+    sch:frequency 10544 .
 
 <http://bio2rdf.org/omim_vocabulary:Gene-phenotype> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 343 .
+    sch:frequency 336 .
 
 <http://bio2rdf.org/omim_vocabulary:Phenotype> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 11377 .
+    sch:frequency 11328 .
 
 <http://bio2rdf.org/omim_vocabulary:Predominantly-phenotypes> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 246 .
+    sch:frequency 242 .
 
 <http://bio2rdf.org/omim_vocabulary:characteristic-of> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 12 .
@@ -611,19 +608,19 @@
     sch:frequency 237 .
 
 <http://bio2rdf.org/pharmgkb_vocabulary:Drug> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 150 .
+    sch:frequency 148 .
 
 <http://bio2rdf.org/pharmgkb_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 60 .
 
 <http://bio2rdf.org/pharmgkb_vocabulary:disease> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 324 .
+    sch:frequency 329 .
 
 <http://bio2rdf.org/pharmgkb_vocabulary:disease-gene-Association> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 6 .
 
 <http://bio2rdf.org/pharmgkb_vocabulary:drug> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 2208 .
+    sch:frequency 2209 .
 
 <http://bio2rdf.org/pharmgkb_vocabulary:drug-gene-Association> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 4 .
@@ -650,7 +647,7 @@
     sch:frequency 3 .
 
 <http://bio2rdf.org/pharmgkb_vocabulary:variantlocation> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 38 .
+    sch:frequency 39 .
 
 <http://bio2rdf.org/pharmgkb_vocabulary:variantlocation-disease-Association> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 2 .
@@ -659,130 +656,130 @@
     sch:frequency 1 .
 
 <http://bio2rdf.org/sgd_vocabulary:AlanineCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 442 .
+    sch:frequency 441 .
 
 <http://bio2rdf.org/sgd_vocabulary:ArginineCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 445 .
-
-<http://bio2rdf.org/sgd_vocabulary:AromaticityScore> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 443 .
-
-<http://bio2rdf.org/sgd_vocabulary:AsparagineCount> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 444 .
 
+<http://bio2rdf.org/sgd_vocabulary:AromaticityScore> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 442 .
+
+<http://bio2rdf.org/sgd_vocabulary:AsparagineCount> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 443 .
+
 <http://bio2rdf.org/sgd_vocabulary:AspartateCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 445 .
+    sch:frequency 444 .
 
 <http://bio2rdf.org/sgd_vocabulary:Chromosome> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 491 .
+    sch:frequency 490 .
 
 <http://bio2rdf.org/sgd_vocabulary:CodonAdaptationIndex> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 319 .
 
 <http://bio2rdf.org/sgd_vocabulary:CodonBias> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 444 .
-
-<http://bio2rdf.org/sgd_vocabulary:Complex> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 443 .
 
+<http://bio2rdf.org/sgd_vocabulary:Complex> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 442 .
+
 <http://bio2rdf.org/sgd_vocabulary:CrickStrand> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 488 .
+    sch:frequency 487 .
 
 <http://bio2rdf.org/sgd_vocabulary:CysteinCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 444 .
+    sch:frequency 443 .
 
 <http://bio2rdf.org/sgd_vocabulary:Domain-Alignment> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 112 .
 
 <http://bio2rdf.org/sgd_vocabulary:Enzyme> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 454 .
+    sch:frequency 451 .
 
 <http://bio2rdf.org/sgd_vocabulary:FrequencyOfOptimalCodons> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 443 .
+    sch:frequency 442 .
 
 <http://bio2rdf.org/sgd_vocabulary:GRAVYScore> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 444 .
-
-<http://bio2rdf.org/sgd_vocabulary:GlutamateCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 444 .
-
-<http://bio2rdf.org/sgd_vocabulary:GlutamineCount> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 443 .
 
+<http://bio2rdf.org/sgd_vocabulary:GlutamateCount> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 443 .
+
+<http://bio2rdf.org/sgd_vocabulary:GlutamineCount> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 442 .
+
 <http://bio2rdf.org/sgd_vocabulary:GlycineCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 444 .
+    sch:frequency 443 .
 
 <http://bio2rdf.org/sgd_vocabulary:HistineCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 444 .
+    sch:frequency 443 .
 
 <http://bio2rdf.org/sgd_vocabulary:IsolectricPoint> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 448 .
+    sch:frequency 447 .
 
 <http://bio2rdf.org/sgd_vocabulary:IsoleucineCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 444 .
+    sch:frequency 443 .
 
 <http://bio2rdf.org/sgd_vocabulary:LeucineCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 444 .
+    sch:frequency 443 .
 
 <http://bio2rdf.org/sgd_vocabulary:Location> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 503 .
+    sch:frequency 502 .
 
 <http://bio2rdf.org/sgd_vocabulary:LysineCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 445 .
+    sch:frequency 444 .
 
 <http://bio2rdf.org/sgd_vocabulary:MethionineCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 442 .
+    sch:frequency 441 .
 
 <http://bio2rdf.org/sgd_vocabulary:MolecularWeight> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 319 .
 
 <http://bio2rdf.org/sgd_vocabulary:Pathway> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 447 .
+    sch:frequency 446 .
 
 <http://bio2rdf.org/sgd_vocabulary:Phenotype_Experiment> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 489 .
+    sch:frequency 488 .
 
 <http://bio2rdf.org/sgd_vocabulary:PhenylalanineCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 443 .
-
-<http://bio2rdf.org/sgd_vocabulary:ProlineCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 445 .
-
-<http://bio2rdf.org/sgd_vocabulary:Protein> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 642 .
-
-<http://bio2rdf.org/sgd_vocabulary:RNA> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 465 .
-
-<http://bio2rdf.org/sgd_vocabulary:Reaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 444 .
-
-<http://bio2rdf.org/sgd_vocabulary:Record> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 500 .
-
-<http://bio2rdf.org/sgd_vocabulary:SequenceLength> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 445 .
-
-<http://bio2rdf.org/sgd_vocabulary:SerineCount> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 442 .
 
+<http://bio2rdf.org/sgd_vocabulary:ProlineCount> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 444 .
+
+<http://bio2rdf.org/sgd_vocabulary:Protein> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 616 .
+
+<http://bio2rdf.org/sgd_vocabulary:RNA> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 464 .
+
+<http://bio2rdf.org/sgd_vocabulary:Reaction> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 443 .
+
+<http://bio2rdf.org/sgd_vocabulary:Record> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 499 .
+
+<http://bio2rdf.org/sgd_vocabulary:SequenceLength> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 444 .
+
+<http://bio2rdf.org/sgd_vocabulary:SerineCount> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 441 .
+
 <http://bio2rdf.org/sgd_vocabulary:SuperPathway> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 240 .
+    sch:frequency 237 .
 
 <http://bio2rdf.org/sgd_vocabulary:ThreonineCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 444 .
+    sch:frequency 443 .
 
 <http://bio2rdf.org/sgd_vocabulary:TryptophanCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 444 .
+    sch:frequency 443 .
 
 <http://bio2rdf.org/sgd_vocabulary:TyrosineCount> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 445 .
-
-<http://bio2rdf.org/sgd_vocabulary:ValineCount> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 444 .
 
+<http://bio2rdf.org/sgd_vocabulary:ValineCount> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 443 .
+
 <http://bio2rdf.org/sgd_vocabulary:chromosome> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 75 .
+    sch:frequency 48 .
 
 <http://bio2rdf.org/sgd_vocabulary:has-participant> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 36 .
@@ -797,118 +794,118 @@
     sch:frequency 7 .
 
 <http://bio2rdf.org/sgd_vocabulary:strand> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 66 .
+    sch:frequency 41 .
 
 <http://bio2rdf.org/taxonomy_vocabulary:Division> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 67 .
+    sch:frequency 66 .
 
 <http://bio2rdf.org/taxonomy_vocabulary:Embl-code> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 63 .
+    sch:frequency 62 .
 
 <http://bio2rdf.org/taxonomy_vocabulary:Genetic-Code> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 85 .
+    sch:frequency 84 .
 
 <http://bio2rdf.org/taxonomy_vocabulary:Rank> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 63 .
+    sch:frequency 62 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Asynthetic-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 56 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Change_of_expression_level-Regulatory-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 126 .
+    sch:frequency 125 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Change_of_localization-Regulatory-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
+    sch:frequency 124 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Complete_suppression-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 126 .
+    sch:frequency 125 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Complete_unilateral_suppression-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
+    sch:frequency 124 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Cosmid> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
+    sch:frequency 124 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Enhancement-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
+    sch:frequency 124 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Epistasis-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
+    sch:frequency 124 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Gene> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 144857 .
+    sch:frequency 144852 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Gene-GO-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 22483 .
+    sch:frequency 22482 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Gene-Phenotype-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 22479 .
+    sch:frequency 22478 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Gene-Variant> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 130 .
+    sch:frequency 129 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
+    sch:frequency 124 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Maximal_epistasis-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
+    sch:frequency 124 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Minimal_epistasis-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 56 .
 
 <http://bio2rdf.org/wormbase_vocabulary:Mutual_enhancement-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Mutual_suppression-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Negative-Gene-Phenotype-Association> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 137 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Negative_genetic-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 126 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Opposing_epistasis-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 126 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Oversuppression_enhancement-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Partial_suppression-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Partial_unilateral_suppression-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Phenotype_bias-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Physical-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 115 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Publication> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 123 .
-
-<http://bio2rdf.org/wormbase_vocabulary:RNAi> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 126 .
-
-<http://bio2rdf.org/wormbase_vocabulary:RNAi-Knockdown-Experiment> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 22352 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Regulatory-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 125 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Suppression-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 126 .
-
-<http://bio2rdf.org/wormbase_vocabulary:Synthetic-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 124 .
 
-<http://bio2rdf.org/wormbase_vocabulary:Unilateral_enhancement-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+<http://bio2rdf.org/wormbase_vocabulary:Mutual_suppression-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 124 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Negative-Gene-Phenotype-Association> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 136 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Negative_genetic-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 125 .
 
-<http://bio2rdf.org/wormbase_vocabulary:Unilateral_suppression-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+<http://bio2rdf.org/wormbase_vocabulary:Opposing_epistasis-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 125 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Oversuppression_enhancement-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 124 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Partial_suppression-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 124 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Partial_unilateral_suppression-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 124 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Phenotype_bias-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 124 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Physical-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 114 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Publication> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 122 .
+
+<http://bio2rdf.org/wormbase_vocabulary:RNAi> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 125 .
+
+<http://bio2rdf.org/wormbase_vocabulary:RNAi-Knockdown-Experiment> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 22351 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Regulatory-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 124 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Suppression-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 125 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Synthetic-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 123 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Unilateral_enhancement-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 124 .
+
+<http://bio2rdf.org/wormbase_vocabulary:Unilateral_suppression-Genetic-Interaction> a <https://www.wikidata.org/wiki/Q379825> ;
+    sch:frequency 124 .
 
 <http://bio2rdf.org/wormbase_vocabulary:associated-gene-variant> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 8 .
@@ -942,16 +939,4 @@
 
 <http://bio2rdf.org/wormbase_vocabulary:target-gene> a <https://www.wikidata.org/wiki/Q379825> ;
     sch:frequency 22222 .
-
-rdf:type a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 783992 .
-
-rdfs:subClassOf a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 38062 .
-
-owl:sameAs a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 17179 .
-
-owl:sourceIndividual a <https://www.wikidata.org/wiki/Q379825> ;
-    sch:frequency 4 .
 

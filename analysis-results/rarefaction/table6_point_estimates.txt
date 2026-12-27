@@ -1,8 +1,8 @@
 Dataset                     Sobs     N(occ.)     Chao1  E[S] @common n  Cov@common n
-Bio2RDF 2019 organic         113       1,220       141           113.0        20.89%
-Bio2RDF 2019 robotic         525     313,200       525            99.5        18.39%
-  observed coverage: organic 20.89%, robotic 97.04%
-  at equal effort (n=1,220 occurrences): robotic 99.5 vs. organic 113 elements (coverage 18.39% vs. 20.89%), ratio 0.8803
+Bio2RDF 2019 organic         114       1,202       142           114.0        21.07%
+Bio2RDF 2019 robotic         525     312,557       525            96.3        17.80%
+  observed coverage: organic 21.07%, robotic 97.04%
+  at equal effort (n=1,202 occurrences): robotic 96.3 vs. organic 114 elements (coverage 17.80% vs. 21.07%), ratio 0.8446
 
 Wikidata 2017 organic      4,038     165,921     6,049         4,038.0         3.87%
 Wikidata 2017 robotic     59,608  12,065,148   248,275         2,766.2         2.65%

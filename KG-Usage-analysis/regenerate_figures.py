@@ -14,10 +14,10 @@ OUT = "analysis-results/frequency-distribution"
 # (panel, file, duration_months, color, title)
 GREEN, RED, BLUE = "#27ae60", "#c0392b", "#2c63b8"
 PANELS = [
- ("A", "Bio2RDF log2013kg2024_combined_schema_elements.csv",            16.82, BLUE,  "Bio2RDF all 2013"),
- ("B", "Bio2RDF log2019kg2024_combined_schema_elements.csv",            29.96, BLUE,  "Bio2RDF all 2019"),
+ ("A", "Bio2RDF All log2013_kg2024_combined_schema_elements.csv",            16.82, BLUE,  "Bio2RDF all 2013"),
+ ("B", "Bio2RDF All log2019_kg2024_combined_schema_elements.csv",            29.96, BLUE,  "Bio2RDF all 2019"),
  ("C", "Bio2RDF robotic log2019_kg2024_combined_schema_elements.csv",   29.96, RED,   "Bio2RDF robotic 2019"),
- ("D", "Bio2RDF organic log2019KG2024_combined_schema_elements.csv",    29.96, GREEN, "Bio2RDF organic 2019"),
+ ("D", "Bio2RDF organic log2019_kg2024_combined_schema_elements.csv",    29.96, GREEN, "Bio2RDF organic 2019"),
  ("E", "Wikidata organic-full log2017_kg2017_combined_schema_elements.csv",            9.46, GREEN, "WD organic 2017 (KG2017)"),
  ("F", "Wikidata organic-full log2017_kg2018_combined_schema_elements.csv",            9.46, GREEN, "WD organic 2017 (KG2018)"),
  ("G", "Wikidata robotic-int1 log2017_kg2017_combined_schema_elements.csv",   0.92, RED,   "WD robotic 2017"),

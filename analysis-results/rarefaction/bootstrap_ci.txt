@@ -1,10 +1,10 @@
 numpy 2.2.1; R = 400; seed = 20260612
 
-[Bio2RDF 2019]  equal effort n = 1,220 occurrences (= organic total)
-  organic observed:       113 distinct (20.89% of TSE)
+[Bio2RDF 2019]  equal effort n = 1,202 occurrences (= organic total)
+  organic observed:       114 distinct (21.07% of TSE)
   robotic full log:       525 distinct (97.04%)
-  robotic subsampled:     median 99.0  95% interval [83.0, 116.0]  (18.30% [15.34, 21.45])
-  robotic/organic ratio:  median 0.8761  95% interval [0.7345, 1.0268]  -> interval includes 1
+  robotic subsampled:     median 96.0  95% interval [81.0, 111.0]  (17.74% [14.97, 20.52])
+  robotic/organic ratio:  median 0.8421  95% interval [0.7105, 0.9737]  -> interval below 1
 
 [Wikidata 2017]  equal effort n = 165,921 occurrences (= organic total)
   organic observed:       4,038 distinct (3.87% of TSE)

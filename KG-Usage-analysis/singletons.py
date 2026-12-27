@@ -20,7 +20,7 @@ DATASETS = [  # (label, file, TSE)
     ("Wikidata organic-int1 log2017_kg2017", "Wikidata organic-int1 log2017_kg2017", 104286),
     ("Wikidata organic-full log2017_kg2017", "Wikidata organic-full log2017_kg2017", 104286),
     ("Bio2RDF robotic log2019_kg2024", "Bio2RDF robotic log2019_kg2024", 541),
-    ("Bio2RDF organic log2019_kg2024", "Bio2RDF organic log2019KG2024", 541),
+    ("Bio2RDF organic log2019_kg2024", "Bio2RDF organic log2019_kg2024", 541),
 ]
 
 

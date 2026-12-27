@@ -37,7 +37,7 @@ RARE = os.path.join(ROOT, "analysis-results", "rarefaction")
 # (label, organic_csv, robotic_csv, total_schema_elements_TSE)
 PAIRS = [
     ("Bio2RDF 2019",
-     os.path.join(GEN, "Bio2RDF organic log2019KG2024_combined_schema_elements.csv"),
+     os.path.join(GEN, "Bio2RDF organic log2019_kg2024_combined_schema_elements.csv"),
      os.path.join(GEN, "Bio2RDF robotic log2019_kg2024_combined_schema_elements.csv"),
      541),     # 350 types + 191 predicates
     ("Wikidata 2017",

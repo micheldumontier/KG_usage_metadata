@@ -3,4 +3,4 @@ Wikidata robotic-int1 log2017_kg2017    59,608    39,909 (67.0%)    57.16%      
 Wikidata organic-int1 log2017_kg2017     4,038     1,534 (38.0%)     3.87%             2.40%
 Wikidata organic-full log2017_kg2017    13,576     4,213 (31.0%)    13.02%             8.98%
 Bio2RDF robotic log2019_kg2024             525         1 ( 0.2%)    97.04%            96.86%
-Bio2RDF organic log2019_kg2024             113        32 (28.3%)    20.89%            14.97%
+Bio2RDF organic log2019_kg2024             114        32 (28.1%)    21.07%            15.16%
