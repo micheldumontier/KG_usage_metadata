@@ -35,7 +35,7 @@ Figure numbers are those of the current `main.pdf`.
 | 4 | `rarefaction.png` | `KG-Usage-analysis/rarefaction_size_control.py` |
 | 5 | `wd_mismatch.png` | `KG-Usage-analysis/wd_mismatch.py` |
 | 6 | `frequency_distribution.png` | `KG-Usage-analysis/regenerate_figures.py` (writes `analysis-results/frequency-distribution/`) |
-| 7 | `image16.png` | hand-drawn (usage-metadata model) |
+| 7 | `usage_metadata_model.png` (was `image16.png`) | `generated-usage-metadata/draw_usage_metadata_model.py` (KG usage metadata model; follows `csv_to_rdf.py` and `ontology/kgumeta.ttl`) |
 | 8 | `utility_autocomplete.png` | `KG-Usage-analysis/wd_utility.py` |
 | 9 | `schema_usage_graph.png` (was `image21.png`) | `KG-Usage-analysis/schema_usage_graph.py` → `analysis-results/schema-usage-graph/` (also the interactive `index.html`) |
 
