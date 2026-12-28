@@ -33,11 +33,10 @@ Figure numbers are those of the current `main.pdf`.
 | 1 | `image14.png` | hand-drawn (workflow diagram) |
 | 2, 3 | `image9.png`, `image8.png` | hand-drawn Venn diagrams |
 | 4 | `rarefaction.png` | `KG-Usage-analysis/rarefaction_size_control.py` |
-| 5 | `wd_mismatch.png` | `KG-Usage-analysis/wd_mismatch.py` |
+| 5 | `wd_mismatch_2017.png` | `KG-Usage-analysis/wd_mismatch.py` |
 | 6 | `frequency_distribution.png` | `KG-Usage-analysis/regenerate_figures.py` (writes `analysis-results/frequency-distribution/`) |
 | 7 | `usage_metadata_model.png` (was `image16.png`) | `generated-usage-metadata/draw_usage_metadata_model.py` (KG usage metadata model; follows `csv_to_rdf.py` and `ontology/kgumeta.ttl`) |
-| 8 | `utility_autocomplete.png` | `KG-Usage-analysis/wd_utility.py` |
-| 9 | `schema_usage_graph.png` (was `image21.png`) | `KG-Usage-analysis/schema_usage_graph.py` → `analysis-results/schema-usage-graph/` (also the interactive `index.html`) |
+| 8 | `schema_usage_graph.png` (was `image21.png`) | `KG-Usage-analysis/schema_usage_graph.py` → `analysis-results/schema-usage-graph/` (also the interactive `index.html`) |
 
 The former top-10 frequent-types figure (`image7.png`) was replaced by Tables 15 and 16
 (see Section 3), which are readable at print size and report the counts directly.
@@ -79,7 +78,7 @@ LaTeX build. See `analysis-results/rarefaction/README.md`.
 | 2 (schema totals) | `KG-Schema-extractors/schema_gnrator_Bio2RDF.py` (raw extraction, saved in `generated-usage-metadata/bio2rdf-schema/raw/`) + `build_bio2rdf_canonical_schema.py` (canonical 350 types / 191 predicates), `wd_schema_extract.py` |
 | 3 (parsing / validity) | `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF, `--parser sparqljs`; outputs in `analysis-results/bio2rdf-preprocessing/`), `KG-Usage-analysis/wd_coverage.py` (Wikidata); parser agreement and Virtuoso features of the Bio2RDF 2019 log in the text after the table: `KG-Usage-analysis/bio2rdf_parser_checks.py` |
 | 4, 5 (used elements, coverage) | `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF), `KG-Usage-analysis/wd_coverage.py` (Wikidata); Bio2RDF cross-check in `KG-Usage-analysis/bio2rdf_recompute_conformant.py` |
-| 6 (rarefaction) | `KG-Usage-analysis/rarefaction_size_control.py` (table), `rarefaction_ci.py` (sampling interval); outputs in `analysis-results/rarefaction/` |
+| 6 (rarefaction) | `KG-Usage-analysis/rarefaction_size_control.py` (table), `rarefaction_ci.py` (sampling interval); query-based variant `rarefaction_queries.py` (inputs from `sparql_log_preprocess.py --dump-sets` and `wd_coverage.py organic2017|robotic2017 --dump-sets`); outputs in `analysis-results/rarefaction/` |
 | 7 (singletons), 13 (concentration) | `KG-Usage-analysis/concentration_metrics.py`, `bio2rdf_recompute_conformant.py` |
 | 8 (2013 log composition) | `KG-Usage-analysis/bio2rdf2013_log_compose.py` (needs the raw 2013–2015 server log) |
 | §sec:bio2013 text (2013 organic coverage; 2013 vs. 2019 organic at equal effort) | `KG-Usage-analysis/bio2rdf2013_organic_coverage.py`, `bio2rdf_organic_2013_vs_2019.py`; outputs in `analysis-results/bio2rdf-2013-organic/` |

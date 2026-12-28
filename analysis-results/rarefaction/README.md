@@ -32,3 +32,23 @@ Output:
 
 Note: the sampling interval depends on numpy's `Generator.choice` algorithm, which differs across
 numpy versions; the files here were produced with numpy 2.2.1.
+
+## Query-based variant
+
+Same comparison with the valid unique query as sampling unit: the robotic log is subsampled to the
+organic log's number of valid queries (all queries) or schema-bearing queries (queries with at least
+one schema element). Exact expected value and 400-subsample interval of the ratio.
+
+Run (on the server; the Wikidata robotic parse takes a few hours):
+```
+python Schema-coverage-method/sparql_log_preprocess.py --log <bio2rdf 2019 log> --schema generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv --agent organic --parser sparqljs --out out/bio2rdf2019_organic_rq --dump-sets out/bio2rdf2019_organic_querysets.tsv.gz
+(same with --agent robotic and robotic in the file names)
+python KG-Usage-analysis/wd_coverage.py organic2017 --dump-sets
+python KG-Usage-analysis/wd_coverage.py robotic2017 --dump-sets
+python KG-Usage-analysis/rarefaction_queries.py > analysis-results/rarefaction/rarefaction_queries.log
+```
+
+Input: the four `out/*_querysets.tsv.gz` files (per-query schema elements; not in git) and the
+released `*_combined_schema_elements.csv` files, against which the per-element counts are checked.
+
+Output: `rarefaction_queries.log` (pending: server runs 38–42).

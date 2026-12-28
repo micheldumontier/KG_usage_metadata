@@ -47,7 +47,10 @@ def parallel_extract(prepped, nw=14):
     return out  # NOTE order is round-robin-chunked; fine for tallying (we don't need counts alignment beyond per-query)
 
 def main():
-    src=sys.argv[1]
+    # optional: --dump-sets writes out/wd_<src>_querysets.tsv.gz (first schema year only): one line
+    # per valid query with >= 1 schema element, its elements tab-separated (wd:Q.../wdt:P...), last
+    # line '#valid<TAB>N'. Input of KG-Usage-analysis/rarefaction_queries.py.
+    src=sys.argv[1]; dump_sets="--dump-sets" in sys.argv[2:]
     files,filt,years=SRC[src]
     if callable(files): files=files()
     print(f"[{src}] logs:", ", ".join(os.path.basename(p) for p in files), flush=True)
@@ -72,14 +75,22 @@ def main():
         preds=set(open(f"generated-usage-metadata/wikidata-schema/preds_{year}.txt").read().split())
         TSE=len(types)+len(preds)
         type_occ={}; pred_occ={}
+        dump=gzip.open(f"out/wd_{src}_querysets.tsv.gz","wt",encoding="utf-8") if dump_sets and i==0 else None
         for r in results:
             if not r.get("v"): continue
+            qset=[]
             for iri in r["iris"]:
                 m=QID.search(iri)
-                if m and m.group(1) in types: type_occ[m.group(1)]=type_occ.get(m.group(1),0)+1
+                if m and m.group(1) in types:
+                    type_occ[m.group(1)]=type_occ.get(m.group(1),0)+1; qset.append(f"wd:{m.group(1)}")
             for p in r["preds"]:
                 m=PID.search(p)
-                if m and m.group(1) in preds: pred_occ[m.group(1)]=pred_occ.get(m.group(1),0)+1
+                if m and m.group(1) in preds:
+                    pred_occ[m.group(1)]=pred_occ.get(m.group(1),0)+1; qset.append(f"wdt:{m.group(1)}")
+            if dump and qset: dump.write("\t".join(sorted(set(qset)))+"\n")
+        if dump:
+            dump.write(f"#valid\t{valid}\n"); dump.close()
+            print(f"[{tag}] wrote out/wd_{src}_querysets.tsv.gz",flush=True)
         USE=len(type_occ)+len(pred_occ)
         with open(f"out/wd_{tag}_used.csv","w",newline='') as f:
             w=csv.writer(f); w.writerow(["element","count"])

@@ -46,7 +46,7 @@ Outputs (per run):
   <out>_summary.json               record/unique/valid/coverage stats; schema_bearing_queries =
                                    valid unique queries with >= 1 used schema element
 """
-import argparse, csv, json, os, re, sys, urllib.parse
+import argparse, csv, gzip, json, os, re, sys, urllib.parse
 from collections import Counter
 from multiprocessing import Pool
 
@@ -362,6 +362,10 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--procs", type=int, default=max(1, os.cpu_count() - 2))
     ap.add_argument("--limit", type=int, default=0, help="cap unique queries (debug)")
+    ap.add_argument("--dump-sets", default="",
+                    help="optional .tsv.gz: one line per valid schema-bearing unique query with its "
+                         "schema elements (tab-separated), last line '#valid<TAB>N'; input of "
+                         "KG-Usage-analysis/rarefaction_queries.py")
     args = ap.parse_args()
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
 
@@ -387,6 +391,7 @@ def main():
 
     skipped = 0
     schema_q = 0                                   # valid queries with >= 1 schema element
+    dump = gzip.open(args.dump_sets, "wt", encoding="utf-8") if args.dump_sets else None
     for ok, iris, preds, uses_path, _c in results:
         if ok is None:                                 # pyoxigraph: SERVICE, not assessed
             skipped += 1; continue
@@ -395,9 +400,13 @@ def main():
         valid += 1
         if uses_path: path_q += 1
         ts, ps = iris & classes, preds & predicates
-        if ts or ps: schema_q += 1
+        if ts or ps:
+            schema_q += 1
+            if dump: dump.write("\t".join(sorted(ts | ps)) + "\n")
         for t in ts: type_occ[t] += 1
         for p in ps: pred_occ[p] += 1
+    if dump:
+        dump.write(f"#valid\t{valid}\n"); dump.close()
     if args.parser == "pyoxigraph":
         print("      NOTE: pyoxigraph is validation-only; USE/coverage not extracted.", flush=True)
 
