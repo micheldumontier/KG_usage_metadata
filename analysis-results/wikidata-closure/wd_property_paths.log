@@ -1,0 +1,7 @@
+nohup: ignoring input
+Wikidata organic-int1 log2017: unique 88,514, valid 88,491
+  any property path : 18,705 (21.1% of valid)
+  * or + path       : 14,696 (16.6% of valid)
+Wikidata organic-int7 log2018: unique 185,478, valid 185,443
+  any property path : 25,351 (13.7% of valid)
+  * or + path       : 21,064 (11.4% of valid)

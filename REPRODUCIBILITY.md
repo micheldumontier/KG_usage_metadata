@@ -22,7 +22,7 @@ including the inputs that script does not yet cover.
 | `wdqs_examples/` | small | WDQS example set, revision 509986548 — <https://www.wikidata.org/w/index.php?title=Wikidata:SPARQL_query_service/queries/examples&oldid=509986548>. See `generated-usage-metadata/wdqs-examples/README.md`. |
 | Bio2RDF 2024 schema | — | Queried live from <https://bio2rdf.org/sparql>. Because a live endpoint drifts, the extracted schema is frozen in `generated-usage-metadata/bio2rdf-schema/` and *that*, not the endpoint, is the reproducible reference. |
 | Bio2RDF Release 2 / 3 schemas | small | Recovered from Bio2RDF's published per-dataset statistics files; frozen in `generated-usage-metadata/bio2rdf-schema-release{2,3}/`. |
-| `wd_closure_anchor_queries.tsv`, `wd_closure_bound_summary.txt` | small | Outputs of `KG-Usage-analysis/wd_closure_queries.py`, from the 2017 Wikidata dump (P279 edges) and the interval-1 2017 organic log. See `analysis-results/wikidata-closure/README.md`. |
+| `wd_closure_anchor_queries.tsv`, `wd_closure_bound_summary.txt`, `wd_property_paths.log` | small | Outputs of `KG-Usage-analysis/wd_closure_queries.py` and `wd_property_paths.py` (property-path shares, intervals 1 and 7), from the 2017 Wikidata dump (P279 edges) and the interval-1 2017 organic log. See `analysis-results/wikidata-closure/README.md`. |
 
 ## 2. Which script produced which figure
 
@@ -77,7 +77,7 @@ LaTeX build. See `analysis-results/rarefaction/README.md`.
 | Table | Produced by |
 |---|---|
 | 2 (schema totals) | `KG-Schema-extractors/schema_gnrator_Bio2RDF.py` (raw extraction, saved in `generated-usage-metadata/bio2rdf-schema/raw/`) + `build_bio2rdf_canonical_schema.py` (canonical 350 types / 191 predicates), `wd_schema_extract.py` |
-| 3 (parsing / validity) | `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF, `--parser sparqljs`; outputs in `analysis-results/bio2rdf-preprocessing/`), `KG-Usage-analysis/wd_coverage.py` (Wikidata) |
+| 3 (parsing / validity) | `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF, `--parser sparqljs`; outputs in `analysis-results/bio2rdf-preprocessing/`), `KG-Usage-analysis/wd_coverage.py` (Wikidata); parser agreement and Virtuoso features of the Bio2RDF 2019 log in the text after the table: `KG-Usage-analysis/bio2rdf_parser_checks.py` |
 | 4, 5 (used elements, coverage) | `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF), `KG-Usage-analysis/wd_coverage.py` (Wikidata); Bio2RDF cross-check in `KG-Usage-analysis/bio2rdf_recompute_conformant.py` |
 | 6 (rarefaction) | `KG-Usage-analysis/rarefaction_size_control.py` (table), `rarefaction_ci.py` (sampling interval); outputs in `analysis-results/rarefaction/` |
 | 7 (singletons), 13 (concentration) | `KG-Usage-analysis/concentration_metrics.py`, `bio2rdf_recompute_conformant.py` |
