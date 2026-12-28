@@ -1,0 +1,12 @@
+[Bio2RDF 2019] organic: 114 elements, released 114, equal counts 114
+[Bio2RDF 2019] robotic: 525 elements, released 525, equal counts 525
+[Bio2RDF 2019] organic: 8,140 valid, 764 schema-bearing (9.4%), 114 elements (21.07%)
+[Bio2RDF 2019] robotic: 1,033,078 valid, 213,118 schema-bearing (20.6%), 525 elements
+  all queries     m=8,140 of N=1,033,078: robotic expected 161.4 (29.83%) vs organic 114 (21.07%); ratio expected 1.42, Monte Carlo median 1.41 [1.24, 1.59]
+  schema-bearing  m=764 of N=213,118: robotic expected 91.4 (16.89%) vs organic 114 (21.07%); ratio expected 0.80, Monte Carlo median 0.80 [0.66, 0.95]
+[Wikidata int1 2017] organic: 4038 elements, released 4038, equal counts 4038
+[Wikidata int1 2017] robotic: 59608 elements, released 59608, equal counts 59608
+[Wikidata int1 2017] organic: 88,491 valid, 60,523 schema-bearing (68.4%), 4038 elements (3.87%)
+[Wikidata int1 2017] robotic: 8,234,069 valid, 2,643,961 schema-bearing (32.1%), 59608 elements
+  all queries     m=88,491 of N=8,234,069: robotic expected 2273.2 (2.18%) vs organic 4038 (3.87%); ratio expected 0.56, Monte Carlo median 0.56 [0.54, 0.58]
+  schema-bearing  m=60,523 of N=2,643,961: robotic expected 4168.9 (4.00%) vs organic 4038 (3.87%); ratio expected 1.03, Monte Carlo median 1.03 [1.01, 1.06]

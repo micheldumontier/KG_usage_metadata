@@ -1,4 +1,4 @@
-# Schema coverage at equal sampling effort (Table 6, Figure 4)
+# Schema coverage at equal sampling effort (`tab:rarefaction`, `tab:rarefactionqueries`, Figure 4)
 
 Purpose: compares organic and robotic schema coverage at equal sampling effort. Each reference to
 a schema element in a unique query is one occurrence. The robotic log is rarefied (Hurlbert 1971)
@@ -49,6 +49,9 @@ python KG-Usage-analysis/rarefaction_queries.py > analysis-results/rarefaction/r
 ```
 
 Input: the four `out/*_querysets.tsv.gz` files (per-query schema elements; not in git) and the
-released `*_combined_schema_elements.csv` files, against which the per-element counts are checked.
+current `generated-usage-metadata/*_combined_schema_elements.csv` files of the four logs, against which
+the per-element query counts are checked (the "equal counts" lines in the log).
 
-Output: `rarefaction_queries.log` (pending: server runs 38–42).
+Output: `rarefaction_queries.log`: schema-bearing shares, expected robotic elements and the
+robotic-to-organic ratio (exact expectation and median with 95% interval of 400 subsamples), for all
+valid queries and for schema-bearing queries (`tab:rarefactionqueries`).
