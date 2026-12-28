@@ -47,3 +47,13 @@ organic queries; 7 and 0 of 1,038,488 robotic) and the validity agreement of spa
 pyoxigraph (99.0–99.9% per pair; pyoxigraph cannot assess queries with `SERVICE`, left out of its pairs).
 The `LIKE` count is not used: the pattern also matches the English word "like" in spam entries.
 Needs rdflib with pyparsing >= 3.1.
+
+Also: `check_organic_sources.py` / `check_organic_sources.log` — who sends the organic queries of the
+2019 log (composition paragraph of `sec:bio2rdfresults`; diagnostic only, no query is reclassified).
+For the 764 schema-bearing and the 7,376 schema-less valid organic queries: user agents, entries per
+query, bursts (entries per agent and minute), and abstract query patterns. Schema-bearing: 120 agents,
+73% sent once; 224 queries follow three patterns of an application comparing pairs of classes, which
+use 10 schema elements, only one (`clinicaltrials_vocabulary:Event-Count`) not used by other organic
+queries (coverage without them 113/541 = 20.9%). The end of the log holds the follow-up on the CSV
+`out/bio2rdf2019_organic_schema_bearing_sources.csv` (one row per schema-bearing query; not in git).
+Run: `python3 analysis-results/bio2rdf-preprocessing/check_organic_sources.py <2019 log>`.

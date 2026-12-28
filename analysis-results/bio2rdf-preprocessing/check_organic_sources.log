@@ -1,0 +1,71 @@
+organic log entries 56,736, unique queries 12,579
+sample timestamps: ['2020-03-11T13:48:04.625Z', '2020-12-21T10:24:04.793Z', '2020-03-05T08:51:25.878Z']
+domains (all organic entries): [('bio2rdf.org', 51509), ('drugbank.bio2rdf.org', 1401), ('dbsnp.bio2rdf.org', 996), ('pubmed.bio2rdf.org', 586), ('affymetrix.bio2rdf.org', 321)]
+valid 8,140: schema-bearing 764, schema-less 7,376
+
+=== schema-bearing: 764 unique queries, 1,697 log entries
+  distinct user agents 120; queries sent by more than one agent 53 (6.9%)
+  top  1 agents: 20.8% of unique queries, 22.4% of log entries
+  top  5 agents: 50.4% of unique queries, 45.3% of log entries
+  top 10 agents: 71.1% of unique queries, 60.3% of log entries
+  top 10 agents by unique queries (queries, entries):
+       159     164  Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1 Safari/605.1.15
+        70     380  Mozilla/5.0 (X11; Ubuntu; Linux i686; rv:66.0) Gecko/20100101 Firefox/66.0
+        58      78  Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Safari/605.1.15
+        50      60  Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:82.0) Gecko/20100101 Firefox/82.0
+        48      68  Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/78.0.3904.87 Safari/537.36
+        42      49  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/87.0.4280.88 Safari/537.36
+        39      79  Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:65.0) Gecko/20100101 Firefox/65.0
+        35      40  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.130 Safari/537.36
+        25      43  Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3770.100 Safari/537.36
+        17      28  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36
+  entries per unique query: median 1, max 104; sent once 560 (73.3%); top 10 queries 19.1% of entries
+  distinct days 167; entries in an agent-minute with >= 10 entries 677 (39.9%); max entries by one agent in one minute 158; unparsed timestamps 0
+  distinct abstract patterns 346; top 10 patterns 36.8% of unique queries
+    #1    121  select (count(?v0) as ?v1) ?v2 where { ?v0 a <i> . ?v3 a <i> . ?v0 ?v2 ?v3 . } group by ?v2 order by desc(?v1) limit n offset n
+    #2     90  select (count(?v0) as ?v1) where { ?v0 a <i>. ?v0 a <i>. }
+    #3     13  select (count(?v0) as ?v1) ?v2 where { ?v0 a <i> . ?v0 ?v2 ?v3 . filter (datatype(?v3) = <i>) } group by ?v2 order by desc(?v1) limit n offset n
+    #4      9  select distinct ?v0 { ?v1 ?v2 ?v3 . ?v1 <i> ?v4 . ?v4 <i> "l" . filter (?v3 = <i>) ?v1 <i> ?v5 . ?v5 <i> ?v6 . ?v6 <i>|<i>|<i> ?v0 . } limit n
+    #5      9  select (sample (?v0) as ?v1) where { <i> <i> ?v0. filter (langmatches(lang(?v0), "l")) }
+
+=== schema-less: 7,376 unique queries, 33,693 log entries
+  distinct user agents 767; queries sent by more than one agent 442 (6.0%)
+  top  1 agents: 34.5% of unique queries, 43.3% of log entries
+  top  5 agents: 43.7% of unique queries, 67.7% of log entries
+  top 10 agents: 50.5% of unique queries, 73.1% of log entries
+  top 10 agents by unique queries (queries, entries):
+     2,546  14,580  Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:79.0) Gecko/20100101 Firefox/79.0
+       235     361  Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3770.142 Safari/537.36
+       171     341  Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/78.0.3904.108 Safari/537.36
+       143     233  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/87.0.4280.88 Safari/537.36
+       126     576  Mozilla/5.0 (X11; Ubuntu; Linux i686; rv:66.0) Gecko/20100101 Firefox/66.0
+       125     172  Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/72.0.3626.121 Safari/537.36
+       116     555  Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:65.0) Gecko/20100101 Firefox/65.0
+       102     175  Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.111 Safari/537.36
+        82     105  Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/12.0.2 Safari/605.1.15
+        80     165  Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.198 Safari/537.36
+  entries per unique query: median 2, max 2,337; sent once 3,562 (48.3%); top 10 queries 27.5% of entries
+  distinct days 761; entries in an agent-minute with >= 10 entries 18,141 (53.8%); max entries by one agent in one minute 1,099; unparsed timestamps 0
+  distinct abstract patterns 1,137; top 10 patterns 72.7% of unique queries
+    #1  2,546  select distinct ?v0 where {<i> a ?v0.}
+    #2  2,478  select distinct * where {?v0 ?v1 <i> }
+    #3     88  select (count(?v0) as ?v1) where { ?v0 a <i>. ?v0 a <i>. }
+    #4     73  select distinct ?v0 ?v1 ?v2 ?v3 where { { select * { graph ?v3 { <i> ?v1 ?v2 . } } limit n } union { select * { graph ?v3 { ?v0 ?v1 <i> . } } limit n } union { select * { graph ?v3 { ?v0 <i> ?v2 . } }
+    #5     55  select (count(?v0) as ?v1) ?v2 where { ?v0 a <i> . ?v3 a <i> . ?v0 ?v2 ?v3 . } group by ?v2 order by desc(?v1) limit n offset n
+
+wrote out/bio2rdf2019_organic_schema_bearing_sources.csv
+
+=== follow-up on out/bio2rdf2019_organic_schema_bearing_sources.csv (pattern ids as above)
+== pattern 1: 121 queries, 265 entries
+  agents: Safari 13.1 / macOS 10.14.6 88, Firefox 66 / Ubuntu i686 19, both 8
+  dates: 2019-03-23 to 2020-04-22 | distinct days: 3
+  example: SELECT (count(?originInstance) as ?count) ?prop WHERE { ?originInstance a <> . ?targetInstance a <http://bio2rdf.org/pharmgkb_vocabulary:Variation> . ?originInstance ?prop ?targetInstance . } GROUP BY ...
+== pattern 2: 90 queries, 388 entries
+  agents: Safari 13.1 / macOS 10.14.6 42, Firefox 66 / Ubuntu i686 (with another agent) 18, Firefox 66 / Ubuntu i686 17
+  dates: 2019-03-23 to 2020-04-22 | distinct days: 4
+  example: SELECT (count(?commonInstance) AS ?commonInstanceCount) WHERE { ?commonInstance a <>. ?commonInstance a <http://bio2rdf.org/pharmgkb_vocabulary:Variation>. }
+== patterns 1-3 (class-pair application) vs. the other schema-bearing queries
+tool queries 224, other 540
+elements: all 114, tool 10, other 113, only in tool queries 1
+only in tool queries: ['http://bio2rdf.org/clinicaltrials_vocabulary:Event-Count']
+agents of the other schema-bearing queries: 120
