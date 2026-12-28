@@ -1,0 +1,11 @@
+# python KG-Usage-analysis/bio2rdf_coverage_vs_schema.py <organic_2013_queries.txt> <types> <preds> <label>
+# whole 2013-2015 organic log (no release split: the extracted queries have no timestamps)
+[kg2024] occ=115,420 unique=61,628 valid=30,978  |schema TSE|=541 (350T+191P)
+  referenced vocab IRIs=1,689; in this schema=295 (17.5%)
+  COVERAGE: used 289/541 = 53.4%  (types 167/350, preds 122/191)
+[R2] occ=115,420 unique=61,628 valid=30,978  |schema TSE|=782 (157T+628P)
+  referenced vocab IRIs=1,689; in this schema=500 (29.6%)
+  COVERAGE: used 497/782 = 63.6%  (types 94/157, preds 403/628)
+[R3] occ=115,420 unique=61,628 valid=30,978  |schema TSE|=2095 (351T+1744P)
+  referenced vocab IRIs=1,689; in this schema=879 (52.0%)
+  COVERAGE: used 871/2095 = 41.6%  (types 187/351, preds 684/1744)

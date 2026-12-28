@@ -25,3 +25,10 @@ Output:
   failed queries by category (Virtuoso `define` pragma, other syntax errors, non-SPARQL text),
   coverage.
 - `rarefaction_2013_vs_2019.txt` — equal-effort comparison.
+
+Also: `coverage_vs_releases.log` — the whole 2013–2015 organic log against the 2024 schema, Release 2
+and Release 3 (proposed new `tab:releases`; the old period split needs timestamps, which the extracted
+queries do not have). Run, with the decompressed queries and one types/predicates file per schema
+(2024: the `type`/`predicate` rows of `schema_elements_26subgraphs.csv`; releases:
+`generated-usage-metadata/bio2rdf-schema-release{2,3}/r{2,3}_{types,predicates}.txt`):
+`python KG-Usage-analysis/bio2rdf_coverage_vs_schema.py organic_2013_queries.txt <types> <preds> <label>`.
