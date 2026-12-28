@@ -25,5 +25,10 @@ Output:
   distinct elements, because three IRIs are both a type and a predicate
 - `../bio2rdf-schema-release3/r3_types.txt` (351), `r3_predicates.txt` (1,744): Release 3, 30
   datasets with vocabulary; 2,095 elements
+- `../bio2rdf-schema-release3/r3_predicates_linking_types.txt` (173): Release 3 predicates that link
+  two Release 3 types (VoID class-predicate-class link sets), the rule of the 2024 schema. With
+  `r3_types.txt` it is the Release 3 schema built like the 2024 schema (524 elements), used for the
+  coverage of the Release 3-period queries. Release 2 lists too few class-predicate-class patterns
+  for this rule.
 
-Both pairs of files are reproduced byte for byte by the commands above.
+The type and predicate lists of both releases are reproduced byte for byte by the commands above.
