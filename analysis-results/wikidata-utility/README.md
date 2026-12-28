@@ -8,7 +8,7 @@ Run: `python3 KG-Usage-analysis/wd_utility_ranking.py` (types),
 `python3 KG-Usage-analysis/wd_utility_predicates.py` (predicates),
 `python3 KG-Usage-analysis/wd_utility_ci.py` (bootstrap CIs, 2,000 query-level resamples)
 
-Input: TRAIN = Wikidata organic-int1-int3 log2017 (2017-06-12 to 2017-09-03), TEST = Wikidata organic-int7
+Input: TRAIN = Wikidata organic-int1-int2-int3 log2017 (2017-06-12 to 2017-09-03), TEST = Wikidata organic-int7
 log2018 (2018-02-26 to 2018-03-25), from `data/logs/wikidata/`, `generated-usage-metadata/wikidata-schema/`,
 `generated-usage-metadata/wikidata-supply/`
 
