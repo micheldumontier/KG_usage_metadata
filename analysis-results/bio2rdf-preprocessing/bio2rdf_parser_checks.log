@@ -1,0 +1,19 @@
+nohup: ignoring input
+
+== organic: 12,579 unique queries
+  bif:contains : 97 (0.77% of unique)
+  OPTION(...)  : 31 (0.25% of unique)
+  LIKE         : 1,092 (8.68% of unique)
+  valid: sparqljs 8,140, rdflib 8,043, pyoxigraph 7,889 (not assessed, SERVICE: 439)
+  agreement sparqljs-rdflib     : 12,450 of 12,579 (98.97%)
+  agreement sparqljs-pyoxigraph : 12,065 of 12,140 (99.38%)
+  agreement rdflib-pyoxigraph   : 12,039 of 12,140 (99.17%)
+
+== robotic: 1,038,488 unique queries
+  bif:contains : 7 (0.00% of unique)
+  OPTION(...)  : 0 (0.00% of unique)
+  LIKE         : 47 (0.00% of unique)
+  valid: sparqljs 1,033,078, rdflib 1,031,801, pyoxigraph 1,017,831 (not assessed, SERVICE: 10,229)
+  agreement sparqljs-rdflib     : 1,037,193 of 1,038,488 (99.88%)
+  agreement sparqljs-pyoxigraph : 1,023,219 of 1,028,259 (99.51%)
+  agreement rdflib-pyoxigraph   : 1,023,865 of 1,028,259 (99.57%)

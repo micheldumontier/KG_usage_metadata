@@ -40,3 +40,10 @@ Also: `check_organic_invalid.py` / `check_organic_invalid.log` — why unique or
 SPARQL (mostly blog-comment spam), one is the string `/sparql` (30 entries), the rest are SPARQL
 queries with syntax errors. Categories use the first word of the text, so counts are approximate.
 Run: `python3 analysis-results/bio2rdf-preprocessing/check_organic_invalid.py <2019 log>`.
+
+Also: `bio2rdf_parser_checks.log` — output of `python KG-Usage-analysis/bio2rdf_parser_checks.py <2019 log> 14`
+(§4.3, text after `tab:2`): Virtuoso-specific features (`bif:contains` 97 + `OPTION(` 31 of 12,579 unique
+organic queries; 7 and 0 of 1,038,488 robotic) and the validity agreement of sparqljs, RDFLib and
+pyoxigraph (99.0–99.9% per pair; pyoxigraph cannot assess queries with `SERVICE`, left out of its pairs).
+The `LIKE` count is not used: the pattern also matches the English word "like" in spam entries.
+Needs rdflib with pyparsing >= 3.1.
