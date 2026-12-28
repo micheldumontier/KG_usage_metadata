@@ -1,0 +1,14 @@
+nohup: ignoring input
+organic: 3,880,939 records, 12,579 unique queries; parsing...
+valid unique queries: 8,140 (failed 4,439)
+used types: 59 of 350
+class position at least once: 52 (88.1%)
+value position only: 7 (11.9%)
+  value-only: http://bio2rdf.org/drugbank_vocabulary:Polarizability  (3 queries)
+  value-only: http://bio2rdf.org/pharmgkb_vocabulary:gene-drug-Association  (2 queries)
+  value-only: http://bio2rdf.org/drugbank_vocabulary:Affected-organism  (1 queries)
+  value-only: http://bio2rdf.org/clinicaltrials_vocabulary:Biological  (1 queries)
+  value-only: http://bio2rdf.org/wormbase_vocabulary:RNAi  (1 queries)
+  value-only: http://bio2rdf.org/clinicaltrials_vocabulary:Clinical-Arm  (1 queries)
+  value-only: http://bio2rdf.org/homologene_vocabulary:Homologene-Group  (1 queries)
+wrote out/bio2rdf_classpos_organic2019_used.csv

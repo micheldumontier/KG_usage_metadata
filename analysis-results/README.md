@@ -15,6 +15,7 @@ its own README with the script(s) to run, inputs, and outputs.
 - `usage-patterns/` — Tables 14–16 (statistical tests, top-10 frequent types) and the top-50 overlaps
 - `wikidata-mismatch/` — class size vs. class usage figure (`fig:mismatch`)
 - `wikidata-domains/` — instances and class usage per domain (`tab:domains`)
+- `bio2rdf-classvalue/` — Bio2RDF organic log2019: class position vs. value position of used types (`tab:generality`)
 - `dbpedia-schema/` — DBpedia class position vs. value position (`tab:generality`) and class size vs. class usage
 - `wikidata-closure/` — explicit vs. P279-closure class usage (`sec:Explicit_result`)
 - `wikidata-utility/` — Tables 18–20 (utility ranking) and the bootstrap confidence intervals

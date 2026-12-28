@@ -1,4 +1,4 @@
-// DBpedia class/value worker. NDJSON in -> {"v":,"cls":[type-object IRIs],
+// DBpedia (and Bio2RDF) class/value worker. Base IRI from env BASEIRI (default DBpedia). NDJSON in -> {"v":,"cls":[type-object IRIs],
 //   "ents":[all subject/object IRIs],"preds":[predicate IRIs]}.
 // Type-properties for DBpedia: rdf:type and rdfs:subClassOf.
 // Class-position also includes the SUBJECT of rdfs:subClassOf (review round 4,
@@ -7,7 +7,7 @@
 // rdf:type's subject is deliberately NOT included here -- only subClassOf.
 const readline = require('readline');
 const { Parser } = require('sparqljs');
-const parser = new Parser({ baseIRI: 'http://dbpedia.org/' });
+const parser = new Parser({ baseIRI: process.env.BASEIRI || 'http://dbpedia.org/' });
 const TYPEPROPS = new Set([
   'http://www.w3.org/1999/02/22-rdf-syntax-ns#type',
   'http://www.w3.org/2000/01/rdf-schema#subClassOf',

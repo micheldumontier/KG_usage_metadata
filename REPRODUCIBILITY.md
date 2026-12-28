@@ -44,7 +44,7 @@ The former top-10 frequent-types figure (`image7.png`) was replaced by Tables 15
 
 Figure 6 normalizes each element's count by its log's duration in months, with one month =
 30.44 days and both end dates counted: 16.82 (Bio2RDF 2013), 29.96 (Bio2RDF 2019),
-9.46 (Wikidata organic-full) and 0.92 (each 28-day Wikidata interval).
+6.44 (Wikidata organic-full: seven 28-day intervals = 196 days of logged time; the intervals are not contiguous) and 0.92 (each 28-day Wikidata interval).
 
 The old Figure 6 (`image24.png`, the Bio2RDF 2013-vs-2019 pairwise-subgraph heatmap
 from `KG-Usage-analysis/Bio2RDF-federated-querying/`) was removed along with the
@@ -86,7 +86,7 @@ LaTeX build. See `analysis-results/rarefaction/README.md`.
 | 9 (Release-2/3 schema-version robustness) | `KG-Schema-extractors/bio2rdf_release_schema.py`, `KG-Usage-analysis/bio2rdf_split_organic_by_release.py`, `bio2rdf_coverage_vs_schema.py` |
 | 10 (class vs value) | `KG-Usage-analysis/wd_classvalue.py` |
 | 11 (domains) | `KG-Usage-analysis/wd_classvalue.py organic_int1` / `robotic2017` (class-position usage), `wd_domains.py`, `wd_domains_sensitivity.py`; outputs and README in `analysis-results/wikidata-domains/` |
-| 12 (generality / DBpedia) | `KG-Usage-analysis/dbpedia_analysis.py` |
+| 12 (generality / DBpedia) | `KG-Usage-analysis/dbpedia_analysis.py` (DBpedia row); `KG-Usage-analysis/bio2rdf_classvalue.py` (Bio2RDF row, `analysis-results/bio2rdf-classvalue/`) |
 | 14 (Wilcoxon / Spearman tests) | `KG-Usage-analysis/stat_tests.py` |
 | 15, 16 (top-10 frequent types); top-50 overlaps in §4.8.3 | `KG-Usage-analysis/top_types_tables.py` |
 | 17 (temporal windows) | `KG-Usage-analysis/wd_temporal.py`; outputs in `analysis-results/wikidata-temporal/` |
