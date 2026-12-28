@@ -16,5 +16,5 @@ worker `Schema-coverage-method/sparqljs-worker/classvalue_worker_dbo.js` (deploy
 Output:
 - `bio2rdf_classvalue.log`: 12,579 unique / 8,140 valid queries; 59 used types, 52 (88.1%) in class
   position, 7 (11.9%) only in value position.
-- `bio2rdf_classpos_organic2019_used.csv` (written to `out/`; per type: unique queries referencing it,
+- `bio2rdf_classpos_organic2019_used.csv` (copied from `out/`; per type: unique queries referencing it,
   unique queries using it in class position).
