@@ -31,8 +31,8 @@ import csv, json, os
 G = "generated-usage-metadata"
 DATA = "https://w3id.org/kgumeta/data/"
 SRC = DATA + "sources#"
-REPO = "https://github.com/MaastrichtU-IDS/KG_usage_metadata"
-RAW = "https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/"
+REPO = "https://github.com/MaastrichtU-IDS/KGUmeta"
+RAW = "https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/"
 WD_ENT, WD_PROP = "http://www.wikidata.org/entity/", "http://www.wikidata.org/prop/direct/"
 WDQS_LOGS = "https://iccl.inf.tu-dresden.de/web/Wikidata_SPARQL_Logs/en"
 

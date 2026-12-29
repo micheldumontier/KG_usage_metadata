@@ -21,7 +21,7 @@
     owl:versionInfo "0.1" ;
     vann:preferredNamespacePrefix "kgumeta" ;
     vann:preferredNamespaceUri "https://w3id.org/kgumeta#" ;
-    rdfs:seeAlso <https://github.com/MaastrichtU-IDS/KG_usage_metadata> .
+    rdfs:seeAlso <https://github.com/MaastrichtU-IDS/KGUmeta> .
 
 # ---------------------------------------------------------------- classes
 

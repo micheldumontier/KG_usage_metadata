@@ -16,7 +16,7 @@
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     kgumeta:queryLog src:Wikidata_robotic-int7_log2018 ;
     kgumeta:schemaSnapshot src:Wikidata_schema_kg2018 ;
-    prov:wasGeneratedBy [ a prov:Activity ; prov:used <https://github.com/MaastrichtU-IDS/KG_usage_metadata/blob/main/KG-Usage-analysis/wd_coverage.py> ] ;
+    prov:wasGeneratedBy [ a prov:Activity ; prov:used <https://github.com/MaastrichtU-IDS/KGUmeta/blob/main/KG-Usage-analysis/wd_coverage.py> ] ;
     kgumeta:agentType kgumeta:Robotic ;
     dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2018-02-26"^^xsd:date ; dcat:endDate "2018-03-25"^^xsd:date ] ;
     kgumeta:logEntries 81339186 ;
@@ -26,8 +26,8 @@
     kgumeta:usedSchemaPredicates 933 ;
     kgumeta:usedSchemaElements 59581 ;
     kgumeta:schemaCoverage 60.53 ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "CSV" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/Wikidata%20robotic-int7%20log2018_kg2018_combined_schema_elements.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "Turtle" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/Wikidata_robotic-int7_log2018_kg2018.ttl> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "CSV" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/Wikidata%20robotic-int7%20log2018_kg2018_combined_schema_elements.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "Turtle" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/Wikidata_robotic-int7_log2018_kg2018.ttl> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ] ;
     kgumeta:elementUsage
         [ a kgumeta:TypeUsage ; kgumeta:schemaElement wd:Q100023 ; kgumeta:queryCount 2 ] ,
         [ a kgumeta:TypeUsage ; kgumeta:schemaElement wd:Q100026 ; kgumeta:queryCount 6 ] ,
@@ -59622,8 +59622,8 @@ src:Wikidata_schema_kg2018 a kgumeta:SchemaSnapshot ;
     kgumeta:schemaPredicateCount 991 ;
     kgumeta:schemaElementCount 98436 ;
     prov:wasDerivedFrom src:Wikidata_kg2018 ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "types_2018.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/wikidata-schema/types_2018.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "preds_2018.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/wikidata-schema/preds_2018.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] .
+    dcat:distribution [ a dcat:Distribution ; dct:title "types_2018.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/wikidata-schema/types_2018.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "preds_2018.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/wikidata-schema/preds_2018.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] .
 
 src:Wikidata_kg2018 a dcat:Dataset ;
     dct:title "Wikidata RDF dump of 2018-02-05" ;

@@ -72,7 +72,7 @@ src:Bio2RDF_schema_kg2024 a kgumeta:SchemaSnapshot ;
     kgumeta:schemaPredicateCount 191 ;
     kgumeta:schemaElementCount 541 ;
     prov:wasDerivedFrom src:Bio2RDF_kg2024 ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "schema_elements_26subgraphs.csv" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] .
+    dcat:distribution [ a dcat:Distribution ; dct:title "schema_elements_26subgraphs.csv" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] .
 
 src:Bio2RDF_schema_kg2024_17subgraphs a kgumeta:SchemaSnapshot ;
     dct:title "Bio2RDF schema, the 17 subgraphs with 2013 query logs, from the 2024 endpoint" ;
@@ -80,7 +80,7 @@ src:Bio2RDF_schema_kg2024_17subgraphs a kgumeta:SchemaSnapshot ;
     kgumeta:schemaPredicateCount 125 ;
     kgumeta:schemaElementCount 395 ;
     prov:wasDerivedFrom src:Bio2RDF_kg2024 ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "schema_elements_17subgraphs.csv" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/bio2rdf-schema/schema_elements_17subgraphs.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] .
+    dcat:distribution [ a dcat:Distribution ; dct:title "schema_elements_17subgraphs.csv" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/bio2rdf-schema/schema_elements_17subgraphs.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] .
 
 src:Wikidata_schema_kg2017 a kgumeta:SchemaSnapshot ;
     dct:title "Wikidata schema of 2017: classes (wdt:P31/wdt:P279) and item-valued wdt: properties" ;
@@ -88,8 +88,8 @@ src:Wikidata_schema_kg2017 a kgumeta:SchemaSnapshot ;
     kgumeta:schemaPredicateCount 931 ;
     kgumeta:schemaElementCount 104286 ;
     prov:wasDerivedFrom src:Wikidata_kg2017 ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "types_2017.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/wikidata-schema/types_2017.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "preds_2017.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/wikidata-schema/preds_2017.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] .
+    dcat:distribution [ a dcat:Distribution ; dct:title "types_2017.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/wikidata-schema/types_2017.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "preds_2017.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/wikidata-schema/preds_2017.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] .
 
 src:Wikidata_schema_kg2018 a kgumeta:SchemaSnapshot ;
     dct:title "Wikidata schema of 2018: classes (wdt:P31/wdt:P279) and item-valued wdt: properties" ;
@@ -97,8 +97,8 @@ src:Wikidata_schema_kg2018 a kgumeta:SchemaSnapshot ;
     kgumeta:schemaPredicateCount 991 ;
     kgumeta:schemaElementCount 98436 ;
     prov:wasDerivedFrom src:Wikidata_kg2018 ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "types_2018.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/wikidata-schema/types_2018.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "preds_2018.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/wikidata-schema/preds_2018.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] .
+    dcat:distribution [ a dcat:Distribution ; dct:title "types_2018.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/wikidata-schema/types_2018.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "preds_2018.txt" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/wikidata-schema/preds_2018.txt> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ] .
 
 src:Bio2RDF_kg2024 a dcat:Dataset ;
     dct:title "Bio2RDF, content of the public SPARQL endpoint in 2024" ;

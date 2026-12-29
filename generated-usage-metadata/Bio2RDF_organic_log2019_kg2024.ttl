@@ -16,7 +16,7 @@
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     kgumeta:queryLog src:Bio2RDF_organic_log2019 ;
     kgumeta:schemaSnapshot src:Bio2RDF_schema_kg2024 ;
-    prov:wasGeneratedBy [ a prov:Activity ; prov:used <https://github.com/MaastrichtU-IDS/KG_usage_metadata/blob/main/Schema-coverage-method/sparql_log_preprocess.py> ] ;
+    prov:wasGeneratedBy [ a prov:Activity ; prov:used <https://github.com/MaastrichtU-IDS/KGUmeta/blob/main/Schema-coverage-method/sparql_log_preprocess.py> ] ;
     kgumeta:agentType kgumeta:Organic ;
     dct:temporal [ a dct:PeriodOfTime ; dcat:startDate "2019-01"^^xsd:gYearMonth ; dcat:endDate "2021-07"^^xsd:gYearMonth ] ;
     kgumeta:logEntries 56736 ;
@@ -26,8 +26,8 @@
     kgumeta:usedSchemaPredicates 55 ;
     kgumeta:usedSchemaElements 114 ;
     kgumeta:schemaCoverage 21.07 ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "CSV" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/Bio2RDF%20organic%20log2019_kg2024_combined_schema_elements.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "Turtle" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/Bio2RDF_organic_log2019_kg2024.ttl> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "CSV" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/Bio2RDF%20organic%20log2019_kg2024_combined_schema_elements.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] ;
+    dcat:distribution [ a dcat:Distribution ; dct:title "Turtle" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/Bio2RDF_organic_log2019_kg2024.ttl> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ] ;
     kgumeta:elementUsage
         [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/affymetrix_vocabulary:Genechip-Array> ; kgumeta:queryCount 3 ] ,
         [ a kgumeta:TypeUsage ; kgumeta:schemaElement <http://bio2rdf.org/affymetrix_vocabulary:Probeset> ; kgumeta:queryCount 11 ] ,
@@ -161,7 +161,7 @@ src:Bio2RDF_schema_kg2024 a kgumeta:SchemaSnapshot ;
     kgumeta:schemaPredicateCount 191 ;
     kgumeta:schemaElementCount 541 ;
     prov:wasDerivedFrom src:Bio2RDF_kg2024 ;
-    dcat:distribution [ a dcat:Distribution ; dct:title "schema_elements_26subgraphs.csv" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KG_usage_metadata/main/generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] .
+    dcat:distribution [ a dcat:Distribution ; dct:title "schema_elements_26subgraphs.csv" ; dcat:downloadURL <https://raw.githubusercontent.com/MaastrichtU-IDS/KGUmeta/main/generated-usage-metadata/bio2rdf-schema/schema_elements_26subgraphs.csv> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ] .
 
 src:Bio2RDF_kg2024 a dcat:Dataset ;
     dct:title "Bio2RDF, content of the public SPARQL endpoint in 2024" ;
