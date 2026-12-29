@@ -66,6 +66,7 @@ print("most used types:", ", ".join("%s (%d)" % (short(t), use[t]) for t in sort
 # each laid out on its own and packed in rows by size.
 def dataset(x): return short(x).split("_vocabulary")[0]
 GAP = 0.45
+TITLE_W = 0.0
 def subgraph(ns):
     """Subgraph with a fixed node and edge order. g.subgraph() iterates its nodes in set order, which
     depends on Python's hash seed, so spring_layout would give a different layout on every run."""
@@ -79,8 +80,8 @@ def layout(groups, row_w):
     pos, panels = {}, []
     x0 = y0 = row_h = 0.0
     for d in order:
-        ns = sorted(groups[d]); side = 0.9 + 0.32 * math.sqrt(len(ns))
-        if x0 + side > row_w and x0 > 0: x0, y0, row_h = 0.0, y0 - row_h - GAP, 0.0
+        ns = sorted(groups[d]); side = 0.9 + 0.32 * math.sqrt(len(ns)); wide = max(side, TITLE_W * (len(d) + 7))
+        if x0 + wide > row_w and x0 > 0: x0, y0, row_h = 0.0, y0 - row_h - GAP, 0.0
         sub = subgraph(ns)
         linked = sorted(n for n in ns if any(dataset(m) == d for m in sub.neighbors(n)))
         alone = [n for n in ns if n not in linked]          # types without a pattern inside the dataset
@@ -99,7 +100,7 @@ def layout(groups, row_w):
         for i, n in enumerate(alone):
             pos[n] = (x0 + 0.2 + (i % per_row) * 0.22, y0 - 0.45 - (inner - 0.2) + (rows_alone - 1 - i // per_row) * 0.22)
         panels.append((d, x0, y0, side, len(ns), sum(1 for n in ns if use.get(n, 0) > 0)))
-        x0 += side + GAP; row_h = max(row_h, side)
+        x0 += wide + GAP; row_h = max(row_h, side)
     return pos, panels
 
 groups = {}
@@ -111,14 +112,16 @@ os.makedirs(OUT, exist_ok=True)
 # Only the datasets with at least one used type get a panel; the others are listed below the figure.
 unused_ds = sorted((d for d in groups if not any(use.get(n, 0) > 0 for n in groups[d])), key=lambda d: (-len(groups[d]), d))
 used_groups = {d: ns for d, ns in groups.items() if d not in unused_ds}
-spos, spanels = layout(used_groups, 10.2)
+TITLE_W = 0.16
+spos, spanels = layout(used_groups, 15.0)
 sg = subgraph([n for ns in used_groups.values() for n in ns])
-W = 10.2; H = -min(y for _, y in spos.values()) + 0.3
+W = 15.0; H = -min(y for _, y in spos.values()) + 0.3
 FW = 7.0                                                # inches: drawn at about the printed width
 fig, ax = plt.subplots(figsize=(FW, FW * H / W + 1.0), dpi=300)
 ax.text(0.0, 1.0, "dataset  used/all types", ha="left", va="bottom", fontsize=7.5, color=INK, transform=ax.transAxes)
+TITLES = []
 for d, x, y, side, n, nu in spanels:
-    ax.text(x + 0.05, y - 0.05, "%s  %d/%d" % (d, nu, n), fontsize=8, color=INK, va="top", ha="left", fontweight="bold")
+    TITLES.append(ax.text(x + 0.05, y - 0.05, "%s  %d/%d" % (d, nu, n), fontsize=8, color=INK, va="top", ha="left", fontweight="bold"))
 # edges between datasets (few) would cross the figure: left out of the static figure only
 cross = [(a, b) for a, b in sg.edges() if dataset(a) != dataset(b)]
 print("edges between datasets (not drawn in the PNG): %d" % len(cross), ", ".join("%s-%s" % (short(a), short(b)) for a, b in cross))
@@ -135,25 +138,30 @@ nx.draw_networkx_nodes(sg, spos, nodelist=N1, node_color=[colour(use[n]) for n i
 ax.set_xlim(-0.1, W + 0.1); ax.set_ylim(-H, 0.1); ax.set_aspect("equal")
 sm = plt.cm.ScalarMappable(cmap=cmap, norm=norm)
 cb = fig.colorbar(sm, ax=ax, shrink=0.6, pad=0.015, location="bottom", aspect=40, fraction=0.025)
-cb.set_label("unique organic queries referencing the type or predicate (log scale)", fontsize=8, color=INK)
-cb.ax.tick_params(labelsize=7)
+cb.set_label("unique organic queries referencing the type or predicate (log scale)", fontsize=9, color=INK)
+cb.ax.tick_params(labelsize=8)
 ax.set_axis_off()
 fig.tight_layout()                                      # final geometry first, so labels are placed in it
 # Labels: up to two per dataset (types used in at least 15 queries), each kept inside its own panel
 # (up to the next panel of the row) and placed at the first offset that overlaps no other label.
-renderer = fig.canvas.get_renderer(); placed = []
+renderer = fig.canvas.get_renderer(); placed = [t.get_window_extent(renderer) for t in TITLES]   # labels never cover a panel title
 LAB = [n for d in used_groups for n in sorted((m for m in used_groups[d] if use.get(m, 0) >= 15), key=lambda m: -use[m])[:2]]
 for n in sorted(LAB, key=lambda n: -use[n]):
     x, y = spos[n]
     pd = [p for p in spanels if p[0] == dataset(n)][0]
     nxt = [p[1] for p in spanels if p[2] == pd[2] and p[1] > pd[1]]
-    lo = ax.transData.transform((pd[1], 0))[0]; hi = ax.transData.transform((min(nxt) if nxt else W, 0))[0]
+    lo = ax.transData.transform((pd[1] - GAP, 0))[0]; hi = ax.transData.transform(((min(nxt) if nxt else W) + GAP, 0))[0]
     name = short(n).split("_vocabulary:")[-1]
     SIDES = ((6, 4, "left"), (6, -11, "left"), (-6, 4, "right"), (-6, -11, "right"), (6, 14, "left"), (6, -21, "left"))
     # one line beside the node; else name and count on two lines beside it; else centred above or below
     for dx, dy, ha, txt in ([(dx, dy, ha, "%s (%d)" % (name, use[n])) for dx, dy, ha in SIDES]
                             + [(dx, dy - 4, ha, "%s\n(%d)" % (name, use[n])) for dx, dy, ha in SIDES]
-                            + [(0, 9, "center", "%s (%d)" % (name, use[n])), (0, -16, "center", "%s (%d)" % (name, use[n]))]):
+                            + [(0, 9, "center", "%s (%d)" % (name, use[n])), (0, -16, "center", "%s (%d)" % (name, use[n]))]
+                            # long names: break after the first or the last hyphen
+                            + ([(dx, dy - 8, ha, "%s-\n%s (%d)" % (name.split("-", 1)[0], name.split("-", 1)[1], use[n])) for dx, dy, ha in SIDES]
+                               if "-" in name else [])
+                            + ([(dx, dy - 8, ha, "%s-\n%s (%d)" % (name.rsplit("-", 1)[0], name.rsplit("-", 1)[1], use[n])) for dx, dy, ha in SIDES]
+                               if name.count("-") > 1 else [])):
         t = ax.annotate(txt, (x, y), xytext=(dx, dy), ha=ha,
                         textcoords="offset points", fontsize=7, color=INK,
                         bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.85))
@@ -166,9 +174,9 @@ for n in sorted(LAB, key=lambda n: -use[n]):
 cbp = cb.ax.get_position()
 fig.legend(handles=[Line2D([], [], marker="o", ls="", color=UNUSED_NODE, label="type not used"),
                     Line2D([], [], color="#bdbdbd", lw=1.5, label="predicate not used")],
-           loc="upper center", bbox_to_anchor=(0.5, cbp.y0 - 0.035), ncol=2, fontsize=7.5, frameon=False)
-fig.text(0.5, cbp.y0 - 0.062, "Not referenced by any organic query: "
-         + ", ".join("%s (0/%d)" % (d, len(groups[d])) for d in unused_ds), ha="center", va="top", fontsize=7.5, color=INK)
+           loc="upper center", bbox_to_anchor=(0.5, cbp.y0 - 0.42 / fig.get_figheight()), ncol=2, fontsize=9, frameon=False)
+fig.text(0.5, cbp.y0 - 0.70 / fig.get_figheight(), "Not referenced by any organic query: "
+         + ", ".join("%s (0/%d)" % (d, len(groups[d])) for d in unused_ds), ha="center", va="top", fontsize=9, color=INK)
 fig.savefig(f"{OUT}/schema_usage_graph.png", facecolor="white", bbox_inches="tight", pad_inches=0.1)
 print("wrote %s/schema_usage_graph.png (%d of %d datasets drawn)" % (OUT, len(used_groups), len(groups)))
 
