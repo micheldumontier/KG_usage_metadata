@@ -23,3 +23,7 @@ reference rather than deleted.
   `manuscript/RESPONSE_TO_REVIEWn.md` files instead. Its Wikidata "mine vs. paper" cross-check
   (Tables 4–5) is still the standing evidence that the committed Wikidata usage-metadata files
   are independently reproducible — that specific finding was never superseded.
+- `bio2rdf-2013-organic/` — organic queries extracted from the non-public raw 2013–2015 Bio2RDF
+  server log, their coverage, the 2013 vs. 2019 organic comparison and the old release-period
+  analysis, with the five scripts that produced them. Removed from the paper (unverifiable source,
+  not a subset of the LSQ log); see the folder README.

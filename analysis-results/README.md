@@ -7,8 +7,7 @@ its own README with the script(s) to run, inputs, and outputs.
 - `rarefaction/` — Table 6, Figure 4
 - `frequency-distribution/` — frequency-distribution figure (`fig:l6`)
 - `concentration/` — Tables 7, 13
-- `bio2rdf-2013-organic/` — 2013-era Bio2RDF organic queries: coverage and 2013 vs. 2019 at equal effort (§sec:bio2013; see also
-  `generated-usage-metadata/bio2rdf-schema-release2/` for the version-matched robustness check)
+- `bio2rdf-release-check/` — Bio2RDF All log2013 against the 2024 and Release 3 schemas (`tab:releases`)
 - `wikidata-classvalue/` — class-position vs. value-position (`tab:classvalue`)
 - `wikidata-class-validation/` — validity of the extracted Wikidata classes (§4.7.2)
 - `wikidata-subproperty/` — check on the subproperties of `P279` (parent taxon, `P171`; `sec:subproperty`)

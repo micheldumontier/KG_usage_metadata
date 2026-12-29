@@ -1,4 +1,19 @@
-# Bio2RDF 2013-era organic queries
+# Bio2RDF 2013-era organic queries (archived)
+
+Archived 2026-12-29: the analysis was removed from the paper. The organic queries were extracted by
+`bio2rdf2013_log_compose.py` from raw 2013–2015 server logs that are not public, so the log period,
+the composition table (`tab:bio2013comp`) and the release-period split cannot be verified; the
+extraction keeps only GET requests and has no timestamps; and only 216 of the 61,628 unique organic
+queries (0.4%) occur in the LSQ Bio2RDF All log2013, so the file is not an organic subset of the
+log the paper analyses. The schema-version robustness check now uses the LSQ log itself
+(`KG-Usage-analysis/bio2rdf2013_release_check.py`, `analysis-results/bio2rdf-release-check/`).
+
+The scripts were moved here with their outputs; their paths still point to the old locations
+(`KG-Usage-analysis/`, `analysis-results/bio2rdf-2013-organic/`), so they do not run from here
+unchanged. `bio2rdf_split_organic_by_release.py` and `bio2rdf_coverage_vs_schema.py` belonged to
+the old release-period analysis of these queries.
+
+---
 
 Organic (browser) queries from the raw 2013–2015 Bio2RDF server log, which, unlike the public
 LSQ release, records user agents. Used for the 2013 organic coverage against the 2024 schema

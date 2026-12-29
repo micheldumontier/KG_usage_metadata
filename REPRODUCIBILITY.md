@@ -80,9 +80,7 @@ LaTeX build. See `analysis-results/rarefaction/README.md`.
 | 4, 5 (used elements, coverage) | `Schema-coverage-method/sparql_log_preprocess.py` (Bio2RDF), `KG-Usage-analysis/wd_coverage.py` (Wikidata); Bio2RDF cross-check in `KG-Usage-analysis/bio2rdf_recompute_conformant.py` |
 | 6 (rarefaction) | `KG-Usage-analysis/rarefaction_size_control.py` (table), `rarefaction_ci.py` (sampling interval); query-based variant `rarefaction_queries.py` (inputs from `sparql_log_preprocess.py --dump-sets` and `wd_coverage.py organic2017|robotic2017 --dump-sets`); outputs in `analysis-results/rarefaction/` |
 | 7 (singletons), 13 (concentration) | `KG-Usage-analysis/concentration_metrics.py`, `bio2rdf_recompute_conformant.py` |
-| 8 (2013 log composition) | `KG-Usage-analysis/bio2rdf2013_log_compose.py` (needs the raw 2013–2015 server log) |
-| §sec:bio2013 text (2013 organic coverage; 2013 vs. 2019 organic at equal effort) | `KG-Usage-analysis/bio2rdf2013_organic_coverage.py`, `bio2rdf_organic_2013_vs_2019.py`; outputs in `analysis-results/bio2rdf-2013-organic/` |
-| 9 (Release-2/3 schema-version robustness) | `KG-Schema-extractors/bio2rdf_release_schema.py`, `KG-Usage-analysis/bio2rdf_split_organic_by_release.py`, `bio2rdf_coverage_vs_schema.py` |
+| `tab:releases` (schema-version robustness check, Bio2RDF All log2013 against the 2024 and Release 3 schemas) | `KG-Schema-extractors/bio2rdf_release_schema.py` (Release 3 schema with the 2024 rule), `KG-Usage-analysis/bio2rdf2013_release_check.py`; outputs in `analysis-results/bio2rdf-release-check/` |
 | 10 (class vs value) | `KG-Usage-analysis/wd_classvalue.py` |
 | 11 (domains) | `KG-Usage-analysis/wd_classvalue.py organic_int1` / `robotic2017` (class-position usage), `wd_domains.py`, `wd_domains_sensitivity.py`; outputs and README in `analysis-results/wikidata-domains/` |
 | 12 (generality / DBpedia) | `KG-Usage-analysis/dbpedia_analysis.py` (DBpedia row); `KG-Usage-analysis/bio2rdf_classvalue.py` (Bio2RDF row, `analysis-results/bio2rdf-classvalue/`) |
